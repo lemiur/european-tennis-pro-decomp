@@ -1,0 +1,4 @@
+# the retail executable is yours to supply; nothing from it is committed
+orig/
+build/
+__pycache__/

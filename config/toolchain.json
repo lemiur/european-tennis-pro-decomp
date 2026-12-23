@@ -1,0 +1,8 @@
+{
+  "compilers": "~/ps2-compilers",
+  "cc": "ee-gcc2.96/bin/ee-gcc",
+  "as": "ee-gcc2.96/ee/bin/as",
+  "cflags": "-O0 -g -G8 -fno-common",
+  "asflags": "-g -G8",
+  "encoding": "cp932"
+}

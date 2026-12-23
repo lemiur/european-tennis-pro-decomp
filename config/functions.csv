@@ -1,0 +1,1926 @@
+address,size,file,static,name,prototype
+0x001001D8,76,ai/ai_bs.c,,ai_AlgBsIdle,int ai_AlgBsIdle(AI *ai)
+0x00100224,1064,ai/ai_bs.c,,ai_AlgBsCrossRally,int ai_AlgBsCrossRally(AI *ai)
+0x0010064C,976,ai/ai_bs.c,,ai_AlgBsCrossHardHit,int ai_AlgBsCrossHardHit(AI *ai)
+0x00100A1C,1104,ai/ai_bs.c,,ai_AlgBsRevCrossRally,int ai_AlgBsRevCrossRally(AI *ai)
+0x00100E6C,1096,ai/ai_bs.c,,ai_AlgBsRevCrossHardHit,int ai_AlgBsRevCrossHardHit(AI *ai)
+0x001012B4,1060,ai/ai_bs.c,,ai_AlgBsStraightRally,int ai_AlgBsStraightRally(AI *ai)
+0x001016D8,1080,ai/ai_bs.c,,ai_AlgBsStraightHardHit,int ai_AlgBsStraightHardHit(AI *ai)
+0x00101B10,704,ai/ai_bs.c,,ai_AlgBsCenterRally,int ai_AlgBsCenterRally(AI *ai)
+0x00101DD0,536,ai/ai_bs.c,,ai_AlgBsOpenSpace,int ai_AlgBsOpenSpace(AI *ai)
+0x00101FE8,672,ai/ai_bs.c,,ai_AlgBsPowerSpin,int ai_AlgBsPowerSpin(AI *ai)
+0x00102288,924,ai/ai_bs.c,,ai_AlgBsShortCrossSlice,int ai_AlgBsShortCrossSlice(AI *ai)
+0x00102624,984,ai/ai_bs.c,,ai_AlgBsShortCrossSliceNetDash,int ai_AlgBsShortCrossSliceNetDash(AI *ai)
+0x001029FC,924,ai/ai_bs.c,,ai_AlgBsShortCrossSpin,int ai_AlgBsShortCrossSpin(AI *ai)
+0x00102D98,920,ai/ai_bs.c,,ai_AlgBsShortRevCrossSlice,int ai_AlgBsShortRevCrossSlice(AI *ai)
+0x00103130,956,ai/ai_bs.c,,ai_AlgBsShortRevCrossSliceNetDash,int ai_AlgBsShortRevCrossSliceNetDash(AI *ai)
+0x001034EC,916,ai/ai_bs.c,,ai_AlgBsShortRevCrossSpin,int ai_AlgBsShortRevCrossSpin(AI *ai)
+0x00103880,1052,ai/ai_bs.c,,ai_AlgBsApproach,int ai_AlgBsApproach(AI *ai)
+0x00103C9C,596,ai/ai_bs.c,,ai_AlgBsNormal,int ai_AlgBsNormal(AI *ai)
+0x00103EF0,1124,ai/ai_bs.c,,ai_AlgBsDrop,int ai_AlgBsDrop(AI *ai)
+0x00104354,620,ai/ai_bs.c,,ai_AlgBsMoonBall,int ai_AlgBsMoonBall(AI *ai)
+0x001045C0,644,ai/ai_bs.c,,ai_AlgBsAsimotoFlat,int ai_AlgBsAsimotoFlat(AI *ai)
+0x00104844,564,ai/ai_bs.c,,ai_AlgBsAsimotoSpin,int ai_AlgBsAsimotoSpin(AI *ai)
+0x00104A78,664,ai/ai_bs.c,,ai_AlgBsAsimotoSlice,int ai_AlgBsAsimotoSlice(AI *ai)
+0x00104D10,536,ai/ai_bs.c,,ai_AlgBsTarget,int ai_AlgBsTarget(AI *ai)
+0x00104F28,824,ai/ai_bs.c,,ai_AlgBsCrossLob,int ai_AlgBsCrossLob(AI *ai)
+0x00105260,876,ai/ai_bs.c,,ai_AlgBsStraightLob,int ai_AlgBsStraightLob(AI *ai)
+0x001055CC,584,ai/ai_bs.c,static,ai_ScoreBsPlyrSkill,int ai_ScoreBsPlyrSkill(AI *ai)
+0x00105814,396,ai/ai_bs.c,static,ai_ScoreBsPlyrShotSafety,int ai_ScoreBsPlyrShotSafety(AI *ai)
+0x001059A0,132,ai/ai_bs.c,static,ai_ScoreBsGetTopTwo,int ai_ScoreBsGetTopTwo(AI *ai)
+0x00105A24,304,ai/ai_bs.c,,ai_ScoreBsPlyrStandPos,int ai_ScoreBsPlyrStandPos(AI *ai)
+0x00105B54,336,ai/ai_bs.c,static,ai_ScoreBsShotSpare,int ai_ScoreBsShotSpare(AI *ai)
+0x00105CA4,540,ai/ai_bs.c,static,ai_ScoreBsLobFrequency,int ai_ScoreBsLobFrequency(AI *ai)
+0x00105EC0,232,ai/ai_bs.c,static,ai_ScoreBsApproachFrequency,int ai_ScoreBsApproachFrequency(AI *ai)
+0x00105FA8,380,ai/ai_bs.c,static,ai_ScoreBsPowerSpinFrequency,int ai_ScoreBsPowerSpinFrequency(AI *ai)
+0x00106124,504,ai/ai_bs.c,static,ai_ScoreBsCheckRecord,int ai_ScoreBsCheckRecord(AI *ai)
+0x0010631C,292,ai/ai_bs.c,static,ai_ScoreBsOpenSpace,"int ai_ScoreBsOpenSpace(AI *ai, int sgn)"
+0x00106440,244,ai/ai_bs.c,static,ai_BsThinkRectype,int ai_BsThinkRectype(AI *ai)
+0x00106534,388,ai/ai_bs.c,static,ai_BsRecordScoreDisp,void ai_BsRecordScoreDisp(AI *ai)
+0x001066B8,592,ai/ai_cmn.c,,ai_SetHitTime,int ai_SetHitTime(AI *ai)
+0x00106908,276,ai/ai_cmn.c,,ai_GetHitDistX,float ai_GetHitDistX(AI *ai)
+0x00106A1C,68,ai/ai_cmn.c,,ai_SetCheckParam,"void ai_SetCheckParam(AI *ai, int spin, int course)"
+0x00106A60,740,ai/ai_cmn.c,,ai_ScoreOppPlyrStandPos,int ai_ScoreOppPlyrStandPos(AI *ai)
+0x00106D44,412,ai/ai_cmn.c,,ai_ScorePlyrShotSafety,int ai_ScorePlyrShotSafety(AI *ai)
+0x00106EE0,240,ai/ai_cmn.c,,ai_ScorePlyrConcentration,int ai_ScorePlyrConcentration(AI *ai)
+0x00106FD0,460,ai/ai_cmn.c,,ai_GetCourse,int ai_GetCourse(AI *ai)
+0x0010719C,140,ai/ai_cmn.c,,ai_ScoreGetTopTwo,"int ai_ScoreGetTopTwo(int s1, int s2, int s3)"
+0x00107228,676,ai/ai_cmn.c,,ai_IsOppStayBack,int ai_IsOppStayBack(AI *ai)
+0x001074CC,528,ai/ai_cmn.c,,ai_ScoreOppWeakSide,int ai_ScoreOppWeakSide(AI *ai)
+0x001076DC,176,ai/ai_cmn.c,,ai_GetServer,PLYR *ai_GetServer(AI *ai)
+0x0010778C,636,ai/ai_cmn.c,,ai_GetPositionX,"float ai_GetPositionX(AI *ai, float z)"
+0x00107A08,1172,ai/ai_cmn.c,,ai_GetOpenSpaceSgn,int ai_GetOpenSpaceSgn(AI *ai)
+0x00107E9C,540,ai/ai_cmn.c,,ai_GetDblsOppSafetySideSgn,int ai_GetDblsOppSafetySideSgn(AI *ai)
+0x001080B8,244,ai/ai_cmn.c,,ai_ChoiceRecType,void ai_ChoiceRecType(AI *ai)
+0x001081AC,220,ai/ai_cmn.c,,ai_AddPrevAlg,void ai_AddPrevAlg(AI *ai)
+0x00108288,892,ai/ai_cmn.c,,ai_SelectSpinType,void ai_SelectSpinType(AI *ai)
+0x00108604,272,ai/ai_cmn.c,,ai_SelectSpinTypeNet,void ai_SelectSpinTypeNet(AI *ai)
+0x00108714,2368,ai/ai_cmn.c,,ai_SetDblsOpenSpaceTarget,void ai_SetDblsOpenSpaceTarget(AI *ai)
+0x00109054,892,ai/ai_cmn.c,,ai_ChkPowerSpin,int ai_ChkPowerSpin(AI *ai)
+0x001093D0,1508,ai/ai_cmn.c,,ai_ChkSmash,void ai_ChkSmash(AI *ai)
+0x001099B4,328,ai/ai_cmn.c,,ai_SetHardHitTgtX,void ai_SetHardHitTgtX(AI *ai)
+0x00109AFC,588,ai/ai_cmn.c,,ai_SetHardHitTgtZ,void ai_SetHardHitTgtZ(AI *ai)
+0x00109D48,184,ai/ai_cmn.c,,ai_NoTimePowerControl,void ai_NoTimePowerControl(AI *ai)
+0x00109E00,176,ai/ai_cmn.c,,ai_ChkDblsOppSmash,int ai_ChkDblsOppSmash(AI *ai)
+0x00109EB0,156,ai/ai_cmn.c,,ai_InitMoveToTgt,void ai_InitMoveToTgt(AI *ai)
+0x00109F4C,760,ai/ai_cmn.c,,ai_MoveToTgt,"int ai_MoveToTgt(AI *ai, float cl_x, float cl_z)"
+0x0010A244,116,ai/ai_em.c,,ai_AlgEmIdle,int ai_AlgEmIdle(AI *ai)
+0x0010A2B8,100,ai/ai_main.c,,Ai_Init,"void Ai_Init(AI *ai, PLYR *plyr)"
+0x0010A31C,584,ai/ai_main.c,static,ai_SetParam,void ai_SetParam(AI *ai)
+0x0010A564,924,ai/ai_main.c,static,ai_GetShotRecord,"void ai_GetShotRecord(AI *ai, int type)"
+0x0010A900,272,ai/ai_main.c,,ai_InitWork,void ai_InitWork(AI *ai)
+0x0010AA10,248,ai/ai_main.c,static,ai_SetNextAlgType,void ai_SetNextAlgType(AI *ai)
+0x0010AB08,2896,ai/ai_main.c,static,ai_ChkMovePriority,int ai_ChkMovePriority(AI *ai)
+0x0010B658,344,ai/ai_main.c,static,ai_SetDblsMovePlyr,void ai_SetDblsMovePlyr(AI *ai)
+0x0010B7B0,436,ai/ai_main.c,static,ai_ChangeMove,"void ai_ChangeMove(AI *ai, int pair)"
+0x0010B964,444,ai/ai_main.c,static,ai_ChkLob,void ai_ChkLob(AI *ai)
+0x0010BB20,80,ai/ai_main.c,,Ai_SetAlgNoDirect,"void Ai_SetAlgNoDirect(AI *ai, int type, int no)"
+0x0010BB70,88,ai/ai_main.c,,Ai_ClearSwitch,void Ai_ClearSwitch(AI *ai)
+0x0010BBC8,188,ai/ai_main.c,,ai_CheckEmergency,void ai_CheckEmergency(AI *ai)
+0x0010BC84,1312,ai/ai_main.c,,ai_GetAlgType,int ai_GetAlgType(AI *ai)
+0x0010C1A4,460,ai/ai_main.c,,ai_ThinkNextAlg,void ai_ThinkNextAlg(AI *ai)
+0x0010C370,688,ai/ai_main.c,,Ai_Exec,void Ai_Exec(AI *ai)
+0x0010C620,72,ai/ai_mv.c,,ai_AlgMvIdle,int ai_AlgMvIdle(AI *ai)
+0x0010C668,780,ai/ai_mv.c,,ai_AlgMvBsCenter,int ai_AlgMvBsCenter(AI *ai)
+0x0010C974,1268,ai/ai_mv.c,,ai_AlgMvNetDash,int ai_AlgMvNetDash(AI *ai)
+0x0010CE68,932,ai/ai_mv.c,,ai_AlgMvDeadZone,int ai_AlgMvDeadZone(AI *ai)
+0x0010D20C,196,ai/ai_mv.c,,ai_AlgMvReturnPos,int ai_AlgMvReturnPos(AI *ai)
+0x0010D2D0,528,ai/ai_mv.c,static,ai_MvSetReturnPos,"void ai_MvSetReturnPos(AI *ai, float space, float gosa)"
+0x0010D4E0,1184,ai/ai_mv.c,static,ai_MvThinkRecord,void ai_MvThinkRecord(AI *ai)
+0x0010D980,456,ai/ai_mv.c,static,ai_MvReturnThinkRecord,float ai_MvReturnThinkRecord(AI *ai)
+0x0010DB48,252,ai/ai_mv.c,static,ai_MvThinkRectype,int ai_MvThinkRectype(AI *ai)
+0x0010DC44,72,ai/ai_mvdb.c,,ai_AlgMvDblsIdle,int ai_AlgMvDblsIdle(AI *ai)
+0x0010DC8C,1288,ai/ai_mvdb.c,,ai_AlgMvDblsBaseLine,int ai_AlgMvDblsBaseLine(AI *ai)
+0x0010E194,1556,ai/ai_mvdb.c,,ai_AlgMvDblsNetDash,int ai_AlgMvDblsNetDash(AI *ai)
+0x0010E7A8,1396,ai/ai_mvdb.c,,ai_AlgMvDblsDeadZone,int ai_AlgMvDblsDeadZone(AI *ai)
+0x0010ED1C,200,ai/ai_mvdb.c,,ai_AlgMvDblsReturnPos,int ai_AlgMvDblsReturnPos(AI *ai)
+0x0010EDE4,600,ai/ai_mvdb.c,static,ai_MvDblsSetReturnPos,"void ai_MvDblsSetReturnPos(AI *ai, float space, float gosa)"
+0x0010F03C,532,ai/ai_mvdb.c,static,ai_MvDblsThinkRecord,void ai_MvDblsThinkRecord(AI *ai)
+0x0010F250,544,ai/ai_mvdb.c,static,ai_MvDblsReturnThinkRecord,float ai_MvDblsReturnThinkRecord(AI *ai)
+0x0010F470,2144,ai/ai_mvdb.c,static,ai_MvDblsSetPosX,void ai_MvDblsSetPosX(AI *ai)
+0x0010FCD0,1764,ai/ai_mvdb.c,static,ai_ChkNextHitter,int ai_ChkNextHitter(AI *ai)
+0x001103B4,84,ai/ai_mvdb.c,static,ai_UnLock,void ai_UnLock(AI *ai)
+0x00110408,72,ai/ai_nt.c,,ai_AlgNtIdle,int ai_AlgNtIdle(AI *ai)
+0x00110450,564,ai/ai_nt.c,,ai_AlgNtNormal,int ai_AlgNtNormal(AI *ai)
+0x00110684,812,ai/ai_nt.c,,ai_AlgNtRally,int ai_AlgNtRally(AI *ai)
+0x001109B0,1268,ai/ai_nt.c,,ai_AlgNtHardHit,int ai_AlgNtHardHit(AI *ai)
+0x00110EA4,648,ai/ai_nt.c,,ai_AlgNtPowerSpin,int ai_AlgNtPowerSpin(AI *ai)
+0x0011112C,1032,ai/ai_nt.c,,ai_AlgNtAngle,int ai_AlgNtAngle(AI *ai)
+0x00111534,952,ai/ai_nt.c,,ai_AlgNtDrop,int ai_AlgNtDrop(AI *ai)
+0x001118EC,700,ai/ai_nt.c,,ai_AlgNtTarget,int ai_AlgNtTarget(AI *ai)
+0x00111BA8,336,ai/ai_nt.c,static,ai_ScoreNtShotSpare,int ai_ScoreNtShotSpare(AI *ai)
+0x00111CF8,504,ai/ai_nt.c,static,ai_ScoreNtCheckRecord,int ai_ScoreNtCheckRecord(AI *ai)
+0x00111EF0,160,ai/ai_ntdb.c,,ai_AlgNtDblsIdle,int ai_AlgNtDblsIdle(AI *ai)
+0x00111F90,660,ai/ai_ntdb.c,,ai_AlgNtDblsNormal,int ai_AlgNtDblsNormal(AI *ai)
+0x00112224,860,ai/ai_ntdb.c,,ai_AlgNtDblsRally,int ai_AlgNtDblsRally(AI *ai)
+0x00112580,1020,ai/ai_ntdb.c,,ai_AlgNtDblsHardHit,int ai_AlgNtDblsHardHit(AI *ai)
+0x0011297C,952,ai/ai_ntdb.c,,ai_AlgNtDblsTarget,int ai_AlgNtDblsTarget(AI *ai)
+0x00112D34,1852,ai/ai_ntdb.c,,ai_AlgNtDblsAngle,int ai_AlgNtDblsAngle(AI *ai)
+0x00113470,1248,ai/ai_ntdb.c,,ai_AlgNtDblsDrop,int ai_AlgNtDblsDrop(AI *ai)
+0x00113950,1208,ai/ai_ntdb.c,,ai_AlgNtDblsLob,int ai_AlgNtDblsLob(AI *ai)
+0x00113E08,336,ai/ai_ntdb.c,static,ai_ScoreNtDblsShotSpare,int ai_ScoreNtDblsShotSpare(AI *ai)
+0x00113F58,504,ai/ai_ntdb.c,static,ai_ScoreNtDblsCheckRecord,int ai_ScoreNtDblsCheckRecord(AI *ai)
+0x00114150,508,ai/ai_ntdb.c,static,ai_ScoreNtDblsLobFrequency,"int ai_ScoreNtDblsLobFrequency(AI *ai, float opp_z)"
+0x0011434C,72,ai/ai_rn.c,,ai_AlgRnIdle,int ai_AlgRnIdle(AI *ai)
+0x00114394,1832,ai/ai_rn.c,,ai_AlgRnNormal,int ai_AlgRnNormal(AI *ai)
+0x00114ABC,76,ai/ai_rt.c,,ai_AlgRtIdle,int ai_AlgRtIdle(AI *ai)
+0x00114B08,1404,ai/ai_rt.c,,ai_AlgRtCrossRally,int ai_AlgRtCrossRally(AI *ai)
+0x00115084,1404,ai/ai_rt.c,,ai_AlgRtCrossHardHit,int ai_AlgRtCrossHardHit(AI *ai)
+0x00115600,1392,ai/ai_rt.c,,ai_AlgRtRevCrossRally,int ai_AlgRtRevCrossRally(AI *ai)
+0x00115B70,1428,ai/ai_rt.c,,ai_AlgRtRevCrossHardHit,int ai_AlgRtRevCrossHardHit(AI *ai)
+0x00116104,1160,ai/ai_rt.c,,ai_AlgRtStraightRally,int ai_AlgRtStraightRally(AI *ai)
+0x0011658C,1140,ai/ai_rt.c,,ai_AlgRtStraightHardHit,int ai_AlgRtStraightHardHit(AI *ai)
+0x00116A00,916,ai/ai_rt.c,,ai_AlgRtCenterRally,int ai_AlgRtCenterRally(AI *ai)
+0x00116D94,468,ai/ai_rt.c,,ai_AlgRtOpenSpace,int ai_AlgRtOpenSpace(AI *ai)
+0x00116F68,844,ai/ai_rt.c,,ai_AlgRtShortCrossSlice,int ai_AlgRtShortCrossSlice(AI *ai)
+0x001172B4,1032,ai/ai_rt.c,,ai_AlgRtShortCrossSliceNetDash,int ai_AlgRtShortCrossSliceNetDash(AI *ai)
+0x001176BC,784,ai/ai_rt.c,,ai_AlgRtShortCrossSpin,int ai_AlgRtShortCrossSpin(AI *ai)
+0x001179CC,824,ai/ai_rt.c,,ai_AlgRtShortRevCrossSlice,int ai_AlgRtShortRevCrossSlice(AI *ai)
+0x00117D04,912,ai/ai_rt.c,,ai_AlgRtShortRevCrossSliceNetDash,int ai_AlgRtShortRevCrossSliceNetDash(AI *ai)
+0x00118094,784,ai/ai_rt.c,,ai_AlgRtShortRevCrossSpin,int ai_AlgRtShortRevCrossSpin(AI *ai)
+0x001183A4,592,ai/ai_rt.c,,ai_AlgRtNormal,int ai_AlgRtNormal(AI *ai)
+0x001185F4,1124,ai/ai_rt.c,,ai_AlgRtDrop,int ai_AlgRtDrop(AI *ai)
+0x00118A58,780,ai/ai_rt.c,,ai_AlgRtMoonBall,int ai_AlgRtMoonBall(AI *ai)
+0x00118D64,632,ai/ai_rt.c,,ai_AlgRtAsimotoFlat,int ai_AlgRtAsimotoFlat(AI *ai)
+0x00118FDC,560,ai/ai_rt.c,,ai_AlgRtAsimotoSpin,int ai_AlgRtAsimotoSpin(AI *ai)
+0x0011920C,660,ai/ai_rt.c,,ai_AlgRtAsimotoSlice,int ai_AlgRtAsimotoSlice(AI *ai)
+0x001194A0,540,ai/ai_rt.c,,ai_AlgRtTarget,int ai_AlgRtTarget(AI *ai)
+0x001196BC,804,ai/ai_rt.c,,ai_AlgRtCrossLob,int ai_AlgRtCrossLob(AI *ai)
+0x001199E0,856,ai/ai_rt.c,,ai_AlgRtStraightLob,int ai_AlgRtStraightLob(AI *ai)
+0x00119D38,588,ai/ai_rt.c,static,ai_ScoreRtPlyrSkill,int ai_ScoreRtPlyrSkill(AI *ai)
+0x00119F84,400,ai/ai_rt.c,static,ai_ScoreRtPlyrShotSafety,int ai_ScoreRtPlyrShotSafety(AI *ai)
+0x0011A114,132,ai/ai_rt.c,static,ai_ScoreRtGetTopTwo,int ai_ScoreRtGetTopTwo(AI *ai)
+0x0011A198,304,ai/ai_rt.c,static,ai_ScoreRtPlyrStandPos,int ai_ScoreRtPlyrStandPos(AI *ai)
+0x0011A2C8,336,ai/ai_rt.c,static,ai_ScoreRtShotSpare,int ai_ScoreRtShotSpare(AI *ai)
+0x0011A418,584,ai/ai_rt.c,static,ai_ScoreRtCheckRecord,int ai_ScoreRtCheckRecord(AI *ai)
+0x0011A660,512,ai/ai_rt.c,static,ai_ScoreRtLobFrequency,int ai_ScoreRtLobFrequency(AI *ai)
+0x0011A860,372,ai/ai_rt.c,static,ai_RtRecordScoreDisp,void ai_RtRecordScoreDisp(AI *ai)
+0x0011A9D4,76,ai/ai_bsdb.c,,ai_AlgBsDblsIdle,int ai_AlgBsDblsIdle(AI *ai)
+0x0011AA20,1156,ai/ai_bsdb.c,,ai_AlgBsDblsCrossRally,int ai_AlgBsDblsCrossRally(AI *ai)
+0x0011AEA4,1324,ai/ai_bsdb.c,,ai_AlgBsDblsCrossHardHit,int ai_AlgBsDblsCrossHardHit(AI *ai)
+0x0011B3D0,1148,ai/ai_bsdb.c,,ai_AlgBsDblsRevCrossRally,int ai_AlgBsDblsRevCrossRally(AI *ai)
+0x0011B84C,1316,ai/ai_bsdb.c,,ai_AlgBsDblsRevCrossHardHit,int ai_AlgBsDblsRevCrossHardHit(AI *ai)
+0x0011BD70,1204,ai/ai_bsdb.c,,ai_AlgBsDblsStraightHardHit,int ai_AlgBsDblsStraightHardHit(AI *ai)
+0x0011C224,784,ai/ai_bsdb.c,,ai_AlgBsDblsOpenSpace,int ai_AlgBsDblsOpenSpace(AI *ai)
+0x0011C534,900,ai/ai_bsdb.c,,ai_AlgBsDblsShortCrossSlice,int ai_AlgBsDblsShortCrossSlice(AI *ai)
+0x0011C8B8,44,ai/ai_bsdb.c,,ai_AlgBsDblsShortCrossSliceNetDash,int ai_AlgBsDblsShortCrossSliceNetDash(AI *ai)
+0x0011C8E4,828,ai/ai_bsdb.c,,ai_AlgBsDblsShortCrossSpin,int ai_AlgBsDblsShortCrossSpin(AI *ai)
+0x0011CC20,892,ai/ai_bsdb.c,,ai_AlgBsDblsShortRevCrossSlice,int ai_AlgBsDblsShortRevCrossSlice(AI *ai)
+0x0011CF9C,44,ai/ai_bsdb.c,,ai_AlgBsDblsShortRevCrossSliceNetDash,int ai_AlgBsDblsShortRevCrossSliceNetDash(AI *ai)
+0x0011CFC8,820,ai/ai_bsdb.c,,ai_AlgBsDblsShortRevCrossSpin,int ai_AlgBsDblsShortRevCrossSpin(AI *ai)
+0x0011D2FC,964,ai/ai_bsdb.c,,ai_AlgBsDblsApproach,int ai_AlgBsDblsApproach(AI *ai)
+0x0011D6C0,596,ai/ai_bsdb.c,,ai_AlgBsDblsNormal,int ai_AlgBsDblsNormal(AI *ai)
+0x0011D914,684,ai/ai_bsdb.c,,ai_AlgBsDblsAsimotoFlat,int ai_AlgBsDblsAsimotoFlat(AI *ai)
+0x0011DBC0,644,ai/ai_bsdb.c,,ai_AlgBsDblsAsimotoSpin,int ai_AlgBsDblsAsimotoSpin(AI *ai)
+0x0011DE44,676,ai/ai_bsdb.c,,ai_AlgBsDblsAsimotoSlice,int ai_AlgBsDblsAsimotoSlice(AI *ai)
+0x0011E0E8,556,ai/ai_bsdb.c,,ai_AlgBsDblsFrontCenterSoft,int ai_AlgBsDblsFrontCenterSoft(AI *ai)
+0x0011E314,764,ai/ai_bsdb.c,,ai_AlgBsDblsFrontCenterHard,int ai_AlgBsDblsFrontCenterHard(AI *ai)
+0x0011E610,672,ai/ai_bsdb.c,,ai_AlgBsDblsTarget,int ai_AlgBsDblsTarget(AI *ai)
+0x0011E8B0,904,ai/ai_bsdb.c,,ai_AlgBsDblsCrossLob,int ai_AlgBsDblsCrossLob(AI *ai)
+0x0011EC38,880,ai/ai_bsdb.c,,ai_AlgBsDblsStraightLob,int ai_AlgBsDblsStraightLob(AI *ai)
+0x0011EFA8,584,ai/ai_bsdb.c,static,ai_ScoreBsDblsPlyrSkill,int ai_ScoreBsDblsPlyrSkill(AI *ai)
+0x0011F1F0,396,ai/ai_bsdb.c,static,ai_ScoreBsDblsPlyrShotSafety,int ai_ScoreBsDblsPlyrShotSafety(AI *ai)
+0x0011F37C,132,ai/ai_bsdb.c,static,ai_ScoreBsDblsGetTopTwo,int ai_ScoreBsDblsGetTopTwo(AI *ai)
+0x0011F400,304,ai/ai_bsdb.c,,ai_ScoreBsDblsPlyrStandPos,int ai_ScoreBsDblsPlyrStandPos(AI *ai)
+0x0011F530,336,ai/ai_bsdb.c,static,ai_ScoreBsDblsShotSpare,int ai_ScoreBsDblsShotSpare(AI *ai)
+0x0011F680,504,ai/ai_bsdb.c,static,ai_ScoreBsDblsCheckRecord,int ai_ScoreBsDblsCheckRecord(AI *ai)
+0x0011F878,352,ai/ai_bsdb.c,static,ai_BsDblsChkOpenSpace,int ai_BsDblsChkOpenSpace(AI *ai)
+0x0011F9D8,172,ai/ai_bsdb.c,static,ai_BsDblsSetTargetCourse,int ai_BsDblsSetTargetCourse(AI *ai)
+0x0011FA84,232,ai/ai_bsdb.c,static,ai_ScoreBsDblsApproachFrequency,int ai_ScoreBsDblsApproachFrequency(AI *ai)
+0x0011FB6C,388,ai/ai_bsdb.c,static,ai_BsDblsRecordScoreDisp,void ai_BsDblsRecordScoreDisp(AI *ai)
+0x0011FCF0,76,ai/ai_rtdb.c,,ai_AlgRtDblsIdle,int ai_AlgRtDblsIdle(AI *ai)
+0x0011FD3C,1252,ai/ai_rtdb.c,,ai_AlgRtDblsCrossRally,int ai_AlgRtDblsCrossRally(AI *ai)
+0x00120220,1380,ai/ai_rtdb.c,,ai_AlgRtDblsCrossHardHit,int ai_AlgRtDblsCrossHardHit(AI *ai)
+0x00120784,1244,ai/ai_rtdb.c,,ai_AlgRtDblsRevCrossRally,int ai_AlgRtDblsRevCrossRally(AI *ai)
+0x00120C60,1368,ai/ai_rtdb.c,,ai_AlgRtDblsRevCrossHardHit,int ai_AlgRtDblsRevCrossHardHit(AI *ai)
+0x001211B8,1208,ai/ai_rtdb.c,,ai_AlgRtDblsStraightHardHit,int ai_AlgRtDblsStraightHardHit(AI *ai)
+0x00121670,932,ai/ai_rtdb.c,,ai_AlgRtDblsOpenSpace,int ai_AlgRtDblsOpenSpace(AI *ai)
+0x00121A14,924,ai/ai_rtdb.c,,ai_AlgRtDblsShortCrossSlice,int ai_AlgRtDblsShortCrossSlice(AI *ai)
+0x00121DB0,44,ai/ai_rtdb.c,,ai_AlgRtDblsShortCrossSliceNetDash,int ai_AlgRtDblsShortCrossSliceNetDash(AI *ai)
+0x00121DDC,852,ai/ai_rtdb.c,,ai_AlgRtDblsShortCrossSpin,int ai_AlgRtDblsShortCrossSpin(AI *ai)
+0x00122130,916,ai/ai_rtdb.c,,ai_AlgRtDblsShortRevCrossSlice,int ai_AlgRtDblsShortRevCrossSlice(AI *ai)
+0x001224C4,44,ai/ai_rtdb.c,,ai_AlgRtDblsShortRevCrossSliceNetDash,int ai_AlgRtDblsShortRevCrossSliceNetDash(AI *ai)
+0x001224F0,844,ai/ai_rtdb.c,,ai_AlgRtDblsShortRevCrossSpin,int ai_AlgRtDblsShortRevCrossSpin(AI *ai)
+0x0012283C,592,ai/ai_rtdb.c,,ai_AlgRtDblsNormal,int ai_AlgRtDblsNormal(AI *ai)
+0x00122A8C,704,ai/ai_rtdb.c,,ai_AlgRtDblsAsimotoFlat,int ai_AlgRtDblsAsimotoFlat(AI *ai)
+0x00122D4C,632,ai/ai_rtdb.c,,ai_AlgRtDblsAsimotoSpin,int ai_AlgRtDblsAsimotoSpin(AI *ai)
+0x00122FC4,768,ai/ai_rtdb.c,,ai_AlgRtDblsAsimotoSlice,int ai_AlgRtDblsAsimotoSlice(AI *ai)
+0x001232C4,616,ai/ai_rtdb.c,,ai_AlgRtDblsFrontCenterSoft,int ai_AlgRtDblsFrontCenterSoft(AI *ai)
+0x0012352C,832,ai/ai_rtdb.c,,ai_AlgRtDblsFrontCenterHard,int ai_AlgRtDblsFrontCenterHard(AI *ai)
+0x0012386C,776,ai/ai_rtdb.c,,ai_AlgRtDblsTarget,int ai_AlgRtDblsTarget(AI *ai)
+0x00123B74,788,ai/ai_rtdb.c,,ai_AlgRtDblsCrossLob,int ai_AlgRtDblsCrossLob(AI *ai)
+0x00123E88,848,ai/ai_rtdb.c,,ai_AlgRtDblsStraightLob,int ai_AlgRtDblsStraightLob(AI *ai)
+0x001241D8,588,ai/ai_rtdb.c,static,ai_ScoreRtDblsPlyrSkill,int ai_ScoreRtDblsPlyrSkill(AI *ai)
+0x00124424,400,ai/ai_rtdb.c,static,ai_ScoreRtDblsPlyrShotSafety,int ai_ScoreRtDblsPlyrShotSafety(AI *ai)
+0x001245B4,132,ai/ai_rtdb.c,static,ai_ScoreRtDblsGetTopTwo,int ai_ScoreRtDblsGetTopTwo(AI *ai)
+0x00124638,304,ai/ai_rtdb.c,static,ai_ScoreRtDblsPlyrStandPos,int ai_ScoreRtDblsPlyrStandPos(AI *ai)
+0x00124768,336,ai/ai_rtdb.c,static,ai_ScoreRtDblsShotSpare,int ai_ScoreRtDblsShotSpare(AI *ai)
+0x001248B8,584,ai/ai_rtdb.c,static,ai_ScoreRtDblsCheckRecord,int ai_ScoreRtDblsCheckRecord(AI *ai)
+0x00124B00,372,ai/ai_rtdb.c,static,ai_RtDblsRecordScoreDisp,void ai_RtDblsRecordScoreDisp(AI *ai)
+0x00124C74,328,ai/ai_sv.c,,ai_AlgSvIdle,int ai_AlgSvIdle(AI *ai)
+0x00124DBC,1312,ai/ai_sv.c,,ai_AlgSvLeftFlat,int ai_AlgSvLeftFlat(AI *ai)
+0x001252DC,2324,ai/ai_sv.c,,ai_AlgSvLeftSlice,int ai_AlgSvLeftSlice(AI *ai)
+0x00125BF0,2220,ai/ai_sv.c,,ai_AlgSvLeftSpin,int ai_AlgSvLeftSpin(AI *ai)
+0x0012649C,1304,ai/ai_sv.c,,ai_AlgSvRightFlat,int ai_AlgSvRightFlat(AI *ai)
+0x001269B4,2176,ai/ai_sv.c,,ai_AlgSvRightSlice,int ai_AlgSvRightSlice(AI *ai)
+0x00127234,2216,ai/ai_sv.c,,ai_AlgSvRightSpin,int ai_AlgSvRightSpin(AI *ai)
+0x00127ADC,1360,ai/ai_sv.c,,ai_AlgSvTargetFlat,int ai_AlgSvTargetFlat(AI *ai)
+0x0012802C,1440,ai/ai_sv.c,,ai_AlgSvTargetSpin,int ai_AlgSvTargetSpin(AI *ai)
+0x001285CC,1620,ai/ai_sv.c,,ai_AlgSvTargetSlice,int ai_AlgSvTargetSlice(AI *ai)
+0x00128C20,696,ai/ai_sv.c,,ai_AlgSvSafety,int ai_AlgSvSafety(AI *ai)
+0x00128ED8,1004,ai/ai_sv.c,static,ai_ScoreSvPlyrStandPos,int ai_ScoreSvPlyrStandPos(AI *ai)
+0x001292C4,540,ai/ai_sv.c,static,ai_ScoreSvOppPlyrStandPos,int ai_ScoreSvOppPlyrStandPos(AI *ai)
+0x001294E0,420,ai/ai_sv.c,static,ai_ScoreSvServeMode,int ai_ScoreSvServeMode(AI *ai)
+0x00129684,600,ai/ai_sv.c,static,ai_ScoreSvPlyrSkill,int ai_ScoreSvPlyrSkill(AI *ai)
+0x001298DC,412,ai/ai_sv.c,static,ai_ScoreSvPlyrShotSafety,int ai_ScoreSvPlyrShotSafety(AI *ai)
+0x00129A78,248,ai/ai_sv.c,static,ai_ScoreSvPlyrConcentration,int ai_ScoreSvPlyrConcentration(AI *ai)
+0x00129B70,164,ai/ai_sv.c,static,ai_SvGetCourse,int ai_SvGetCourse(AI *ai)
+0x00129C14,360,ai/ai_team.c,static,ai_TeamSetParam,int ai_TeamSetParam(AI *ai)
+0x00129D7C,3220,ai/ai_team.c,static,ai_SearchShootPoint,void ai_SearchShootPoint(AI *ai)
+0x0012AA10,48,ai/ai_team.c,static,ai_team_AlgoIdle,int ai_team_AlgoIdle(AI *ai)
+0x0012AA40,812,ai/ai_team.c,static,ai_team_AlgoReturn,int ai_team_AlgoReturn(AI *ai)
+0x0012AD6C,52,ai/ai_team.c,static,ai_TeamSetAIType,"void ai_TeamSetAIType(AI *ai, int type)"
+0x0012ADA0,152,ai/ai_team.c,static,ai_team_SelectAlgo,int ai_team_SelectAlgo(AI *ai)
+0x0012AE38,140,ai/ai_team.c,,Ai_TeamAiExec,void Ai_TeamAiExec(AI *ai)
+0x0012AEC4,112,anm/exanim.c,,ExAnimSystemInit,RwBool ExAnimSystemInit(void)
+0x0012AF34,148,anm/exanim.c,static,ExAnimPlayDataGet,ExAnimPlayData *ExAnimPlayDataGet(void)
+0x0012AFC8,192,anm/exanim.c,static,ExAnimPlayDataDel,ExAnimPlayData *ExAnimPlayDataDel(ExAnimPlayData *exanimplaydata)
+0x0012B088,348,anm/exanim.c,static,ExAnimCallBack,"RhSkinAnimSkin *ExAnimCallBack(RhSkinAnimSkin *animskin, RHSKINANIMDATA *skinanim, void *data)"
+0x0012B1E4,268,anm/exanim.c,,ExAnimStart,"RhSkinAnimSkin *ExAnimStart(RhSkinAnimSkin *animskin, ExAnimData *exanimdata, RwInt32 loop, RwBool move, RwReal blendtime)"
+0x0012B2F0,152,anm/exanim.c,,ExAnimDataCreate,ExAnimData *ExAnimDataCreate(RwInt32 exanimunitnum)
+0x0012B388,80,anm/exanim.c,,ExAnimDataDestroy,ExAnimData *ExAnimDataDestroy(ExAnimData *exanimdata)
+0x0012B3D8,200,anm/exanim.c,,ExAnimStop,RwBool ExAnimStop(RhSkinAnimSkin *animskin)
+0x0012B4A0,184,anm/rhsknanm.c,,RhSkinAnimFrameInitialize,"int RhSkinAnimFrameInitialize(RhSkinAnimSkin *skin, RwFrame **frame_ptr_ary)"
+0x0012B558,64,anm/rhsknanm.c,,RaAtomicGetPos,RwV3d *RaAtomicGetPos(RpAtomic *atomic)
+0x0012B598,96,anm/rhsknanm.c,,RhSkinAnimSkinLoad,RhSkinAnimSkin *RhSkinAnimSkinLoad(RwChar *filename)
+0x0012B5F8,88,anm/rhsknanm.c,,RhSkinAnimSkinDestroy,RhSkinAnimSkin *RhSkinAnimSkinDestroy(RhSkinAnimSkin *animskin)
+0x0012B650,40,anm/rhsknanm.c,,RhSkinAnimLoad,RwBool RhSkinAnimLoad(RwChar *filename)
+0x0012B678,40,anm/rhsknanm.c,,RhSkinAnimDestroy,RwBool RhSkinAnimDestroy(RwChar *animname)
+0x0012B6A0,224,anm/rhsknanm.c,,RhSkinAnimPluginAttach,RwBool RhSkinAnimPluginAttach(void)
+0x0012B780,148,anm/rhsknanm.c,static,rhSkinAnimSkinGet,RhSkinAnimSkin *rhSkinAnimSkinGet(void)
+0x0012B814,120,anm/rhsknanm.c,static,rhSkinAnimSkinCreate,RhSkinAnimSkin *rhSkinAnimSkinCreate(void)
+0x0012B88C,48,anm/rhsknanm.c,static,rhSkinAnimSkinDestroy,RhSkinAnimSkin *rhSkinAnimSkinDestroy(RhSkinAnimSkin *animskin)
+0x0012B8BC,76,anm/rhsknanm.c,static,rhSkinAnimSkeletonLoopCallBack,"RpSkinSkeleton *rhSkinAnimSkeletonLoopCallBack(RpSkinSkeleton *skeleton, void *data)"
+0x0012B908,172,anm/rhsknanm.c,static,rhSkinAnimDataGet,RHSKINANIMDATA *rhSkinAnimDataGet(void)
+0x0012B9B4,288,anm/rhsknanm.c,,rhSkinAnimDataCrate,RHSKINANIMDATA *rhSkinAnimDataCrate(RhSkinAnimSkin *animskin)
+0x0012BAD4,468,anm/rhsknanm.c,,RhSkinAnimDataDestroy,"RHSKINANIMDATA *RhSkinAnimDataDestroy(RHSKINANIMDATA *skinanimdata, RhSkinAnimSkin *animskin)"
+0x0012BCA8,128,anm/rhsknanm.c,,RhSkinAnimSkinInitialize,RhSkinAnimSkin *RhSkinAnimSkinInitialize(RpClump *clump)
+0x0012BD28,268,anm/rhsknanm.c,,RhSkinAnimSkinGet,RhSkinAnimSkin *RhSkinAnimSkinGet(RpClump *clump)
+0x0012BE34,80,anm/rhsknanm.c,,RhSkinAnimSkinRemove,RpClump *RhSkinAnimSkinRemove(RhSkinAnimSkin *animskin)
+0x0012BE84,228,anm/rhsknanm.c,,rhSkinAnimSet,"RhSkinAnimSkin *rhSkinAnimSet(RhSkinAnimSkin *animskin, RHSKINANIMDATA *animdata)"
+0x0012BF68,556,anm/rhsknanm.c,static,rhSkinAnimStartAnimProt,"RhSkinAnimSkin *rhSkinAnimStartAnimProt(RhSkinAnimSkin *animskin, RwChar *name, RwReal starttime, RwReal endtime, RwReal speed, RwReal weight, RwInt32 loop, RwBool move)"
+0x0012C194,112,anm/rhsknanm.c,,RhSkinAnimDirectStartAnim,"RhSkinAnimSkin *RhSkinAnimDirectStartAnim(RhSkinAnimSkin *animskin, RwChar *name, RwReal starttime, RwReal endtime, RwReal speed, RwReal weight, RwInt32 loop, RwBool move)"
+0x0012C204,320,anm/rhsknanm.c,,RhSkinAnimStartAnim,"RhSkinAnimSkin *RhSkinAnimStartAnim(RhSkinAnimSkin *animskin, RwChar *name, RwReal starttime, RwReal endtime, RwReal speed, RwReal weight, RwInt32 loop, RwBool move, RwReal blendTime)"
+0x0012C344,76,anm/rhsknanm.c,static,rhSkinAnimSkeletonFrameCopy,"RpSkinSkeleton *rhSkinAnimSkeletonFrameCopy(RpSkinSkeleton *skeletondst, RpSkinSkeleton *skeletonsrc)"
+0x0012C390,300,anm/rhsknanm.c,static,rhSkinAnimAddTimeSupplement,"RhSkinAnimSkin *rhSkinAnimAddTimeSupplement(RhSkinAnimSkin *animskin, RwReal dtime)"
+0x0012C4BC,336,anm/rhsknanm.c,static,RhSkinSkeletonAddAnimTime,"RwBool RhSkinSkeletonAddAnimTime(RHSKINANIMDATA *animdata, RwReal dtime)"
+0x0012C60C,2292,anm/rhsknanm.c,static,rhSkinAnimAddTimeNormal,"RhSkinAnimSkin *rhSkinAnimAddTimeNormal(RhSkinAnimSkin *animskin, RwReal dtime)"
+0x0012CF00,356,anm/rhsknanm.c,static,rhSkinAnimSkeletonFrameBlend,"RpSkinSkeleton *rhSkinAnimSkeletonFrameBlend(RpSkinSkeleton *skeletondst, RpSkinSkeleton *skeletonsrc1, RpSkinSkeleton *skeletonsrc2, RwReal alpha)"
+0x0012D064,288,anm/rhsknanm.c,static,V3dBlend,"void V3dBlend(RwV3d *out, RwV3d *in1, RwV3d *in2, RwReal alpha)"
+0x0012D184,204,anm/rhsknanm.c,,RhSkinAnimAddTime,"RhSkinAnimSkin *RhSkinAnimAddTime(RhSkinAnimSkin *animskin, RwReal dtime)"
+0x0012D250,100,anm/rhsknanm.c,,RhSkinAnimStopAllAnims,RhSkinAnimSkin *RhSkinAnimStopAllAnims(RhSkinAnimSkin *animskin)
+0x0012D2B4,68,anm/rhsknanm.c,,RhSkinAnimIsPlaying,RwBool RhSkinAnimIsPlaying(RhSkinAnimSkin *animskin)
+0x0012D2F8,72,anm/rhsknanm.c,,RhSkinAnimSetTerminateCallBack,"RHSKINANIMDATA *RhSkinAnimSetTerminateCallBack(RHSKINANIMDATA *animdata, RhSkinAnimCallBack rhskinanimcallback, void *data)"
+0x0012D340,272,anm/rhsknanm.c,,RhSkinAnimGetCurrentAnimFrame,RwReal RhSkinAnimGetCurrentAnimFrame(RhSkinAnimSkin *animskin)
+0x0012D450,76,anm/rhsknanm.c,static,rhAtomicGo,"RwBool rhAtomicGo(RpAtomic *atomic, RwV3d *vector)"
+0x0012D49C,112,anm/rhsknanm.c,,RhSkinAnimGetTotalTime,RwInt32 RhSkinAnimGetTotalTime(RhSkinAnimSkin *animskin)
+0x0012D50C,192,anm/rhsknanm.c,,RhSkinAnimGetAnimFrame,"RwInt32 RhSkinAnimGetAnimFrame(RhSkinAnimSkin *animskin, RwChar *name)"
+0x0012D5CC,180,anm/rhsknanm.c,,rhSkinAnimChangeSpeed,"void rhSkinAnimChangeSpeed(RhSkinAnimSkin *animskin, RwChar *name, RwReal speed)"
+0x0012D680,180,anm/rhsknanm.c,,rhSkinAnimChangeWeight,"void rhSkinAnimChangeWeight(RhSkinAnimSkin *animskin, RwChar *name, RwReal weight)"
+0x0012D734,168,anm/rhsknanm.c,,RhSkinAnimStopAnim,"void RhSkinAnimStopAnim(RhSkinAnimSkin *animskin, RwChar *name)"
+0x0012D7DC,188,anm/rhsknanm.c,,RhSkinAnimIsAnimPlaying,"RwBool RhSkinAnimIsAnimPlaying(RhSkinAnimSkin *animskin, RwChar *name)"
+0x0012D898,680,anm/rhsknanm.c,,rhSkinAnimTransAnim,"RhSkinAnimSkin *rhSkinAnimTransAnim(RhSkinAnimSkin *animskin, RwChar *name, RwReal starttime, RwReal endtime, RwReal speed, RwReal weight, RwInt32 loop, RwBool move)"
+0x0012DB40,92,anm/rhsknanm.c,,RSASSERT,int RSASSERT(int value)
+0x0012DB9C,352,anm/rhsknfrm.c,,RhSkinFrameGetFrame,"RwFrame *RhSkinFrameGetFrame(RhSkinAnimSkin *animskin, RwInt32 id)"
+0x0012DCFC,48,anm/rhsknfrm.c,,RhSkinFrameGetNumFrames,RwInt32 RhSkinFrameGetNumFrames(RhSkinAnimSkin *animskin)
+0x0012DD2C,176,anm/rhsknfrm.c,,RhSkinFrameInitialize,RhSkinAnimSkin *RhSkinFrameInitialize(RhSkinAnimSkin *animskin)
+0x0012DDDC,388,anm/rhsknfrm.c,,RhSkinFrameCopyFrames,"RwBool RhSkinFrameCopyFrames(RhSkinAnimSkin *animskindst, RhSkinAnimSkin *animskinsrc)"
+0x0012DF60,196,anm/sanmcomp.c,,SkinAnimCompCacheInit,int SkinAnimCompCacheInit(void)
+0x0012E024,324,anm/sanmcomp.c,static,SkinAnimCompCacheDecRefCnt,int SkinAnimCompCacheDecRefCnt(RpSkinAnim *skinanim)
+0x0012E168,600,anm/sanmcomp.c,static,SkinAnimCompCacheRegist,"int SkinAnimCompCacheRegist(RpSkinAnim *skinanim, SKINANIMCOMPDATA *skinanimcompdata)"
+0x0012E3C0,256,anm/sanmcomp.c,static,SkinAnimCompCacheSearch,RpSkinAnim *SkinAnimCompCacheSearch(SKINANIMCOMPDATA *skinanimcompdata)
+0x0012E4C0,288,anm/sanmcomp.c,,SkinAnimCompCacheTerm,int SkinAnimCompCacheTerm(void)
+0x0012E5E0,144,anm/sanmcomp.c,static,SkinAnimCompCompressLimitMax,"RwInt32 SkinAnimCompCompressLimitMax(RwInt32 num, RwInt32 max)"
+0x0012E670,304,anm/sanmcomp.c,static,SkinAnimCompCompressQuat,"void SkinAnimCompCompressQuat(SKINANIMCOMPQUAT *skinanimcompquat, RtQuat *quat)"
+0x0012E7A0,240,anm/sanmcomp.c,static,SkinAnimCompCompressVector,"void SkinAnimCompCompressVector(SKINANIMCOMPVECTOR *skinanimcompvector, RwV3d *vector)"
+0x0012E890,172,anm/sanmcomp.c,static,SkinAnimCompCompressTime,RwUInt32 SkinAnimCompCompressTime(RwReal time)
+0x0012E93C,124,anm/sanmcomp.c,static,SkinAnimCompCompressFrame,"void SkinAnimCompCompressFrame(SKINANIMCOMPFRAME *skinanimcompframe, RpSkinFrame *skinframe)"
+0x0012E9B8,280,anm/sanmcomp.c,,SkinAnimCompCompress,"void SkinAnimCompCompress(SKINANIMCOMPDATA *skinanimcompdata, RpSkinAnim *skinanim)"
+0x0012EAD0,200,anm/sanmcomp.c,static,SkinAnimCompExpandQuat,"void SkinAnimCompExpandQuat(RtQuat *quat, SKINANIMCOMPQUAT *skinanimcompquat)"
+0x0012EB98,160,anm/sanmcomp.c,static,SkinAnimCompExpandVector,"void SkinAnimCompExpandVector(RwV3d *vector, SKINANIMCOMPVECTOR *skinanimcompvector)"
+0x0012EC38,52,anm/sanmcomp.c,static,SkinAnimCompExpandTime,RwReal SkinAnimCompExpandTime(RwInt32 time)
+0x0012EC6C,132,anm/sanmcomp.c,static,SkinAnimCompExpandFrame,"void SkinAnimCompExpandFrame(RpSkinFrame *skinframe, SKINANIMCOMPFRAME *skinanimcompframe)"
+0x0012ECF0,280,anm/sanmcomp.c,,SkinAnimCompExpand,"void SkinAnimCompExpand(RpSkinAnim *skinanim, SKINANIMCOMPDATA *skinanimcompdata)"
+0x0012EE08,124,anm/sanmcomp.c,,SkinAnimCompDataCreate,SKINANIMCOMPDATA *SkinAnimCompDataCreate(RwInt32 n)
+0x0012EE84,80,anm/sanmcomp.c,,SkinAnimCompDataDestroy,RwBool SkinAnimCompDataDestroy(SKINANIMCOMPDATA *skinanimcompdata)
+0x0012EED4,84,anm/sanmcomp.c,,SkinAnimCompCompressCreate,SKINANIMCOMPDATA *SkinAnimCompCompressCreate(RpSkinAnim *skinanim)
+0x0012EF28,136,anm/sanmcomp.c,,SkinAnimCompDataCreate2,RpSkinAnim *SkinAnimCompDataCreate2(RwInt32 n)
+0x0012EFB0,60,anm/sanmcomp.c,,SkinAnimCompDataDestroy2,RwBool SkinAnimCompDataDestroy2(RpSkinAnim *skinanim)
+0x0012EFEC,128,anm/sanmcomp.c,,SkinAnimCompExpandCreate,RpSkinAnim *SkinAnimCompExpandCreate(SKINANIMCOMPDATA *skinanimcompdata)
+0x0012F06C,216,anm/sanmdata.c,,SkinAnimSetBuff,void SkinAnimSetBuff(void *addr)
+0x0012F144,160,anm/sanmdata.c,,SkinAnimDataInit,RwBool SkinAnimDataInit(void)
+0x0012F1E4,164,anm/sanmdata.c,,SkinAnimGet,SKINANIMDATA *SkinAnimGet(RwChar *animname)
+0x0012F288,88,anm/skinanim.c,,SkinSystemInit,RwBool SkinSystemInit(void)
+0x0012F2E0,224,anm/skinanim.c,,SkinClumpLoad,RpClump *SkinClumpLoad(RwChar *filename)
+0x0012F3C0,60,anm/skinanim.c,,SkinClumpDestroy,RpClump *SkinClumpDestroy(RpClump *skinclump)
+0x0012F3FC,104,anm/skinanim.c,,SkinAnimLoad,SKINANIMDATA *SkinAnimLoad(RwChar *filename)
+0x0012F464,60,anm/skinanim.c,,SkinAnimDestroy,SKINANIMDATA *SkinAnimDestroy(SKINANIMDATA *skinanimdata)
+0x0012F4A0,88,anm/skinanim.c,static,GetFirstAtomicCallback,"RwObject *GetFirstAtomicCallback(RwObject *pObject, void *pData)"
+0x0012F4F8,168,anm/skinanim.c,,SkinAtomicSet,RpAtomic *SkinAtomicSet(RpClump *skinclump)
+0x0012F5A0,136,anm/skinanim.c,,SkinAtomicRemove,RpClump *SkinAtomicRemove(RpAtomic *skinatomic)
+0x0012F628,164,anm/skinanim.c,,SkinAtomicSetSub,"RpAtomic *SkinAtomicSetSub(RpClump *skinclump, RpAtomic *atomicorigianl)"
+0x0012F6CC,104,anm/skinanim.c,,SkinAtomicRemoveSub,RpClump *SkinAtomicRemoveSub(RpAtomic *skinatomic)
+0x0012F734,128,anm/skinanim.c,,SkinGetAtomicFromClump,RpAtomic *SkinGetAtomicFromClump(RpClump *skinclump)
+0x0012F7B4,124,anm/skinanim.c,,SkinGetFromClump,RpSkin *SkinGetFromClump(RpClump *skinclump)
+0x0012F830,172,anm/skinanim.c,,SkinGetSkeletonFromClump,RpSkinSkeleton *SkinGetSkeletonFromClump(RpClump *skinclump)
+0x0012F8DC,80,anm/skinanim.c,,SkinAnimSet,"RwBool SkinAnimSet(RpSkin *skin, SKINANIMDATA *skinanimdata)"
+0x0012F92C,80,anm/skinanim.c,,SkinSkeletonAnimSet,"RwBool SkinSkeletonAnimSet(RpSkinSkeleton *skeleton, SKINANIMDATA *skinanimcompdata)"
+0x0012F97C,72,anm/skinanim.c,,SkinSkeletonAnimRemove,RwBool SkinSkeletonAnimRemove(RpSkinSkeleton *skeleton)
+0x0012F9C4,128,anm/skinanim.c,,SkinAnimUpdate,"RwBool SkinAnimUpdate(RpSkin *skin, RwReal dtime)"
+0x0012FA44,104,anm/skinanim.c,,SkinSkeletonAnimUpdate,"RwBool SkinSkeletonAnimUpdate(RpSkinSkeleton *skeleton, RwReal dtime)"
+0x0012FAAC,788,main/main.c,,main,int main(void)
+0x0012FDC0,136,main/main.c,static,main_ExitAll,void main_ExitAll(void)
+0x0012FE48,448,main/main.c,static,main_InitRw,void main_InitRw(void)
+0x00130008,76,main/main.c,,main_VinFunc,int main_VinFunc(int arg)
+0x00130054,80,main/main.c,,main_VoutFunc,int main_VoutFunc(int ca)
+0x001300A4,72,main/main.c,,MAIN_WaitVSync,void MAIN_WaitVSync(int cnt)
+0x001300EC,520,main/main.c,static,main_InitDriver,void main_InitDriver(void)
+0x001302F4,36,main/main.c,,MAIN_GetFPS,int MAIN_GetFPS(void)
+0x00130318,56,main/main.c,,MAIN_SetFPS,int MAIN_SetFPS(int fps)
+0x00130350,232,main/main.c,static,main_DrwNowLoading,void main_DrwNowLoading(void)
+0x00130438,44,main/main.c,,MAIN_SetVagSw,void MAIN_SetVagSw(int sw)
+0x00130464,156,main/main.c,,MAIN_CheckIOPFreeMem,void MAIN_CheckIOPFreeMem(void)
+0x00130500,36,main/main.c,,MAIN_GetMinIOPFreeMem,int MAIN_GetMinIOPFreeMem(void)
+0x00130524,200,ball/ball.c,,BALL_InitShot,void BALL_InitShot(BALL *ball)
+0x001305EC,1776,ball/ball.c,,ball_NetProc,"int ball_NetProc(BALL *ball, float chk_net_ofst, Cort *cort)"
+0x00130CDC,296,ball/ball.c,,BALL_Rotate,void BALL_Rotate(BALL *ball)
+0x00130E04,4448,ball/ball.c,,BALL_Move,"void BALL_Move(BALL *ball, float chk_net_ofst, int calc_bound, Cort *cort)"
+0x00131F64,1628,ball/ball.c,,BALL_MoveFast,void BALL_MoveFast(BALL *ball)
+0x001325C0,2496,ball/ball.c,,BALL_MoveFastChkNet,"void BALL_MoveFastChkNet(BALL *ball, float chk_net_ofst, int max_cnt, Cort *cort)"
+0x00132F80,36,calg/calg.c,,CALG_Keep,void CALG_Keep(Calg *calg)
+0x00132FA4,3128,calg/calg.c,,CALG_PadControl,void CALG_PadControl(Calg *calg)
+0x00133BDC,96,calg/calg.c,,CALG_Watch,void CALG_Watch(Calg *calg)
+0x00133C3C,708,calg/calg.c,,CALG_FlyNormal,void CALG_FlyNormal(Calg *calg)
+0x00133F00,724,calg/calg.c,,CALG_MoveLinear,void CALG_MoveLinear(Calg *calg)
+0x001341D4,724,calg/calg.c,,CALG_MoveLinearFromNowWatch,void CALG_MoveLinearFromNowWatch(Calg *calg)
+0x001344A8,1336,calg/calg.c,,CALG_MoveRotate,void CALG_MoveRotate(Calg *calg)
+0x001349E0,316,calg/calg.c,,CALG_Exec,"void CALG_Exec(Calg *calg, CalgFunc **usr_func_tbl)"
+0x00134B1C,344,calg/calg.c,,CALG_Init,"void CALG_Init(Calg *calg, Cam *cam)"
+0x00134C74,572,calg/calg.c,,CALG_SetCamByView,void CALG_SetCamByView(Calg *calg)
+0x00134EB0,116,calg/calg.c,,CALG_SetFocus,"void CALG_SetFocus(Calg *calg, float val)"
+0x00134F24,64,calg/calg.c,,CALG_SetDefaultFocus,void CALG_SetDefaultFocus(Calg *calg)
+0x00134F64,708,cam/cam.c,,CAM_InitMdul,"int CAM_InitMdul(RpWorld *world, int num, int width, int height)"
+0x00135228,148,cam/cam.c,,CAM_TermMdul,int CAM_TermMdul(void)
+0x001352BC,276,cam/cam.c,,CAM_Init,"int CAM_Init(Cam *cam, int no)"
+0x001353D0,196,cam/cam.c,,CAM_Term,int CAM_Term(Cam *cam)
+0x00135494,104,cam/cam.c,,CAM_SetCurrent,int CAM_SetCurrent(Cam *cam)
+0x001354FC,88,cam/cam.c,,CAM_Clear,int CAM_Clear(void)
+0x00135554,88,cam/cam.c,,CAM_ClearZ,int CAM_ClearZ(void)
+0x001355AC,112,cam/cam.c,,CAM_Begin,int CAM_Begin(void)
+0x0013561C,88,cam/cam.c,,CAM_End,int CAM_End(void)
+0x00135674,84,cam/cam.c,,CAM_ShowRaster,void CAM_ShowRaster(void)
+0x001356C8,36,cam/cam.c,,CAM_GetCurrent,Cam *CAM_GetCurrent(void)
+0x001356EC,480,cam/cam.c,,CAM_SetRwCamera,void CAM_SetRwCamera(Cam *cam)
+0x001358CC,164,cam/cam.c,static,cam_SetWindow,"void cam_SetWindow(RwCamera *rwcam, int x, int y, int w, int h)"
+0x00135970,64,cam/cam.c,static,cam_SetNearClip,"void cam_SetNearClip(RwCamera *rwcam, float f)"
+0x001359B0,64,cam/cam.c,static,cam_SetFarClip,"void cam_SetFarClip(RwCamera *rwcam, float f)"
+0x001359F0,64,cam/cam.c,static,cam_SetFog,"void cam_SetFog(RwCamera *rwcam, float dist)"
+0x00135A30,128,cam/cam.c,static,cam_SetFocus,"void cam_SetFocus(RwCamera *rwcam, float fx, float fy)"
+0x00135AB0,148,cam/cam.c,,CAM_SetRwParam,void CAM_SetRwParam(Cam *cam)
+0x00135B44,80,cam/cam.c,,CAM_SetNearClip,"void CAM_SetNearClip(Cam *cam, float f)"
+0x00135B94,80,cam/cam.c,,CAM_SetFarClip,"void CAM_SetFarClip(Cam *cam, float f)"
+0x00135BE4,68,cam/cam.c,,CAM_SetFog,"void CAM_SetFog(Cam *cam, float dist)"
+0x00135C28,100,cam/cam.c,,CAM_SetFocusXY,"void CAM_SetFocusXY(Cam *cam, float fx, float fy)"
+0x00135C8C,68,cam/cam.c,,CAM_SetDefaultFocus,void CAM_SetDefaultFocus(Cam *cam)
+0x00135CD0,80,cam/cam.c,,CAM_SetFocus,"void CAM_SetFocus(Cam *cam, float f)"
+0x00135D20,184,cam/cam.c,,CAM_ChangeWorld,"void CAM_ChangeWorld(RpWorld *old_world, RpWorld *new_world)"
+0x00135DD8,276,cam/cam.c,,CAM_WatchPnt,"void CAM_WatchPnt(Cam *cam, MagVec *p)"
+0x00135EEC,220,cam/cam.c,,CAM_TransRWCoord,"void CAM_TransRWCoord(Cam *cam, MagVec *dst, MagVec *pos)"
+0x00135FC8,312,cam/cam.c,,CAM_Trans2D,"void CAM_Trans2D(Cam *cam, MagVec *dst, MagVec *src)"
+0x00136100,120,cam/cam.c,,CAM_DirectToCam,"void CAM_DirectToCam(Cam *cam, MagVec *dst, MagVec *src)"
+0x00136178,224,cdrom/cdrom.c,,Cdrom_InitFileSystem,"void Cdrom_InitFileSystem(void *buf, int size)"
+0x00136258,124,cdrom/cdrom.c,,Cdrom_ReadDummyFile,int Cdrom_ReadDummyFile(char *fname)
+0x001362D4,68,cdrom/cdrom.c,,Cdrom_ReleaseDummyFile,void Cdrom_ReleaseDummyFile(void)
+0x00136318,44,cdrom/cdrom.c,,Cdrom_SetDummyFileList,void Cdrom_SetDummyFileList(char **list)
+0x00136344,432,cdrom/cdrom.c,,Cdrom_IsDummyFile,int Cdrom_IsDummyFile(char *fname)
+0x001364F4,168,cdrom/cdrom.c,,Cdrom_ReadMrgFile,"int Cdrom_ReadMrgFile(char *fname, int size)"
+0x0013659C,172,cdrom/cdrom.c,,Cdrom_ReadMrgFile2,"int Cdrom_ReadMrgFile2(char *fname, void *buf, int size)"
+0x00136648,84,cdrom/cdrom.c,,Cdrom_SetMrgFileAdr,void Cdrom_SetMrgFileAdr(void *buf)
+0x0013669C,60,cdrom/cdrom.c,,Cdrom_ReleaseMrgFile,int Cdrom_ReleaseMrgFile(void)
+0x001366D8,48,cdrom/cdrom.c,,Cdrom_ReleaseMrgFile2,int Cdrom_ReleaseMrgFile2(void)
+0x00136708,76,cdrom/cdrom.c,,Cdrom_GetMrgFileNum,int Cdrom_GetMrgFileNum(void)
+0x00136754,156,cdrom/cdrom.c,,Cdrom_GetMrgFilePtr,void *Cdrom_GetMrgFilePtr(int idx)
+0x001367F0,92,cdrom/cdrom.c,,Cdrom_GetMrgFileSize,int Cdrom_GetMrgFileSize(int idx)
+0x0013684C,88,cdrom/cdrom.c,,Cdrom_MrgFileGetName,char *Cdrom_MrgFileGetName(int idx)
+0x001368A4,636,cdrom/cdrom.c,,Cdrom_GetMrgFileIdx,int Cdrom_GetMrgFileIdx(char *fname)
+0x00136B20,96,cdrom/cdrom.c,,Cdrom_GetMrgFileAdr,void *Cdrom_GetMrgFileAdr(char *fname)
+0x00136B80,36,cdrom/cdrom.c,,Cdrom_GetMrgFileTopAdr,void *Cdrom_GetMrgFileTopAdr(void)
+0x00136BA4,48,cdrom/cdrom.c,,cdrom_SearchSectorTbl,"void cdrom_SearchSectorTbl(sceCdlFILE *dst, char *fname)"
+0x00136BD4,560,cdrom/cdrom.c,,Cdrom_ConvCdFnameAlways,"void Cdrom_ConvCdFnameAlways(char *fname, int flag)"
+0x00136E04,64,cdrom/cdrom.c,,Cdrom_ConvCdFname,"void Cdrom_ConvCdFname(char *fname, int flag)"
+0x00136E44,100,cdrom/cdrom.c,,Cdrom_AddFilePath,"void Cdrom_AddFilePath(char *outfile, char *filename)"
+0x00136EA8,1012,cdrom/cdrom.c,,Cdrom_LoadFile,"int Cdrom_LoadFile(char *fname, void *adr, int mode)"
+0x0013729C,220,cdrom/cdrom.c,,cdrom_LoadFileStart,void cdrom_LoadFileStart(void)
+0x00137378,196,cdrom/cdrom.c,,Cdrom_IsLoadFileEnd,int Cdrom_IsLoadFileEnd(void)
+0x0013743C,244,cdrom/cdrom.c,,Cdrom_LoadFileHeapSize,"void *Cdrom_LoadFileHeapSize(char *filename, int size)"
+0x00137530,132,cdrom/cdrom.c,,Cdrom_LoadIrx,int Cdrom_LoadIrx(char *fname)
+0x001375B4,72,cdrom/cdrom.c,,Cdrom_RwStreamOpen,"RwStream *Cdrom_RwStreamOpen(RwStreamType type, RwStreamAccessType accessType, void *data)"
+0x001375FC,64,cdrom/cdrom.c,,Cdrom_RwStreamClose,"RwBool Cdrom_RwStreamClose(RwStream *stream, void *data)"
+0x0013763C,312,cdrom/cdrom.c,,Cdrom_Fexist,RwBool Cdrom_Fexist(char *name)
+0x00137774,1512,cdrom/cdrom.c,,Cdrom_Fopen,"void *Cdrom_Fopen(char *name, char *access)"
+0x00137D5C,264,cdrom/cdrom.c,,Cdrom_Fclose,int Cdrom_Fclose(void *fptr)
+0x00137E64,676,cdrom/cdrom.c,,Cdrom_Fread,"size_t Cdrom_Fread(void *adr, size_t size, size_t count, void *fptr)"
+0x00138108,144,cdrom/cdrom.c,,Cdrom_Fwrite,"size_t Cdrom_Fwrite(void *adr, size_t size, size_t count, void *fptr)"
+0x00138198,80,cdrom/cdrom.c,,Cdrom_Fgets,"char *Cdrom_Fgets(char *bufer, int maxLen, void *fptr)"
+0x001381E8,72,cdrom/cdrom.c,,Cdrom_Fputs,"int Cdrom_Fputs(char *bufer, void *fptr)"
+0x00138230,328,cdrom/cdrom.c,,Cdrom_Feof,int Cdrom_Feof(void *fptr)
+0x00138378,680,cdrom/cdrom.c,,Cdrom_Fseek,"int Cdrom_Fseek(void *fptr, long offset, int origin)"
+0x00138620,64,cdrom/cdrom.c,,Cdrom_Fflush,int Cdrom_Fflush(void *fptr)
+0x00138660,324,cdrom/cdrom.c,,Cdrom_RwChgFileInterface,void Cdrom_RwChgFileInterface(RwFileFunctions *p)
+0x001387A4,44,cdrom/cdrom.c,,Cdrom_FileExist,void Cdrom_FileExist(int flag)
+0x001387D0,36,cdrom/cdrom.c,,Cdrom_GetFixedBufAdr,void *Cdrom_GetFixedBufAdr(void)
+0x001387F4,56,cdrom/cdrom.c,,Cdrom_SetFixedBufEnableSw,int Cdrom_SetFixedBufEnableSw(int sw)
+0x0013882C,36,cdrom/cdrom.c,,Cdrom_GetFixedBufEnableSw,int Cdrom_GetFixedBufEnableSw(void)
+0x00138850,1796,cdrom/cdrom.c,,cdrom_DecordCmpRun,"int cdrom_DecordCmpRun(void *adr, int s)"
+0x00138F54,112,compress/decode.c,,Cmprs_CheckSignature,int Cmprs_CheckSignature(void *adrs)
+0x00138FC4,192,compress/decode.c,,Cmprs_GetVersion,int Cmprs_GetVersion(void *adrs)
+0x00139084,244,compress/decode.c,,Compress_GetDecodeSize,size_t Compress_GetDecodeSize(void *data)
+0x00139178,96,compress/decode.c,,Compress_DecodeDataHeap,void *Compress_DecodeDataHeap(void *s)
+0x001391D8,868,compress/decode.c,,Compress_DecodeData,"size_t Compress_DecodeData(void *d, void *s)"
+0x0013953C,104,compress/decode.c,static,read_2,DWORD read_2(void)
+0x001395A4,192,compress/decode.c,static,read_4,DWORD read_4(void)
+0x00139664,184,compress/decode.c,static,DecodeNoCompress,void *DecodeNoCompress(int algo)
+0x0013971C,496,compress/decode.c,static,DecodeSlide,void *DecodeSlide(int algo)
+0x0013990C,828,compress/decode.c,static,DecodeRunLen,void *DecodeRunLen(int algo)
+0x00139C48,40,bmp/bmp.c,,Bmp_GetFileHeader,BmpFileHeader *Bmp_GetFileHeader(void *adrs)
+0x00139C70,92,bmp/bmp.c,,Bmp_GetInfoHeader,BmpInfoHeader *Bmp_GetInfoHeader(void *adrs)
+0x00139CCC,96,bmp/bmp.c,,Bmp_CheckFileHeader,int Bmp_CheckFileHeader(void *adrs)
+0x00139D2C,44,bmp/bmp.c,,Bmp_GetClut,void *Bmp_GetClut(void *adrs)
+0x00139D58,84,bmp/bmp.c,,Bmp_GetImage,void *Bmp_GetImage(void *adrs)
+0x00139DAC,508,cort/cort.c,,CORT_Init,"void CORT_Init(Cort *cort, int type, int is_singles)"
+0x00139FA8,240,cort/cort.c,,CORT_GetNetHeight,"float CORT_GetNetHeight(Cort *cort, float x)"
+0x0013A098,280,cort/cort.c,,CORT_IsOut,"int CORT_IsOut(float x, float z)"
+0x0013A1B0,460,cort/cort.c,,CORT_IsGiriGiriIn,"int CORT_IsGiriGiriIn(float x, float z, float dist)"
+0x0013A37C,168,cort/cort.c,,CORT_IsFault,"int CORT_IsFault(float x, float z)"
+0x0013A424,60,cort/cort.c,,CORT_GetSurface,int CORT_GetSurface(int type)
+0x0013A460,60,cort/cort.c,,CORT_IsOutdoor,int CORT_IsOutdoor(int type)
+0x0013A49C,60,cort/cort.c,,CORT_GetCortTime,int CORT_GetCortTime(int type)
+0x0013A4D8,44,dbg/dbg.c,,DBG_SetErrCbFunc,void DBG_SetErrCbFunc(DbgErrCbFunc *err_cb_func)
+0x0013A504,52,dbg/dbg.c,,DBG_Err,"void DBG_Err(char *str, void *var1, void *var2, void *var3)"
+0x0013A538,124,dbg/dbg.c,,DBG_FatalErr,"void DBG_FatalErr(char *str, void *var1, void *var2, void *var3)"
+0x0013A5B4,52,dbg/dbg.c,,dbg,"int dbg(int v1, int v2, int v3, int v4)"
+0x0013A5E8,216,dbg/dbg_font.c,,DBG_FontInitialize2,void DBG_FontInitialize2(DbgFont *font)
+0x0013A6C0,80,dbg/dbg_font.c,,DBG_FontInitialize,void DBG_FontInitialize(DbgFont *font)
+0x0013A710,84,dbg/dbg_font.c,,DBG_FontFinalize2,void DBG_FontFinalize2(DbgFont *font)
+0x0013A764,72,dbg/dbg_font.c,,DBG_FontFinalize,void DBG_FontFinalize(DbgFont *font)
+0x0013A7AC,1288,dbg/dbg_font.c,,DBG_FontPrint,"void DBG_FontPrint(DbgFont *font, RwInt32 x, RwInt32 y, RwChar *format, ...)"
+0x0013ACB4,144,dbg/dbg_font.c,,DBG_FontSetColor,"void DBG_FontSetColor(DbgFont *font, RwRGBA *fore)"
+0x0013AD44,180,dbg/dbg_font.c,,DBG_FontSetColors,"void DBG_FontSetColors(DbgFont *font, RwRGBA *fore, RwRGBA *back)"
+0x0013ADF8,68,dbg/dbg_font.c,,DBG_FontGetCharset,RtCharset *DBG_FontGetCharset(DbgFont *font)
+0x0013AE3C,68,dbg/dbg_font.c,,DBG_FontGetForegroundColor,RwRGBA *DBG_FontGetForegroundColor(DbgFont *font)
+0x0013AE80,68,dbg/dbg_font.c,,DBG_FontGetBackgroundColor,RwRGBA *DBG_FontGetBackgroundColor(DbgFont *font)
+0x0013AEC4,40,dbg/dbg_font.c,,DBG_FontGetInfoAdr,DbgFont *DBG_FontGetInfoAdr(void)
+0x0013AEEC,76,dsound/dsound.c,,DSOUND_InitModule,void DSOUND_InitModule(void)
+0x0013AF38,32,dsound/dsound.c,,DSOUND_DebugPrint,void DSOUND_DebugPrint(void)
+0x0013AF58,1236,dsound/dsound.c,,DSOUND_InitData,void DSOUND_InitData(int language_no)
+0x0013B42C,684,dsound/dsound.c,,DSOUND_DebugMenuSe,void DSOUND_DebugMenuSe(int flgFirst)
+0x0013B6D8,280,dsound/dsound.c,,DSOUND_DebugMenuStream,void DSOUND_DebugMenuStream(int flgFirst)
+0x0013B7F0,272,dsound/dsound.c,,DSOUND_DebugMenuVag,void DSOUND_DebugMenuVag(int flgFirst)
+0x0013B900,380,dsound/dsound.c,,DSOUND_DebugMenu,void DSOUND_DebugMenu(void)
+0x0013BA7C,48,dsound/dsound.c,,DSOUND_Exec,void DSOUND_Exec(void)
+0x0013BAAC,32,dsound/dsound.c,,DSOUND_Quit,void DSOUND_Quit(void)
+0x0013BACC,84,dsound/dsound.c,,DSOUND_GetVoiceSize,int DSOUND_GetVoiceSize(int no)
+0x0013BB20,116,game/game.c,,game_PhaseInit,void game_PhaseInit(Game *game)
+0x0013BB94,300,game/game.c,,game_PhaseDrwInit,void game_PhaseDrwInit(Game *game)
+0x0013BCC0,36,game/game.c,,game_PhaseSlctLanguage,void game_PhaseSlctLanguage(Game *game)
+0x0013BCE4,1096,game/game.c,,game_PhaseChkMemCard,void game_PhaseChkMemCard(Game *game)
+0x0013C12C,652,game/game.c,,game_PhaseTitle,void game_PhaseTitle(Game *game)
+0x0013C3B8,1332,game/game.c,,game_PhaseMovie,void game_PhaseMovie(Game *game)
+0x0013C8EC,3948,game/game.c,,game_PhaseModeSlct,void game_PhaseModeSlct(Game *game)
+0x0013D858,56,game/game.c,,game_PhaseTrLevSlct,void game_PhaseTrLevSlct(Game *game)
+0x0013D890,36,game/game.c,,game_PhaseMiniSlct,void game_PhaseMiniSlct(Game *game)
+0x0013D8B4,908,game/game.c,,game_PhaseGameformSlct,void game_PhaseGameformSlct(Game *game)
+0x0013DC40,1380,game/game.c,,game_PhaseVsSlct,void game_PhaseVsSlct(Game *game)
+0x0013E1A4,1312,game/game.c,,game_PhaseSetSlct,void game_PhaseSetSlct(Game *game)
+0x0013E6C4,844,game/game.c,,game_PhaseCourtSlct,void game_PhaseCourtSlct(Game *game)
+0x0013EA10,56,game/game.c,,game_PhaseCharaSlct,void game_PhaseCharaSlct(Game *game)
+0x0013EA48,56,game/game.c,,game_PhaseOption,void game_PhaseOption(Game *game)
+0x0013EA80,56,game/game.c,,game_PhaseWstartEntry,void game_PhaseWstartEntry(Game *game)
+0x0013EAB8,56,game/game.c,,game_PhaseNameEntry,void game_PhaseNameEntry(Game *game)
+0x0013EAF0,56,game/game.c,,game_PhasePhysical,void game_PhasePhysical(Game *game)
+0x0013EB28,56,game/game.c,,game_PhaseQandA,void game_PhaseQandA(Game *game)
+0x0013EB60,56,game/game.c,,game_PhasePlyrTypeSlct,void game_PhasePlyrTypeSlct(Game *game)
+0x0013EB98,56,game/game.c,,game_PhaseStyleSlct,void game_PhaseStyleSlct(Game *game)
+0x0013EBD0,56,game/game.c,,game_PhaseNtnltySlct,void game_PhaseNtnltySlct(Game *game)
+0x0013EC08,56,game/game.c,,game_PhaseFormSlct,void game_PhaseFormSlct(Game *game)
+0x0013EC40,56,game/game.c,,game_PhaseTourSlct,void game_PhaseTourSlct(Game *game)
+0x0013EC78,588,game/game.c,,game_PhaseInitDemo,void game_PhaseInitDemo(Game *game)
+0x0013EEC4,2024,game/game.c,,game_PhaseInitMatch,void game_PhaseInitMatch(Game *game)
+0x0013F6AC,356,game/game.c,,game_PhaseIntroMatch,void game_PhaseIntroMatch(Game *game)
+0x0013F810,184,game/game.c,,game_PhaseInitSet,void game_PhaseInitSet(Game *game)
+0x0013F8C8,292,game/game.c,,game_PhaseInitGame,void game_PhaseInitGame(Game *game)
+0x0013F9EC,612,game/game.c,,game_PhaseInitPoint,void game_PhaseInitPoint(Game *game)
+0x0013FC50,1652,game/game.c,,game_PhaseInitService,void game_PhaseInitService(Game *game)
+0x001402C4,924,game/game.c,,game_PhaseIntroVs,void game_PhaseIntroVs(Game *game)
+0x00140660,3116,game/game.c,,game_PhaseInGame,void game_PhaseInGame(Game *game)
+0x0014128C,3132,game/game.c,,game_PhaseReplay,void game_PhaseReplay(Game *game)
+0x00141EC8,1376,game/game.c,,game_PhaseEmotion,void game_PhaseEmotion(Game *game)
+0x00142428,1336,game/game.c,,game_PhaseResult,void game_PhaseResult(Game *game)
+0x00142960,396,game/game.c,,game_PhaseLose,void game_PhaseLose(Game *game)
+0x00142AEC,396,game/game.c,,game_PhaseChanpionship,void game_PhaseChanpionship(Game *game)
+0x00142C78,128,game/game.c,,game_PhaseAllClear,void game_PhaseAllClear(Game *game)
+0x00142CF8,728,game/game.c,,game_PhaseGrowth,void game_PhaseGrowth(Game *game)
+0x00142FD0,2292,game/game.c,,game_PhaseRanking,void game_PhaseRanking(Game *game)
+0x001438C4,1848,game/game.c,,game_PhaseEnding,void game_PhaseEnding(Game *game)
+0x00143FFC,412,game/game.c,,game_PhaseAbortGame,void game_PhaseAbortGame(Game *game)
+0x00144198,36,game/game.c,,game_PhaseTerm,void game_PhaseTerm(Game *game)
+0x001441BC,48,game/game.c,,game_PhaseExit,void game_PhaseExit(Game *game)
+0x001441EC,1108,game/game.c,,GAME_Exec,int GAME_Exec(int *init_flag)
+0x00144640,376,game/game_boy.c,,game_LoadBoy,void game_LoadBoy(Game *game)
+0x001447B8,2876,game/game_boy.c,,game_DrwHead,void game_DrwHead(Game *game)
+0x001452F4,2028,game/game_boy.c,,game_SetBoyLight,void game_SetBoyLight(Game *game)
+0x00145AE0,176,game/game_boy.c,,game_GetBoyPos,MagVec game_GetBoyPos(Game *game)
+0x00145B90,176,game/game_boy.c,,game_GetBoy3Pos,MagVec game_GetBoy3Pos(Game *game)
+0x00145C40,3368,game/game_boy.c,,game_DrwBoy1,void game_DrwBoy1(Game *game)
+0x00146968,1108,game/game_boy.c,,game_DrwBoy2,void game_DrwBoy2(Game *game)
+0x00146DBC,1304,game/game_boy.c,,game_DrwBoy3,void game_DrwBoy3(Game *game)
+0x001472D4,140,game/game_boy.c,,game_DrwBoy,void game_DrwBoy(Game *game)
+0x00147360,1268,game/game_boy.c,,game_DrwBallForBallBoy,"void game_DrwBallForBallBoy(Game *game, MagVec *ball_p, MagVec *ball_r, int alpha, float k)"
+0x00147854,60,game/game_boy.c,,game_GetJudgeNum,int game_GetJudgeNum(int type)
+0x00147890,260,game/game_anm.c,,game_SetPanmPlayInfo,"void game_SetPanmPlayInfo(PANM *panm, int index, float start, float end, float speed)"
+0x00147994,628,game/game_anm.c,,game_AnmGetRunSpeed,"float game_AnmGetRunSpeed(PANM *panm, int direct)"
+0x00147C08,540,game/game_anm.c,,game_AnmCheckShot,"int game_AnmCheckShot(Game *game, int plyr_no)"
+0x00147E24,412,game/game_anm.c,,game_AnmIsKick,"int game_AnmIsKick(Game *game, int plyr_no)"
+0x00147FC0,292,game/game_anm.c,,game_AnmIsFunbari,"int game_AnmIsFunbari(Game *game, int plyr_no)"
+0x001480E4,324,game/game_anm.c,,game_AnimIsMove,"int game_AnimIsMove(Game *game, int plyr_no)"
+0x00148228,796,game/game_anm.c,,game_AnimGetDirect,"int game_AnimGetDirect(Game *game, int plyr_no, int direct_num, float x, float y)"
+0x00148544,332,game/game_anm.c,,game_AnimGetMoveData,"GameAnimMoveData game_AnimGetMoveData(PANM *panm, int index)"
+0x00148690,600,game/game_anm.c,,game_AnimGetShotData,"GameAnimShotData game_AnimGetShotData(PANM *panm, int index)"
+0x001488E8,284,game/game_anm.c,,game_AnimGetRotation,"float game_AnimGetRotation(Game *game, int plyr_no, MagVec *cur, MagVec *end)"
+0x00148A04,44,game/game_anm.c,,game_AnimIsTosUpTime,"int game_AnimIsTosUpTime(Game *game, int plyr_no)"
+0x00148A30,392,game/game_anm.c,,game_IsSmash,"int game_IsSmash(Game *game, PANM *panm)"
+0x00148BB8,100,game/game_anm.c,,game_AnmChangeStatus,"void game_AnmChangeStatus(Game *game, int plyr_no, int status)"
+0x00148C1C,32,game/game_anm.c,,game_AnmDummy,void game_AnmDummy(void)
+0x00148C3C,592,game/game_anm.c,,game_AnimCheckRacketHit,"int game_AnimCheckRacketHit(Game *game, int plyr_no)"
+0x00148E8C,72,game/game_anm.c,,game_GetForwardIndex,int game_GetForwardIndex(int step)
+0x00148ED4,500,game/game_anm.c,,game_AnimGetMoveStepLock,"int game_AnimGetMoveStepLock(Game *game, int plyr_no)"
+0x001490C8,936,game/game_anm.c,,game_AnimCheckSwingTime,"int game_AnimCheckSwingTime(Game *game, int plyr_no)"
+0x00149470,376,game/game_anm.c,,game_CheckStayShot,BOOL game_CheckStayShot(PANM *panm)
+0x001495E8,1188,game/game_anm.c,,game_AnimCheckShotPos,"int game_AnimCheckShotPos(Game *game, int plyr_no, MagVec *check_p, MagVec *shot_p, MagVec *vec)"
+0x00149A8C,1240,game/game_anm.c,,game_AnimCheckMakeShiftMoveIndex,"int game_AnimCheckMakeShiftMoveIndex(Game *game, int plyr_no, int index, int check_frame)"
+0x00149F64,3676,game/game_anm.c,,game_AnimCheckMakeShiftMove,"int game_AnimCheckMakeShiftMove(Game *game, int plyr_no, int shot_type, int run_mode, int good)"
+0x0014ADC0,1832,game/game_anm.c,,game_AnimGetShotIndex,"int game_AnimGetShotIndex(PANM *panm, int type, int hand, int height, int level)"
+0x0014B4E8,1604,game/game_anm.c,,game_AdjustHitPos,"void game_AdjustHitPos(Game *game, PANM *panm, float rct_y, float rct_z, BOOL max_height)"
+0x0014BB2C,3848,game/game_anm.c,,game_AnimSetShotParamSub,"void game_AnimSetShotParamSub(Game *game, PANM *panm, int index, int level, int hand, int height, int max_height, BOOL adjust_z)"
+0x0014CA34,248,game/game_anm.c,,game_AnimSetShotParam,"void game_AnimSetShotParam(Game *game, PANM *panm, int index, int level, int hand, int height, int max_height, BOOL adjust_z)"
+0x0014CB2C,1320,game/game_anm.c,,game_AnmGetShotHand,"int game_AnmGetShotHand(Game *game, int plyr_no, int type)"
+0x0014D054,380,game/game_anm.c,,game_GetMaxHeightLevel,"int game_GetMaxHeightLevel(PANM *panm, int type, int dist)"
+0x0014D1D0,1288,game/game_anm.c,,game_AnmGetShotHeight,"int game_AnmGetShotHeight(Game *game, int plyr_no, int type, int fore, int dist_level)"
+0x0014D6D8,1928,game/game_anm.c,,game_AnmGetShotHeightY,"int game_AnmGetShotHeightY(Game *game, int plyr_no, int type, int fore, int mode)"
+0x0014DE60,3236,game/game_anm.c,,game_CheckSmash,"int game_CheckSmash(Game *game, PANM *panm, int fore)"
+0x0014EB04,764,game/game_anm.c,,game_CheckGood,"int game_CheckGood(Game *game, PANM *panm, int fore)"
+0x0014EE00,840,game/game_anm.c,,game_AnmCheckCrash,"int game_AnmCheckCrash(Game *game, int plyr_no)"
+0x0014F148,4644,game/game_anm.c,,game_SetShotAnim,"int game_SetShotAnim(Game *game, int plyr_no, int type)"
+0x0015036C,180,game/game_anm.c,,game_InitPanmShot,void game_InitPanmShot(PANM *panm)
+0x00150420,1572,game/game_anm.c,,game_SetLockAnim,"void game_SetLockAnim(Game *game, int plyr_no)"
+0x00150A44,280,game/game_anm.c,,game_AnmIsPairShot,"int game_AnmIsPairShot(Game *game, int plyr_no)"
+0x00150B5C,2536,game/game_anm.c,,game_AnmIndexWait,"int game_AnmIndexWait(Game *game, int plyr_no)"
+0x00151544,420,game/game_anm.c,,game_AdjServiceMvRange,"void game_AdjServiceMvRange(PLYR *plyr, float *sx, float *ex)"
+0x001516E8,2432,game/game_anm.c,,game_AnmIndexMove,"int game_AnmIndexMove(Game *game, int plyr_no)"
+0x00152068,216,game/game_anm.c,,game_AnmIndexService,"int game_AnmIndexService(Game *game, int plyr_no)"
+0x00152140,1928,game/game_anm.c,,game_AnmIndexShot,"int game_AnmIndexShot(Game *game, int plyr_no)"
+0x001528C8,4900,game/game_anm.c,,game_AnmIndexLock,"int game_AnmIndexLock(Game *game, int plyr_no)"
+0x00153BEC,232,game/game_anm.c,,game_AnmIndexEmotion,"int game_AnmIndexEmotion(Game *game, int plyr_no)"
+0x00153CD4,40,game/game_anm.c,,game_AnmCheckMoveEnablePos,"void game_AnmCheckMoveEnablePos(Game *game, int plyr_no)"
+0x00153CFC,40,game/game_anm.c,,game_AnmCheckMoveEnablePosWall,"void game_AnmCheckMoveEnablePosWall(Game *game, int plyr_no)"
+0x00153D24,1680,game/game_anm.c,,game_AnmStatWait,"int game_AnmStatWait(Game *game, int plyr_no)"
+0x001543B4,1672,game/game_anm.c,,game_AnmStatMove,"int game_AnmStatMove(Game *game, int plyr_no)"
+0x00154A3C,832,game/game_anm.c,,game_AnmStatLock,"int game_AnmStatLock(Game *game, int plyr_no)"
+0x00154D7C,160,game/game_anm.c,,game_AnmStatService,"int game_AnmStatService(Game *game, int plyr_no)"
+0x00154E1C,3852,game/game_anm.c,,game_AnmStatShot,"int game_AnmStatShot(Game *game, int plyr_no)"
+0x00155D28,44,game/game_anm.c,,game_AnmStatEmotion,"int game_AnmStatEmotion(Game *game, int plyr_no)"
+0x00155D54,4212,game/game_anm.c,,game_GetAnimStatus,"int game_GetAnimStatus(Game *game, int plyr_no)"
+0x00156DC8,160,game/game_anm.c,,game_GetAnimIndex,"int game_GetAnimIndex(Game *game, int plyr_no, int status)"
+0x00156E68,428,game/game_anm.c,,game_GetBlendIndex,int game_GetBlendIndex(PANM *panm)
+0x00157014,644,game/game_anm.c,,game_GetAnimTestIndex,"int game_GetAnimTestIndex(Game *game, int plyr_no, int status)"
+0x00157298,36,game/game_anm.c,,game_AnmChangeIndex,void game_AnmChangeIndex(Game *game)
+0x001572BC,5680,game/game_anm.c,,game_AnimExec,void game_AnimExec(Game *game)
+0x001588EC,348,game/game_anm.c,,game_AnimProc,void game_AnimProc(Game *game)
+0x00158A48,264,game/game_cam.c,,calg_SetFocusInterp,"void calg_SetFocusInterp(Calg *calg, float st, float ed, int time)"
+0x00158B50,440,game/game_cam.c,,calg_ExecFocusInterp,BOOL calg_ExecFocusInterp(Calg *calg)
+0x00158D08,192,game/game_cam.c,,calg_SetWatchInterpTime,"void calg_SetWatchInterpTime(Calg *calg, float p_time, float t_time)"
+0x00158DC8,480,game/game_cam.c,,calg_ExecWatchInterp,BOOL calg_ExecWatchInterp(Calg *calg)
+0x00158FA8,368,game/game_cam.c,,calg_SetPlyrOfstPos,"void calg_SetPlyrOfstPos(PLYR *plyr, MagVec *dst, float x, float y, float z, float sgn)"
+0x00159118,288,game/game_cam.c,,calg_OfstV,"MagVec calg_OfstV(PLYR *plyr, float dist, float ang, float y, float sgn)"
+0x00159238,144,game/game_cam.c,,game_CalgSetRndSgn,void game_CalgSetRndSgn(Calg *calg)
+0x001592C8,364,game/game_cam.c,,game_GetBonePos,"MagVec game_GetBonePos(Game *game, int plyr_no, int bone_no)"
+0x00159434,172,game/game_cam.c,,game_CamSetCurIdx,"void game_CamSetCurIdx(Game *game, int idx)"
+0x001594E0,496,game/game_cam.c,,game_GetPlyr2dPos,"void game_GetPlyr2dPos(Calg *calg, PLYR *plyr, MagVec *dst, MagVec *src)"
+0x001596D0,4024,game/game_cam.c,,game_CalcAllinView,void game_CalcAllinView(Calg *calg)
+0x0015A688,312,game/game_cam.c,,game_CalgAll,void game_CalgAll(Calg *calg)
+0x0015A7C0,1248,game/game_cam.c,,game_CalgBustShot,void game_CalgBustShot(Calg *calg)
+0x0015ACA0,836,game/game_cam.c,,game_CalgMinamitaniA,void game_CalgMinamitaniA(Calg *calg)
+0x0015AFE4,776,game/game_cam.c,,game_CalgMinamitaniB,void game_CalgMinamitaniB(Calg *calg)
+0x0015B2EC,796,game/game_cam.c,,game_CalgMinamitaniC,void game_CalgMinamitaniC(Calg *calg)
+0x0015B608,1380,game/game_cam.c,,game_CalgMinamitaniD,void game_CalgMinamitaniD(Calg *calg)
+0x0015BB6C,780,game/game_cam.c,,game_CalgWatchPlayer,void game_CalgWatchPlayer(Calg *calg)
+0x0015BE78,1308,game/game_cam.c,,game_CalgService,void game_CalgService(Calg *calg)
+0x0015C394,972,game/game_cam.c,,game_CalgService2,void game_CalgService2(Calg *calg)
+0x0015C760,452,game/game_cam.c,,game_CalgBirdView,void game_CalgBirdView(Calg *calg)
+0x0015C924,296,game/game_cam.c,,game_CalgWideAll,void game_CalgWideAll(Calg *calg)
+0x0015CA4C,272,game/game_cam.c,,game_CalgLowAll,void game_CalgLowAll(Calg *calg)
+0x0015CB5C,320,game/game_cam.c,,game_CalgHighAll,void game_CalgHighAll(Calg *calg)
+0x0015CC9C,540,game/game_cam.c,,game_CalgChaseBall,void game_CalgChaseBall(Calg *calg)
+0x0015CEB8,324,game/game_cam.c,,game_CalgBehindPlayer,void game_CalgBehindPlayer(Calg *calg)
+0x0015CFFC,232,game/game_cam.c,,game_CalgIntroVs,void game_CalgIntroVs(Calg *calg)
+0x0015D0E4,552,game/game_cam.c,,game_CalgRplyFixed,void game_CalgRplyFixed(Calg *calg)
+0x0015D30C,536,game/game_cam.c,,game_CalgLookDown,void game_CalgLookDown(Calg *calg)
+0x0015D524,400,game/game_cam.c,,game_CalgTraining,void game_CalgTraining(Calg *calg)
+0x0015D6B4,396,game/game_cam.c,,game_CalgCoach,void game_CalgCoach(Calg *calg)
+0x0015D840,1240,game/game_cam.c,,game_CalgCoach2,void game_CalgCoach2(Calg *calg)
+0x0015DD18,212,game/game_cam.c,,game_CalgMusic,void game_CalgMusic(Calg *calg)
+0x0015DDEC,212,game/game_cam.c,,game_CalgShooting,void game_CalgShooting(Calg *calg)
+0x0015DEC0,56,game/game_cam.c,,_game_CalgReplay1,void _game_CalgReplay1(Calg *calg)
+0x0015DEF8,56,game/game_cam.c,,_game_CalgReplay2,void _game_CalgReplay2(Calg *calg)
+0x0015DF30,56,game/game_cam.c,,_game_CalgReplay3,void _game_CalgReplay3(Calg *calg)
+0x0015DF68,56,game/game_cam.c,,_game_CalgReplay4,void _game_CalgReplay4(Calg *calg)
+0x0015DFA0,56,game/game_cam.c,,_game_CalgReplay5,void _game_CalgReplay5(Calg *calg)
+0x0015DFD8,56,game/game_cam.c,,_game_CalgReplay6,void _game_CalgReplay6(Calg *calg)
+0x0015E010,56,game/game_cam.c,,_game_CalgReplay7,void _game_CalgReplay7(Calg *calg)
+0x0015E048,56,game/game_cam.c,,_game_CalgReplay8,void _game_CalgReplay8(Calg *calg)
+0x0015E080,56,game/game_cam.c,,_game_CalgReplay9,void _game_CalgReplay9(Calg *calg)
+0x0015E0B8,1324,game/game_cam.c,,game_CalgReplayC1,void game_CalgReplayC1(Calg *calg)
+0x0015E5E4,1212,game/game_cam.c,,game_CalgReplayC2,void game_CalgReplayC2(Calg *calg)
+0x0015EAA0,1080,game/game_cam.c,,game_CalgReplayA1,void game_CalgReplayA1(Calg *calg)
+0x0015EED8,584,game/game_cam.c,,game_CalgReplayB1,void game_CalgReplayB1(Calg *calg)
+0x0015F120,1116,game/game_cam.c,,game_CalgReplayA2,void game_CalgReplayA2(Calg *calg)
+0x0015F57C,852,game/game_cam.c,,game_CalgReplayB2,void game_CalgReplayB2(Calg *calg)
+0x0015F8D0,892,game/game_cam.c,,game_CalgReplayD2,void game_CalgReplayD2(Calg *calg)
+0x0015FC4C,764,game/game_cam.c,,game_CalgReplayD3,void game_CalgReplayD3(Calg *calg)
+0x0015FF48,832,game/game_cam.c,,game_CalgReplayD4,void game_CalgReplayD4(Calg *calg)
+0x00160288,1320,game/game_cam.c,,game_CalgReplayD5,void game_CalgReplayD5(Calg *calg)
+0x001607B0,956,game/game_cam.c,,game_CalgReplayB3,void game_CalgReplayB3(Calg *calg)
+0x00160B6C,748,game/game_cam.c,,game_CalgReplayB4,void game_CalgReplayB4(Calg *calg)
+0x00160E58,1584,game/game_cam.c,,game_CalgReplayA5,void game_CalgReplayA5(Calg *calg)
+0x00161488,168,game/game_cam.c,,game_CalgReplayB5,void game_CalgReplayB5(Calg *calg)
+0x00161530,1248,game/game_cam.c,,game_CalgReplayD7,void game_CalgReplayD7(Calg *calg)
+0x00161A10,1568,game/game_cam.c,,game_CalgReplayD6,void game_CalgReplayD6(Calg *calg)
+0x00162030,844,game/game_cam.c,,game_CalgReplayB6,void game_CalgReplayB6(Calg *calg)
+0x0016237C,168,game/game_cam.c,,game_CalgReplayB7,void game_CalgReplayB7(Calg *calg)
+0x00162424,1016,game/game_cam.c,,game_CalgReplayB8,void game_CalgReplayB8(Calg *calg)
+0x0016281C,676,game/game_cam.c,,game_CalgReplayA8,void game_CalgReplayA8(Calg *calg)
+0x00162AC0,1500,game/game_cam.c,,game_CalgReplayA7,void game_CalgReplayA7(Calg *calg)
+0x0016309C,1040,game/game_cam.c,,game_CalgReplayA6,void game_CalgReplayA6(Calg *calg)
+0x001634AC,168,game/game_cam.c,,game_CalgReplayD1,void game_CalgReplayD1(Calg *calg)
+0x00163554,812,game/game_cam.c,,game_CalgReplayE1,void game_CalgReplayE1(Calg *calg)
+0x00163880,984,game/game_cam.c,,game_CalgReplayE2,void game_CalgReplayE2(Calg *calg)
+0x00163C58,1312,game/game_cam.c,,game_CalgReplayE3,void game_CalgReplayE3(Calg *calg)
+0x00164178,204,game/game_cam.c,,game_CalgReplayE4,void game_CalgReplayE4(Calg *calg)
+0x00164244,204,game/game_cam.c,,game_CalgReplayE5,void game_CalgReplayE5(Calg *calg)
+0x00164310,204,game/game_cam.c,,game_CalgReplayE6,void game_CalgReplayE6(Calg *calg)
+0x001643DC,204,game/game_cam.c,,game_CalgReplayE7,void game_CalgReplayE7(Calg *calg)
+0x001644A8,204,game/game_cam.c,,game_CalgReplayE8,void game_CalgReplayE8(Calg *calg)
+0x00164574,204,game/game_cam.c,,game_CalgReplayE9,void game_CalgReplayE9(Calg *calg)
+0x00164640,204,game/game_cam.c,,game_CalgReplayE10,void game_CalgReplayE10(Calg *calg)
+0x0016470C,204,game/game_cam.c,,game_CalgReplayE11,void game_CalgReplayE11(Calg *calg)
+0x001647D8,204,game/game_cam.c,,game_CalgReplayE12,void game_CalgReplayE12(Calg *calg)
+0x001648A4,56,game/game_cam.c,,_game_CalgDemoReplay00,void _game_CalgDemoReplay00(Calg *calg)
+0x001648DC,56,game/game_cam.c,,_game_CalgDemoReplay01,void _game_CalgDemoReplay01(Calg *calg)
+0x00164914,56,game/game_cam.c,,_game_CalgDemoReplay02,void _game_CalgDemoReplay02(Calg *calg)
+0x0016494C,1004,game/game_cam.c,,game_Calg175,void game_Calg175(Calg *calg)
+0x00164D38,1204,game/game_cam.c,,game_Calg176,void game_Calg176(Calg *calg)
+0x001651EC,880,game/game_cam.c,,game_Calg177,void game_Calg177(Calg *calg)
+0x0016555C,1320,game/game_cam.c,,game_Calg178,void game_Calg178(Calg *calg)
+0x00165A84,1208,game/game_cam.c,,game_Calg179,void game_Calg179(Calg *calg)
+0x00165F3C,744,game/game_cam.c,,game_Calg180,void game_Calg180(Calg *calg)
+0x00166224,788,game/game_cam.c,,game_Calg181,void game_Calg181(Calg *calg)
+0x00166538,648,game/game_cam.c,,game_Calg182,void game_Calg182(Calg *calg)
+0x001667C0,960,game/game_cam.c,,game_Calg183,void game_Calg183(Calg *calg)
+0x00166B80,708,game/game_cam.c,,game_Calg184,void game_Calg184(Calg *calg)
+0x00166E44,692,game/game_cam.c,,game_Calg185,void game_Calg185(Calg *calg)
+0x001670F8,1024,game/game_cam.c,,game_Calg186,void game_Calg186(Calg *calg)
+0x001674F8,1468,game/game_cam.c,,game_Calg187,void game_Calg187(Calg *calg)
+0x00167AB4,808,game/game_cam.c,,game_Calg188,void game_Calg188(Calg *calg)
+0x00167DDC,1012,game/game_cam.c,,game_Calg189,void game_Calg189(Calg *calg)
+0x001681D0,980,game/game_cam.c,,game_Calg192,void game_Calg192(Calg *calg)
+0x001685A4,980,game/game_cam.c,,game_Calg193,void game_Calg193(Calg *calg)
+0x00168978,1076,game/game_cam.c,,game_Calg194,void game_Calg194(Calg *calg)
+0x00168DAC,836,game/game_cam.c,,game_Calg195,void game_Calg195(Calg *calg)
+0x001690F0,1088,game/game_cam.c,,game_Calg196,void game_Calg196(Calg *calg)
+0x00169530,804,game/game_cam.c,,game_Calg197,void game_Calg197(Calg *calg)
+0x00169854,980,game/game_cam.c,,game_Calg199,void game_Calg199(Calg *calg)
+0x00169C28,980,game/game_cam.c,,game_Calg200,void game_Calg200(Calg *calg)
+0x00169FFC,1124,game/game_cam.c,,game_Calg201,void game_Calg201(Calg *calg)
+0x0016A460,816,game/game_cam.c,,game_Calg202,void game_Calg202(Calg *calg)
+0x0016A790,696,game/game_cam.c,,game_Calg203,void game_Calg203(Calg *calg)
+0x0016AA48,1024,game/game_cam.c,,game_Calg204,void game_Calg204(Calg *calg)
+0x0016AE48,872,game/game_cam.c,,game_Calg205,void game_Calg205(Calg *calg)
+0x0016B1B0,804,game/game_cam.c,,game_Calg210,void game_Calg210(Calg *calg)
+0x0016B4D4,1032,game/game_cam.c,,game_Calg211,void game_Calg211(Calg *calg)
+0x0016B8DC,812,game/game_cam.c,,game_Calg300,void game_Calg300(Calg *calg)
+0x0016BC08,1024,game/game_cam.c,,game_Calg301,void game_Calg301(Calg *calg)
+0x0016C008,572,game/game_cam.c,,game_Calg302,void game_Calg302(Calg *calg)
+0x0016C244,992,game/game_cam.c,,game_Calg303,void game_Calg303(Calg *calg)
+0x0016C624,940,game/game_cam.c,,game_Calg304,void game_Calg304(Calg *calg)
+0x0016C9D0,36,game/game_cam.c,,game_Calg207A,void game_Calg207A(Calg *calg)
+0x0016C9F4,36,game/game_cam.c,,game_Calg207B,void game_Calg207B(Calg *calg)
+0x0016CA18,36,game/game_cam.c,,game_Calg207C,void game_Calg207C(Calg *calg)
+0x0016CA3C,104,game/game_cam.c,,game_DispCalgInfo,void game_DispCalgInfo(Game *game)
+0x0016CAA4,876,game/game_cam.c,,game_CalgExec,void game_CalgExec(Game *game)
+0x0016CE10,2436,game/game_cm2.c,,game_CalgReplay1,void game_CalgReplay1(Calg *calg)
+0x0016D794,3920,game/game_cm2.c,,game_CalgReplay2,void game_CalgReplay2(Calg *calg)
+0x0016E6E4,3356,game/game_cm2.c,,game_CalgReplay3,void game_CalgReplay3(Calg *calg)
+0x0016F400,3472,game/game_cm2.c,,game_CalgReplay4,void game_CalgReplay4(Calg *calg)
+0x00170190,1952,game/game_cm2.c,,game_CalgReplay5,void game_CalgReplay5(Calg *calg)
+0x00170930,4040,game/game_cm2.c,,game_CalgReplay6,void game_CalgReplay6(Calg *calg)
+0x001718F8,3844,game/game_cm2.c,,game_CalgReplay7,void game_CalgReplay7(Calg *calg)
+0x001727FC,1676,game/game_cm2.c,,game_CalgReplay8_C1,"void game_CalgReplay8_C1(RwInt32 last_event, Calg *calg, Game *game)"
+0x00172E88,148,game/game_cm2.c,,game_CalgReplay8_C2,"void game_CalgReplay8_C2(RwInt32 last_event, Calg *calg, Game *game)"
+0x00172F1C,400,game/game_cm2.c,,game_CalgReplay8,void game_CalgReplay8(Calg *calg)
+0x001730AC,232,game/game_cm2.c,,game_CalgReplay9,void game_CalgReplay9(Calg *calg)
+0x00173194,8712,game/game_cm2.c,,game_CalgDemoReplay00,void game_CalgDemoReplay00(Calg *calg)
+0x0017539C,752,game/game_cm2.c,,game_CalgDemoReplay01,void game_CalgDemoReplay01(Calg *calg)
+0x0017568C,8288,game/game_cm2.c,,game_CalgDemoReplay02,void game_CalgDemoReplay02(Calg *calg)
+0x001776EC,2260,game/game_cm2.c,,game_CalgControl,"BOOL game_CalgControl(Calg *calg, CALG_CONTROL *cc, float *cnt)"
+0x00177FC0,1572,game/game_cm2.c,,game_SetVec,"void game_SetVec(Calg *calg, DWORD flag, MagVec *mv)"
+0x001785E4,236,game/game_cm2.c,,game_GetUpVec,"BOOL game_GetUpVec(MagVec *start, MagVec *end, RwReal *add)"
+0x001786D0,392,game/game_cm2.c,,game_GetUpPos,"RwInt32 game_GetUpPos(float *mpos, float tpos, float add)"
+0x00178858,420,game/game_cm2.c,,game_GetRplyLastIndx,"RwInt32 game_GetRplyLastIndx(Game *game, RwInt32 *last_event, RwInt32 *event_num)"
+0x001789FC,1164,game/game_cs.c,,game_SprCSAlgRotateWiper,"void game_SprCSAlgRotateWiper(Game *game, Tsk *tsk, float k)"
+0x00178E88,388,game/game_cs.c,,game_SprCSAlgExpandRect,"void game_SprCSAlgExpandRect(Game *game, Tsk *tsk, float k)"
+0x0017900C,820,game/game_cs.c,,game_SprCSAlgSlide8Rect,"void game_SprCSAlgSlide8Rect(Game *game, Tsk *tsk, float k)"
+0x00179340,524,game/game_cs.c,,game_SprCSAlgGridExpand,"void game_SprCSAlgGridExpand(Game *game, Tsk *tsk, float k)"
+0x0017954C,896,game/game_cs.c,,game_SprCSAlgRotReductionGrid,"void game_SprCSAlgRotReductionGrid(Game *game, Tsk *tsk, float k)"
+0x001798CC,1440,game/game_cs.c,,game_SprCSAlgRotateY360,"void game_SprCSAlgRotateY360(Game *game, Tsk *tsk, float k)"
+0x00179E6C,1080,game/game_cs.c,,game_SprCSAlgRotateY90,"void game_SprCSAlgRotateY90(Game *game, Tsk *tsk, float k)"
+0x0017A2A4,832,game/game_cs.c,,game_SprCSAlgSplit4Rect,"void game_SprCSAlgSplit4Rect(Game *game, Tsk *tsk, float k)"
+0x0017A5E4,648,game/game_cs.c,,game_SprCSAlgAlphaDiagonal,"void game_SprCSAlgAlphaDiagonal(Game *game, Tsk *tsk, float k)"
+0x0017A86C,704,game/game_cs.c,,game_SprCSAlgRotateBorderLine,"void game_SprCSAlgRotateBorderLine(Game *game, Tsk *tsk, float k)"
+0x0017AB2C,144,game/game_cs.c,,game_SprCSAlgCrossFade,"void game_SprCSAlgCrossFade(Game *game, Tsk *tsk, float k)"
+0x0017ABBC,120,game/game_cs.c,,game_SprCSAlgFrameBlur,"void game_SprCSAlgFrameBlur(Game *game, Tsk *tsk, float k)"
+0x0017AC34,476,game/game_cs.c,,game_SprCSTskChangeScene,void game_SprCSTskChangeScene(Tsk *tsk)
+0x0017AE10,752,game/game_cs.c,,game_SetChangeSceneTsk,void game_SetChangeSceneTsk(Game *game)
+0x0017B100,56,game/game_cs.c,,game_SprCSDelChangeSceneTsk,void game_SprCSDelChangeSceneTsk(void)
+0x0017B138,124,game/game_cs.c,,game_IsSkipSceneOk,BOOL game_IsSkipSceneOk(void)
+0x0017B1B4,1632,game/game_bne.c,,game_WatchBall,"void game_WatchBall(Game *game, PLYR *plyr, RhSkinAnimSkin *animskin)"
+0x0017B814,668,game/game_bne.c,,game_BoneRotate,"void game_BoneRotate(Game *game, PLYR *plyr, RhSkinAnimSkin *animskin)"
+0x0017BAB0,3448,game/game_bne.c,,game_MoveHair,"void game_MoveHair(Game *game, PLYR *plyr, RhSkinAnimSkin *animskin)"
+0x0017C828,3484,game/game_bne.c,,game_StretchArms,"void game_StretchArms(Game *game, int plyr_no)"
+0x0017D5C4,1028,game/game_bne.c,,game_RotateLeftHand,"void game_RotateLeftHand(RhSkinAnimSkin *animskin, float sgn)"
+0x0017D9C8,612,game/game_bne.c,,game_AnmRplyRotShoulder,"int game_AnmRplyRotShoulder(Game *game, int plyr_no, RhSkinAnimSkin *animskin)"
+0x0017DC2C,944,game/game_bne.c,,game_RotateShoulder,"void game_RotateShoulder(Game *game, int plyr_no)"
+0x0017DFDC,1676,game/game_bne.c,,game_WatchBallEyes,"void game_WatchBallEyes(Game *game, PLYR *plyr, RhSkinAnimSkin *animskin)"
+0x0017E668,368,game/game_drw.c,,game_DispConcStat,void game_DispConcStat(Game *game)
+0x0017E7D8,320,game/game_drw.c,,game_DrwProcVcnt,void game_DrwProcVcnt(void)
+0x0017E918,1648,game/game_drw.c,,game_LenzFlare,void game_LenzFlare(Game *game)
+0x0017EF88,236,game/game_drw.c,,game_DemoFadeOut,void game_DemoFadeOut(Game *game)
+0x0017F074,832,game/game_drw.c,,game_DrwAto,void game_DrwAto(Game *game)
+0x0017F3B4,596,game/game_drw.c,,game_DrwScope,void game_DrwScope(Game *game)
+0x0017F608,656,game/game_drw.c,,game_DrwSmkTsk,void game_DrwSmkTsk(Tsk *tsk)
+0x0017F898,632,game/game_drw.c,,game_GenSmk,void game_GenSmk(Game *game)
+0x0017FB10,68,game/game_drw.c,,game_ChangeMaterialColor,"RpAtomic *game_ChangeMaterialColor(RpAtomic *atomic, void *data)"
+0x0017FB54,96,game/game_drw.c,,game_MaterialWhite,"RpAtomic *game_MaterialWhite(RpAtomic *atomic, void *data)"
+0x0017FBB4,100,game/game_drw.c,,game_PreLitWhite,"RpAtomic *game_PreLitWhite(RpAtomic *atomic, void *data)"
+0x0017FC18,104,game/game_drw.c,,game_PreLitBlack,"RpAtomic *game_PreLitBlack(RpAtomic *atomic, void *data)"
+0x0017FC80,592,game/game_drw.c,,game_SetLightTestParam,"void game_SetLightTestParam(Game *game, Lgt **lgt)"
+0x0017FED0,1216,game/game_drw.c,,game_CourtLightTest,void game_CourtLightTest(Game *game)
+0x00180390,3688,game/game_drw.c,,game_LoadCourt,void game_LoadCourt(Game *game)
+0x001811F8,3828,game/game_drw.c,,game_DrwCourt,void game_DrwCourt(Game *game)
+0x001820EC,1420,game/game_drw.c,,game_LoadBall,void game_LoadBall(Game *game)
+0x00182678,1300,game/game_drw.c,static,game_DrwBall,"void game_DrwBall(Game *game, MagVec *ball_p, MagVec *ball_r, int color, int alpha, float k)"
+0x00182B8C,1396,game/game_drw.c,,game_DrwBallBlur,"void game_DrwBallBlur(Game *game, BALL *ball)"
+0x00183100,384,game/game_drw.c,,game_DrwBallEfct,"void game_DrwBallEfct(Game *game, MagVec *p, float yk)"
+0x00183280,772,game/game_drw.c,static,game_DrwBallShadow,"void game_DrwBallShadow(Game *game, MagVec *p)"
+0x00183584,212,game/game_drw.c,,game_DrwEmotionBall,void game_DrwEmotionBall(Game *game)
+0x00183658,360,game/game_drw.c,,game_ChgMrgFname,"void game_ChgMrgFname(char *name, int sf_no, int cn)"
+0x001837C0,304,game/game_drw.c,,game_ChgWearTex,"void game_ChgWearTex(Game *game, int plyr_no, int sf_no, char *str)"
+0x001838F0,296,game/game_drw.c,,game_ChgRacketTex,"void game_ChgRacketTex(Game *game, int plyr_no, int sf_no, char *str)"
+0x00183A18,2964,game/game_drw.c,,game_LoadPlyr,"void game_LoadPlyr(Game *game, BOOL arcade_reload)"
+0x001845AC,524,game/game_drw.c,,game_InitCharaLight,void game_InitCharaLight(Game *game)
+0x001847B8,600,game/game_drw.c,,game_GetCharaLod,"int game_GetCharaLod(Game *game, int plyr_no)"
+0x00184A10,1548,game/game_drw.c,,game_DrwPlayerPreProc,"void game_DrwPlayerPreProc(Game *game, int plyr_no)"
+0x0018501C,1112,game/game_drw.c,,game_DrwPlayerShadow,void game_DrwPlayerShadow(Game *game)
+0x00185474,1400,game/game_drw.c,,game_SetCharaLight,"void game_SetCharaLight(Game *game, int lod)"
+0x001859EC,3052,game/game_drw.c,,game_DrwPlayer,void game_DrwPlayer(Game *game)
+0x001865D8,608,game/game_drw.c,,game_DrwBallProc,void game_DrwBallProc(Game *game)
+0x00186838,736,game/game_drw.c,,game_DrwShadow,void game_DrwShadow(Game *game)
+0x00186B18,1368,game/game_drw.c,,game_DrwSpecGround,void game_DrwSpecGround(Game *game)
+0x00187070,432,game/game_drw.c,,game_CaptureToRaster,int game_CaptureToRaster(Game *game)
+0x00187220,36,game/game_drw.c,,game_WinkExec,void game_WinkExec(Game *game)
+0x00187244,36,game/game_drw.c,,game_WinkTerm,void game_WinkTerm(Game *game)
+0x00187268,92,game/game_drw.c,,game_DelTimerSprTsk,void game_DelTimerSprTsk(Game *game)
+0x001872C4,864,game/game_drw.c,,game_SetForceLowPoly,void game_SetForceLowPoly(Game *game)
+0x00187624,1992,game/game_drw.c,,game_DrwInGame,"void game_DrwInGame(Game *game, int mode)"
+0x00187DEC,516,game/game_drw.c,,game_DrwDiscon,void game_DrwDiscon(Game *game)
+0x00187FF0,660,game/game_drw.c,,game_InitCam,void game_InitCam(Game *game)
+0x00188284,144,game/game_drw.c,,game_DrwTermDispTsk,void game_DrwTermDispTsk(Game *game)
+0x00188314,1240,game/game_drw.c,,game_DrwTermDispCourt,void game_DrwTermDispCourt(Game *game)
+0x001887EC,584,game/game_drw.c,,game_DrwTermDispPlyr,"void game_DrwTermDispPlyr(Game *game, BOOL arcade_cont)"
+0x00188A34,452,game/game_drw.c,,game_DrwTermDispBall,void game_DrwTermDispBall(Game *game)
+0x00188BF8,864,game/game_drw.c,,game_DrwReleaseCharaTex,"void game_DrwReleaseCharaTex(Game *game, int plyr_no)"
+0x00188F58,884,game/game_drw.c,,game_DrwInit,void game_DrwInit(Game *game)
+0x001892CC,532,game/game_drw.c,,game_DrwTerm,void game_DrwTerm(Game *game)
+0x001894E0,136,game/game_drw.c,,game_DispBlackScreen,void game_DispBlackScreen(Game *game)
+0x00189568,228,game/game_drw.c,,game_ResetCalg,void game_ResetCalg(Game *game)
+0x0018964C,184,game/game_drw.c,,game_DrwTermArcadeContinue,void game_DrwTermArcadeContinue(Game *game)
+0x00189704,252,game/game_drw.c,,game_DrwTermExbition,void game_DrwTermExbition(Game *game)
+0x00189800,2704,game/game_drw.c,,game_DrwExec,void game_DrwExec(Game *game)
+0x0018A290,112,game/game_emt.c,,game_InitEmotionAnmRecord,void game_InitEmotionAnmRecord(void)
+0x0018A300,188,game/game_emt.c,,game_GetEmtAnmStopTime,int game_GetEmtAnmStopTime(int anm_no)
+0x0018A3BC,1976,game/game_emt.c,,game_SetEmotionAnim,"void game_SetEmotionAnim(Game *game, int plyr_idx)"
+0x0018AB74,1180,game/game_emt.c,,game_SetEmotionPlyrNo,void game_SetEmotionPlyrNo(Game *game)
+0x0018B010,476,game/game_emt.c,,game_SetEmotionCalg,void game_SetEmotionCalg(Game *game)
+0x0018B1EC,964,game/game_emt.c,,game_MoveEmotionBall,void game_MoveEmotionBall(Game *game)
+0x0018B5B0,172,game/game_emt.c,,game_IsEmtUseBall,BOOL game_IsEmtUseBall(Game *game)
+0x0018B65C,2928,game/game_lcl.c,,game_InitWork,void game_InitWork(Game *game)
+0x0018C1CC,1436,game/game_lcl.c,,game_InitPlyr,void game_InitPlyr(Game *game)
+0x0018C768,176,game/game_lcl.c,,game_InitArcadeModeWork,void game_InitArcadeModeWork(Game *game)
+0x0018C818,592,game/game_lcl.c,,game_InitTeamModeWork,void game_InitTeamModeWork(Game *game)
+0x0018CA68,648,game/game_lcl.c,,game_InitTeamPlyrPos,void game_InitTeamPlyrPos(Game *game)
+0x0018CCF0,148,game/game_lcl.c,,game_GetSpinType,"int game_GetSpinType(int btn, int shot_type)"
+0x0018CD84,292,game/game_lcl.c,,game_SetServiceTgtBase,"void game_SetServiceTgtBase(Game *game, PLYR *plyr, MagVec *dst)"
+0x0018CEA8,2300,game/game_lcl.c,,game_SetTgtPos,"void game_SetTgtPos(Game *game, PLYR *plyr)"
+0x0018D7A4,128,game/game_lcl.c,,game_GetCrossIdx,"int game_GetCrossIdx(float r, float k)"
+0x0018D824,2516,game/game_lcl.c,,game_GetSkill,"PLYR_SHOT_PARAM *game_GetSkill(Game *game, PLYR *plyr, PLYR_SHOT_PARAM *limit_skill)"
+0x0018E1F8,25596,game/game_lcl.c,,game_SetImpact,"void game_SetImpact(Game *game, PLYR *plyr)"
+0x001945F4,484,game/game_lcl.c,,game_IsTurn,"int game_IsTurn(Game *game, PLYR *plyr)"
+0x001947D8,1668,game/game_lcl.c,,game_ChkLock,"void game_ChkLock(Game *game, int plyr_no)"
+0x00194E5C,40,game/game_lcl.c,,game_LockAdjust,"void game_LockAdjust(Game *game, int idx)"
+0x00194E84,1588,game/game_lcl.c,,game_MovePlayer,"void game_MovePlayer(Game *game, int idx, Ipt *ipt)"
+0x001954B8,252,game/game_lcl.c,,game_SetChargeBtn,"void game_SetChargeBtn(PLYR *plyr, int btn)"
+0x001955B4,420,game/game_lcl.c,,game_AddChargeCnt,"void game_AddChargeCnt(Ipt *ipt, PLYR *plyr)"
+0x00195758,1332,game/game_lcl.c,,game_ChkCharge,"void game_ChkCharge(Game *game, int idx, Ipt *ipt)"
+0x00195C8C,1584,game/game_lcl.c,,game_CpuExec,"void game_CpuExec(Game *game, int idx)"
+0x001962BC,448,game/game_lcl.c,,game_ChkAndPlayGrunting,"void game_ChkAndPlayGrunting(Game *game, PLYR *plyr)"
+0x0019647C,2636,game/game_lcl.c,,game_Shot,"int game_Shot(Game *game, int plyr_no)"
+0x00196EC8,1180,game/game_lcl.c,,game_GetPointStat,"int game_GetPointStat(Game *game, PLYR *plyr)"
+0x00197364,664,game/game_lcl.c,,game_GetRallyStat,"int game_GetRallyStat(Game *game, PLYR *plyr, int pre_no)"
+0x001975FC,548,game/game_lcl.c,,game_SetPointConcentration,"void game_SetPointConcentration(Game *game, int plyr_no)"
+0x00197820,828,game/game_lcl.c,,game_SetConcentration,"void game_SetConcentration(Game *game, int plyr_no)"
+0x00197B5C,364,game/game_lcl.c,,game_CalcBonusConcentration,void game_CalcBonusConcentration(Game *game)
+0x00197CC8,312,game/game_lcl.c,,game_ConcentrationBalance,"void game_ConcentrationBalance(Game *game, float k)"
+0x00197E00,344,game/game_lcl.c,,game_AddConcentrationExp,void game_AddConcentrationExp(Game *game)
+0x00197F58,656,game/game_lcl.c,,game_AddPoint,int game_AddPoint(Game *game)
+0x001981E8,648,game/game_lcl.c,,game_SetBallInHand,void game_SetBallInHand(Game *game)
+0x00198470,316,game/game_lcl.c,,game_SetBallInHandBoy,"void game_SetBallInHandBoy(Game *game, int boy_no)"
+0x001985AC,1192,game/game_lcl.c,,game_CheckAdvice,void game_CheckAdvice(Game *game)
+0x00198A54,376,game/game_lcl.c,,game_GetCarry,"float game_GetCarry(BALL *ball, float spd, float ang, int spin, float rs)"
+0x00198BCC,1084,game/game_lcl.c,,game_MakePowDistTbl,"void game_MakePowDistTbl(Game *game, PLYR *plyr)"
+0x00199008,752,game/game_lcl.c,static,game_GetMinPow,"float game_GetMinPow(PLYR *plyr, float d, float *ang_dst)"
+0x001992F8,748,game/game_lcl.c,,game_SetServerAndReturner,void game_SetServerAndReturner(Game *game)
+0x001995E4,336,game/game_lcl.c,,game_DispMemInfo,void game_DispMemInfo(void)
+0x00199734,104,game/game_lcl.c,,game_DispProcTime,void game_DispProcTime(void)
+0x0019979C,1104,game/game_lcl.c,,game_TossUp,"void game_TossUp(Game *game, PLYR *plyr)"
+0x00199BEC,1320,game/game_lcl.c,,game_PauseMenuExec,BOOL game_PauseMenuExec(Game *game)
+0x0019A114,1184,game/game_lcl.c,,game_SetGamePad,void game_SetGamePad(Game *game)
+0x0019A5B4,840,game/game_lcl.c,,game_ChkForeSgn,"void game_ChkForeSgn(Game *game, int plyr_no)"
+0x0019A8FC,208,game/game_lcl.c,,game_AnmStopAtOnce,"void game_AnmStopAtOnce(Game *game, int plyr_no)"
+0x0019A9CC,404,game/game_lcl.c,,game_DbgProc,void game_DbgProc(Game *game)
+0x0019AB60,560,game/game_lcl.c,,game_CheckPause,void game_CheckPause(Game *game)
+0x0019AD90,36,game/game_lcl.c,,game_ManipulateDbgLight,void game_ManipulateDbgLight(Game *game)
+0x0019ADB4,668,game/game_lcl.c,,game_ChgCamera,void game_ChgCamera(Game *game)
+0x0019B050,124,game/game_lcl.c,,game_StopAllPlyrAnim,void game_StopAllPlyrAnim(Game *game)
+0x0019B0CC,148,game/game_lcl.c,,game_InitRecord,void game_InitRecord(Game *game)
+0x0019B160,632,game/game_lcl.c,,game_IsOtherCsrExist,"BOOL game_IsOtherCsrExist(Game *game, int pad, int plyr_no, int cn)"
+0x0019B3D8,220,game/game_lcl.c,,game_GetCharaSlctActiveCpu,int game_GetCharaSlctActiveCpu(Game *game)
+0x0019B4B4,544,game/game_lcl.c,,game_AvoidCharaBatting,"void game_AvoidCharaBatting(Game *game, int plyr_idx)"
+0x0019B6D4,236,game/game_lcl.c,,game_ChrSlctGetName,"char *game_ChrSlctGetName(Game *game, int plyr_no)"
+0x0019B7C0,1108,game/game_lcl.c,,game_BallBounce,void game_BallBounce(Game *game)
+0x0019BC14,1832,game/game_lcl.c,,game_FirstBoundProc,void game_FirstBoundProc(Game *game)
+0x0019C33C,2304,game/game_lcl.c,,game_PointProc,void game_PointProc(Game *game)
+0x0019CC3C,96,game/game_lcl.c,,game_InitAdvice,void game_InitAdvice(Game *game)
+0x0019CC9C,36,game/game_lcl.c,static,game_MakeIcon,void game_MakeIcon(int no)
+0x0019CCC0,136,game/game_lcl.c,,game_InitAto,void game_InitAto(Game *game)
+0x0019CD48,812,game/game_lcl.c,,game_SetAto,void game_SetAto(Game *game)
+0x0019D074,564,game/game_lcl.c,,game_SetBallAto,void game_SetBallAto(Game *game)
+0x0019D2A8,116,game/game_lcl.c,,game_CdFopen,void game_CdFopen(char *fname)
+0x0019D31C,300,game/game_lcl.c,,game_CdFread,"void game_CdFread(void *dst, int sectors)"
+0x0019D448,128,game/game_lcl.c,,game_InitBallStat,void game_InitBallStat(Game *game)
+0x0019D4C8,468,game/game_lcl.c,,game_ServiceExecution,void game_ServiceExecution(Game *game)
+0x0019D69C,296,game/game_lcl.c,,game_ChkChargeDispSw,void game_ChkChargeDispSw(Game *game)
+0x0019D7C4,216,game/game_lcl.c,,game_AddEfctTimer,void game_AddEfctTimer(Game *game)
+0x0019D89C,2924,game/game_lcl.c,,game_InitEmotion,void game_InitEmotion(Game *game)
+0x0019E408,368,game/game_mc.c,,game_MemCardInitHeader,void game_MemCardInitHeader(sceMcIconSys *icon)
+0x0019E578,76,game/game_mc.c,,game_MemCardInitWork,void game_MemCardInitWork(Game *game)
+0x0019E5C4,76,game/game_mc.c,,game_MemCardSetMode,"int game_MemCardSetMode(Game *game, int mode)"
+0x0019E610,76,game/game_mc.c,,game_MemCardBootCheck,int game_MemCardBootCheck(Game *game)
+0x0019E65C,56,game/game_mc.c,,MemCardSystemSeq,int MemCardSystemSeq(int seq)
+0x0019E694,32,game/game_mc.c,,game_CsrDelete,void game_CsrDelete(void)
+0x0019E6B4,2412,game/game_mc.c,,game_MakeDataFiles,void game_MakeDataFiles(Game *game)
+0x0019F020,36,game/game_mc.c,,game_KillDateFiles,void game_KillDateFiles(Game *game)
+0x0019F044,64,game/game_mc.c,,game_MessAllDelete,void game_MessAllDelete(Game *game)
+0x0019F084,188,game/game_mc.c,,game_MemCardCheckInSlot,void game_MemCardCheckInSlot(Game *game)
+0x0019F140,288,game/game_mc.c,,game_CsrSe,"void game_CsrSe(Game *game, int UseKey)"
+0x0019F260,36,game/game_mc.c,,game_CsrSlct,void game_CsrSlct(RwInt32 sel)
+0x0019F284,36,game/game_mc.c,,game_SelectPanel,void game_SelectPanel(Game *game)
+0x0019F2A8,48,game/game_mc.c,,game_WakuSelect,"void game_WakuSelect(Game *game, RwInt32 no, RwInt32 se, RwInt32 nn)"
+0x0019F2D8,52,game/game_mc.c,,game_ProgramMsg,"RwInt32 game_ProgramMsg(Game *game, RwInt32 no)"
+0x0019F30C,840,game/game_mc.c,,game_McInitDisp,void game_McInitDisp(Game *game)
+0x0019F654,332,game/game_mc.c,,game_McTermDisp,void game_McTermDisp(Game *game)
+0x0019F7A0,64,game/game_mc.c,,game_MCclearLastData,void game_MCclearLastData(void)
+0x0019F7E0,1012,game/game_mc.c,,game_MCprintSeq,"void game_MCprintSeq(Game *game, int n)"
+0x0019FBD4,1424,game/game_mc.c,,SetPanelField,"void SetPanelField(int n, void *c, sceMcTblGetDir *dir, int type)"
+0x001A0164,16860,game/game_mc.c,,game_MemCardMain,"int game_MemCardMain(Game *game, int mode)"
+0x001A4340,180,game/game_mc.c,,MemCardSetEntry,void MemCardSetEntry(int n)
+0x001A43F4,2264,game/game_mc.c,,game_McDispFile,void game_McDispFile(Game *game)
+0x001A4CCC,1876,game/game_mc.c,,game_McDisp,void game_McDisp(Game *game)
+0x001A5420,68,game/game_mc.c,,game_McUndisp,void game_McUndisp(void)
+0x001A5464,112,game/game_mnu.c,,game_IsMaleFaceChara,int game_IsMaleFaceChara(int face)
+0x001A54D4,60,game/game_mnu.c,,game_GetMenuNationName,char *game_GetMenuNationName(int nno)
+0x001A5510,60,game/game_mnu.c,,game_GetMenuNation2Name,char *game_GetMenuNation2Name(int nno)
+0x001A554C,152,game/game_mnu.c,,game_SetSurface,"void game_SetSurface(RpAtomic *atomic, float ambient, float diffuse, float specular)"
+0x001A55E4,500,game/game_mnu.c,,game_TestEarthParam,void game_TestEarthParam(Game *game)
+0x001A57D8,160,game/game_mnu.c,,game_strlower,"void game_strlower(char *dest, char *sou)"
+0x001A5878,44,game/game_mnu.c,,game_SetMrgfileAddress,void game_SetMrgfileAddress(void *p)
+0x001A58A4,768,game/game_mnu.c,,game_SetupSprite,void game_SetupSprite(GameMenuSpriteData *td)
+0x001A5BA4,532,game/game_mnu.c,,game_EraseSprite,void game_EraseSprite(GameMenuSpriteData *td)
+0x001A5DB8,104,game/game_mnu.c,,game_PreLoadAndSetSpriteTim2Tex,"SprInfo *game_PreLoadAndSetSpriteTim2Tex(char *name, BOOL half_alpha)"
+0x001A5E20,524,game/game_mnu.c,,game_ChangeFormAnim,void game_ChangeFormAnim(Game *game)
+0x001A602C,608,game/game_mnu.c,,game_InitFormPlayer,void game_InitFormPlayer(Game *game)
+0x001A628C,188,game/game_mnu.c,,game_TermFormPlayer,void game_TermFormPlayer(Game *game)
+0x001A6348,1052,game/game_mnu.c,,game_DispFormPlayer,void game_DispFormPlayer(Game *game)
+0x001A6764,440,game/game_mnu.c,,game_MnuCsrV,"int game_MnuCsrV(Game *game, int min, int max, int loop)"
+0x001A691C,2984,game/game_mnu.c,,game_MnuOption,void game_MnuOption(Game *game)
+0x001A74C4,220,game/game_mnu.c,,game_ReadPtypeMrgFile,void game_ReadPtypeMrgFile(void)
+0x001A75A0,116,game/game_mnu.c,,game_SetPtypeSprite,void game_SetPtypeSprite(Game *game)
+0x001A7614,72,game/game_mnu.c,,game_DeletePtypeSprite,void game_DeletePtypeSprite(void)
+0x001A765C,1208,game/game_mnu.c,,game_MnuPltpSlct,void game_MnuPltpSlct(Game *game)
+0x001A7B14,1304,game/game_mnu.c,,game_MnuNtnltySlct,void game_MnuNtnltySlct(Game *game)
+0x001A802C,2256,game/game_mnu.c,,game_MnuFormSlct,void game_MnuFormSlct(Game *game)
+0x001A88FC,208,game/game_mnu.c,,game_ReadTitleMrgFile,void game_ReadTitleMrgFile(void)
+0x001A89CC,124,game/game_mnu.c,,game_SetTitleSprite,void game_SetTitleSprite(void)
+0x001A8A48,872,game/game_mnu.c,,game_MoveTitleSprite,void game_MoveTitleSprite(Game *game)
+0x001A8DB0,84,game/game_mnu.c,,game_DeleteTitleSprite,void game_DeleteTitleSprite(void)
+0x001A8E04,216,game/game_mnu.c,,game_ReadNameMrgFile,void game_ReadNameMrgFile(void)
+0x001A8EDC,116,game/game_mnu.c,,game_SetNameSprite,void game_SetNameSprite(Game *game)
+0x001A8F50,1224,game/game_mnu.c,,game_ControlNameSprite,void game_ControlNameSprite(Game *game)
+0x001A9418,72,game/game_mnu.c,,game_DeleteNameSprite,void game_DeleteNameSprite(void)
+0x001A9460,1936,game/game_mnu.c,,game_MnuNameEntry,void game_MnuNameEntry(Game *game)
+0x001A9BF0,120,game/game_mnu.c,,game_GetCourtSelType,int game_GetCourtSelType(Game *game)
+0x001A9C68,196,game/game_mnu.c,,game_ReadCourtMrgFile,void game_ReadCourtMrgFile(void)
+0x001A9D2C,116,game/game_mnu.c,,game_SetCourtSprite,void game_SetCourtSprite(Game *game)
+0x001A9DA0,1172,game/game_mnu.c,,game_DispCourtSprite,void game_DispCourtSprite(Game *game)
+0x001AA234,72,game/game_mnu.c,,game_DeleteCourtSprite,void game_DeleteCourtSprite(void)
+0x001AA27C,196,game/game_mnu.c,,game_ReadEx1MrgFile,void game_ReadEx1MrgFile(void)
+0x001AA340,116,game/game_mnu.c,,game_SetEx1Sprite,void game_SetEx1Sprite(Game *game)
+0x001AA3B4,316,game/game_mnu.c,,game_DispEx1Sprite,void game_DispEx1Sprite(Game *game)
+0x001AA4F0,72,game/game_mnu.c,,game_DeleteEx1Sprite,void game_DeleteEx1Sprite(void)
+0x001AA538,196,game/game_mnu.c,,game_ReadEx2MrgFile,void game_ReadEx2MrgFile(void)
+0x001AA5FC,116,game/game_mnu.c,,game_SetEx2Sprite,void game_SetEx2Sprite(Game *game)
+0x001AA670,584,game/game_mnu.c,,game_DispEx2Sprite,void game_DispEx2Sprite(Game *game)
+0x001AA8B8,72,game/game_mnu.c,,game_DeleteEx2Sprite,void game_DeleteEx2Sprite(void)
+0x001AA900,196,game/game_mnu.c,,game_ReadSeMrgFile,void game_ReadSeMrgFile(void)
+0x001AA9C4,116,game/game_mnu.c,,game_SetSeSprite,void game_SetSeSprite(Game *game)
+0x001AAA38,976,game/game_mnu.c,,game_DispSeSprite,void game_DispSeSprite(Game *game)
+0x001AAE08,72,game/game_mnu.c,,game_DeleteSeSprite,void game_DeleteSeSprite(void)
+0x001AAE50,196,game/game_mnu.c,,game_ReadNaMrgFile,void game_ReadNaMrgFile(void)
+0x001AAF14,116,game/game_mnu.c,,game_SetNaSprite,void game_SetNaSprite(Game *game)
+0x001AAF88,668,game/game_mnu.c,,game_DispNaSprite,void game_DispNaSprite(Game *game)
+0x001AB224,72,game/game_mnu.c,,game_DeleteNaSprite,void game_DeleteNaSprite(void)
+0x001AB26C,3672,game/game_mnu.c,,game_MnuStylSlct,void game_MnuStylSlct(Game *game)
+0x001AC0C4,264,game/game_mnu.c,,game_ReadPlMrgFile,void game_ReadPlMrgFile(void)
+0x001AC1CC,144,game/game_mnu.c,,game_ReadPlFace,void game_ReadPlFace(int no)
+0x001AC25C,128,game/game_mnu.c,,game_ErasePlFace,void game_ErasePlFace(int no)
+0x001AC2DC,136,game/game_mnu.c,,game_ReadPlWear,void game_ReadPlWear(int no)
+0x001AC364,120,game/game_mnu.c,,game_ErasePlWear,void game_ErasePlWear(int no)
+0x001AC3DC,136,game/game_mnu.c,,game_ReadPlRacket,void game_ReadPlRacket(int no)
+0x001AC464,120,game/game_mnu.c,,game_ErasePlRacket,void game_ErasePlRacket(int no)
+0x001AC4DC,116,game/game_mnu.c,,game_SetPlSprite,void game_SetPlSprite(Game *game)
+0x001AC550,3304,game/game_mnu.c,,game_DispPlSprite,void game_DispPlSprite(Game *game)
+0x001AD238,120,game/game_mnu.c,,game_DeletePlSprite,void game_DeletePlSprite(void)
+0x001AD2B0,196,game/game_mnu.c,,game_ReadFmMrgFile,void game_ReadFmMrgFile(void)
+0x001AD374,160,game/game_mnu.c,,game_SetFmSprite,void game_SetFmSprite(Game *game)
+0x001AD414,956,game/game_mnu.c,,game_DispFmSprite,void game_DispFmSprite(Game *game)
+0x001AD7D0,108,game/game_mnu.c,,game_DeleteFmSprite,void game_DeleteFmSprite(Game *game)
+0x001AD83C,196,game/game_mnu.c,,game_ReadMtMrgFile,void game_ReadMtMrgFile(void)
+0x001AD900,128,game/game_mnu.c,,game_ReadMtPanel_x,void game_ReadMtPanel_x(int no)
+0x001AD980,112,game/game_mnu.c,,game_EraseMtPanel,void game_EraseMtPanel(int no)
+0x001AD9F0,124,game/game_mnu.c,,game_SetMtSprite,void game_SetMtSprite(Game *game)
+0x001ADA6C,1840,game/game_mnu.c,,game_DispMtSprite,void game_DispMtSprite(Game *game)
+0x001AE19C,64,game/game_mnu.c,,game_DeleteMtSprite,void game_DeleteMtSprite(void)
+0x001AE1DC,2772,game/game_mnu.c,,game_MtMain,int game_MtMain(Game *game)
+0x001AECB0,708,game/game_mnu.c,,game_InitEarth,void game_InitEarth(Game *game)
+0x001AEF74,272,game/game_mnu.c,,game_TermEarth,void game_TermEarth(Game *game)
+0x001AF084,552,game/game_mnu.c,,game_DrawBackColor,void game_DrawBackColor(void)
+0x001AF2AC,672,game/game_mnu.c,,game_DispEarth,void game_DispEarth(Game *game)
+0x001AF54C,68,game/game_mnu.c,,game_SetMenuDir,void game_SetMenuDir(Game *game)
+0x001AF590,96,game/game_mnu.c,,game_GetDirFileName,char *game_GetDirFileName(char *name)
+0x001AF5F0,152,game/game_mnu.c,,game_GetDirFileName2,char *game_GetDirFileName2(char *name)
+0x001AF688,712,game/game_mnu.c,,game_InitBg,void game_InitBg(Game *game)
+0x001AF950,1488,game/game_mnu.c,,game_DispBg,void game_DispBg(Game *game)
+0x001AFF20,340,game/game_mnu.c,,game_TermBg,void game_TermBg(Game *game)
+0x001B0074,224,game/game_mn2.c,,game_ReadGmodeMrgFile,void game_ReadGmodeMrgFile(void)
+0x001B0154,68,game/game_mn2.c,,game_ReqMoveGmodeSprite,"void game_ReqMoveGmodeSprite(Game *game, int old)"
+0x001B0198,128,game/game_mn2.c,,game_SetGmodeSprite,void game_SetGmodeSprite(void)
+0x001B0218,2516,game/game_mn2.c,,game_DispGmodeSprite,"void game_DispGmodeSprite(Game *game, int select, int sub_select)"
+0x001B0BEC,64,game/game_mn2.c,,game_DeleteGmodeSprite,void game_DeleteGmodeSprite(void)
+0x001B0C2C,44,game/game_mn2.c,,game_ChangeGmodeColorInit,void game_ChangeGmodeColorInit(void)
+0x001B0C58,1068,game/game_mn2.c,,game_ChangeGmodeColorMain,"BOOL game_ChangeGmodeColorMain(LayObj *lay, RwRGBA *colTbl, RwInt32 cntColTbl, RwInt32 *colNum, RwInt32 spdColorChange)"
+0x001B1084,312,game/game_mn2.c,,GetUpColor,"RwInt32 GetUpColor(RwUInt8 *colMain, RwInt32 colTarget, RwInt32 add)"
+0x001B11BC,1648,game/game_mn2.c,,game_MnuWstart,void game_MnuWstart(Game *game)
+0x001B182C,204,game/game_mn2.c,,game_ReadWsMrgFile,void game_ReadWsMrgFile(void)
+0x001B18F8,124,game/game_mn2.c,,game_SetWsSprite,void game_SetWsSprite(Game *game)
+0x001B1974,292,game/game_mn2.c,,game_DispWsSprite,void game_DispWsSprite(Game *game)
+0x001B1A98,64,game/game_mn2.c,,game_DeleteWsSprite,void game_DeleteWsSprite(void)
+0x001B1AD8,212,game/game_mn2.c,,game_ReadOpMrgFile,void game_ReadOpMrgFile(void)
+0x001B1BAC,124,game/game_mn2.c,,game_SetOpSprite,void game_SetOpSprite(Game *game)
+0x001B1C28,1884,game/game_mn2.c,,game_DispOpSprite,void game_DispOpSprite(Game *game)
+0x001B2384,64,game/game_mn2.c,,game_DeleteOpSprite,void game_DeleteOpSprite(void)
+0x001B23C4,212,game/game_mn2.c,,game_ReadMiMrgFile,void game_ReadMiMrgFile(void)
+0x001B2498,124,game/game_mn2.c,,game_SetMiSprite,void game_SetMiSprite(Game *game)
+0x001B2514,744,game/game_mn2.c,,game_DispMiSprite,void game_DispMiSprite(Game *game)
+0x001B27FC,64,game/game_mn2.c,,game_DeleteMiSprite,void game_DeleteMiSprite(void)
+0x001B283C,556,game/game_mn2.c,,game_MnuTraining,int game_MnuTraining(Game *game)
+0x001B2A68,96,game/game_mn2.c,,game_TrainingSelInit,void game_TrainingSelInit(Game *game)
+0x001B2AC8,204,game/game_mn2.c,,game_ReadTrMrgFile,void game_ReadTrMrgFile(void)
+0x001B2B94,128,game/game_mn2.c,,game_SetTrSprite,void game_SetTrSprite(Game *game)
+0x001B2C14,60,game/game_mn2.c,,game_RedispTrSprite,void game_RedispTrSprite(Game *game)
+0x001B2C50,880,game/game_mn2.c,,game_DispTrSprite,void game_DispTrSprite(Game *game)
+0x001B2FC0,56,game/game_mn2.c,,game_DeleteTrSprite,void game_DeleteTrSprite(void)
+0x001B2FF8,204,game/game_mn2.c,,game_ReadTeMrgFile,void game_ReadTeMrgFile(void)
+0x001B30C4,144,game/game_mn2.c,,game_SetTeSprite,void game_SetTeSprite(Game *game)
+0x001B3154,36,game/game_mn2.c,,game_DispTeSprite,void game_DispTeSprite(Game *game)
+0x001B3178,64,game/game_mn2.c,,game_DeleteTeSprite,void game_DeleteTeSprite(void)
+0x001B31B8,44,game/game_mn3.c,,game_SetMenuPrizeMoney,void game_SetMenuPrizeMoney(int money)
+0x001B31E4,36,game/game_mn3.c,,game_GetMenuPrizeMoney,int game_GetMenuPrizeMoney(void)
+0x001B3208,108,game/game_mn3.c,,game_BlinkPartsCommon,int game_BlinkPartsCommon(void)
+0x001B3274,160,game/game_mn3.c,,game_BlinkPartsCommon_Alpha,int game_BlinkPartsCommon_Alpha(void)
+0x001B3314,224,game/game_mn3.c,,game_ReadCselectMrgFile,void game_ReadCselectMrgFile(void)
+0x001B33F4,128,game/game_mn3.c,,game_SetCselectSprite,void game_SetCselectSprite(Game *game)
+0x001B3474,652,game/game_mn3.c,,game_DispCselectSelect,"void game_DispCselectSelect(Game *game, int plyr_no)"
+0x001B3700,3160,game/game_mn3.c,,game_DispCselectPanel,"void game_DispCselectPanel(Game *game, int panel, int plyr_no)"
+0x001B4358,1368,game/game_mn3.c,,game_ContorlCselectSprite,void game_ContorlCselectSprite(Game *game)
+0x001B48B0,64,game/game_mn3.c,,game_DeleteCselectSprite,void game_DeleteCselectSprite(void)
+0x001B48F0,572,game/game_mn3.c,,game_check_selchara,"int game_check_selchara(Game *game, int n, int dir)"
+0x001B4B2C,644,game/game_mn3.c,,game_NextSelectCharacter,"int game_NextSelectCharacter(Game *game, int char_no)"
+0x001B4DB0,180,game/game_mn3.c,,game_CheckCselectDecideNum,int game_CheckCselectDecideNum(Game *game)
+0x001B4E64,5424,game/game_mn3.c,,game_MnuCharaSlct,void game_MnuCharaSlct(Game *game)
+0x001B6394,204,game/game_mn3.c,,game_ReadReMrgFile,void game_ReadReMrgFile(Game *game)
+0x001B6460,124,game/game_mn3.c,,game_SetReSprite,void game_SetReSprite(Game *game)
+0x001B64DC,7532,game/game_mn3.c,,game_DispReSprite,void game_DispReSprite(Game *game)
+0x001B8248,68,game/game_mn3.c,,game_DeleteReSprite,void game_DeleteReSprite(Game *game)
+0x001B828C,668,game/game_mn3.c,,game_ReadWiMrgFile,void game_ReadWiMrgFile(Game *game)
+0x001B8528,1112,game/game_mn3.c,,game_SetWiSprite,void game_SetWiSprite(Game *game)
+0x001B8980,204,game/game_mn3.c,,game_DispWiSprite,void game_DispWiSprite(Game *game)
+0x001B8A4C,232,game/game_mn3.c,,game_DeleteWiSprite,void game_DeleteWiSprite(Game *game)
+0x001B8B34,508,game/game_mn3.c,,game_ReadLoMrgFile,void game_ReadLoMrgFile(Game *game)
+0x001B8D30,992,game/game_mn3.c,,game_SetLoSprite,void game_SetLoSprite(Game *game)
+0x001B9110,36,game/game_mn3.c,,game_DispLoSprite,void game_DispLoSprite(Game *game)
+0x001B9134,232,game/game_mn3.c,,game_DeleteLoSprite,void game_DeleteLoSprite(Game *game)
+0x001B921C,204,game/game_mn3.c,,game_ReadRaMrgFile,void game_ReadRaMrgFile(void)
+0x001B92E8,1444,game/game_mn3.c,,game_SetRaSprite,void game_SetRaSprite(Game *game)
+0x001B988C,2900,game/game_mn3.c,,game_DispRaSprite1,void game_DispRaSprite1(Game *game)
+0x001BA3E0,536,game/game_mn3.c,,game_DispRaSprite2,void game_DispRaSprite2(Game *game)
+0x001BA5F8,64,game/game_mn3.c,,game_DeleteRaSprite,void game_DeleteRaSprite(void)
+0x001BA638,396,game/game_mn3.c,,game_ReadGrMrgFile,void game_ReadGrMrgFile(Game *game)
+0x001BA7C4,124,game/game_mn3.c,,game_SetGrSprite,void game_SetGrSprite(Game *game)
+0x001BA840,2732,game/game_mn3.c,,game_SetGrowthParam,void game_SetGrowthParam(Game *game)
+0x001BB2EC,2136,game/game_mn3.c,,game_DispGrSprite,void game_DispGrSprite(Game *game)
+0x001BBB44,148,game/game_mn3.c,,game_DeleteGrSprite,void game_DeleteGrSprite(Game *game)
+0x001BBBD8,256,game/game_mn3.c,,game_DrawGrowthBar,void game_DrawGrowthBar(Game *game)
+0x001BBCD8,36,game/game_mn3.c,,game_MnuQandA,void game_MnuQandA(Game *game)
+0x001BBCFC,228,game/game_mn3.c,,game_ReadPhysicalMrgFile,void game_ReadPhysicalMrgFile(void)
+0x001BBDE0,320,game/game_mn3.c,,game_SetPhysicalSprite,void game_SetPhysicalSprite(Game *game)
+0x001BBF20,1580,game/game_mn3.c,,game_DispPhysicalModel,void game_DispPhysicalModel(Game *game)
+0x001BC54C,204,game/game_mn3.c,,game_ChangePhysicalAnim,"void game_ChangePhysicalAnim(Game *game, int anm_no)"
+0x001BC618,492,game/game_mn3.c,,game_InitPhysicalModel,void game_InitPhysicalModel(Game *game)
+0x001BC804,244,game/game_mn3.c,,game_TermPhysicalModel,void game_TermPhysicalModel(Game *game)
+0x001BC8F8,728,game/game_mn3.c,,game_ControlPhysicalSprite_Init,void game_ControlPhysicalSprite_Init(Game *game)
+0x001BCBD0,1328,game/game_mn3.c,,game_ControlPhysicalSprite,void game_ControlPhysicalSprite(Game *game)
+0x001BD100,64,game/game_mn3.c,,game_DeletePhysicalSprite,void game_DeletePhysicalSprite(void)
+0x001BD140,396,game/game_mn3.c,,game_NextPhysical3Command,void game_NextPhysical3Command(Game *game)
+0x001BD2CC,8088,game/game_mn3.c,,game_MainPhysical,void game_MainPhysical(Game *game)
+0x001BF264,80,game/game_msc.c,,game_ReadMscMrgFile,void game_ReadMscMrgFile(void)
+0x001BF2B4,296,game/game_msc.c,,game_SetMscSprite,void game_SetMscSprite(Game *game)
+0x001BF3DC,56,game/game_msc.c,,game_DeleteMscSprite,void game_DeleteMscSprite(void)
+0x001BF414,352,game/game_msc.c,,game_InitLobster,void game_InitLobster(Game *game)
+0x001BF574,176,game/game_msc.c,,game_TermLobster,void game_TermLobster(Game *game)
+0x001BF624,332,game/game_msc.c,,game_MusicSetLobsterLight,void game_MusicSetLobsterLight(Game *game)
+0x001BF770,1020,game/game_msc.c,,game_DispLobster,void game_DispLobster(Game *game)
+0x001BFB6C,460,game/game_msc.c,,game_MusicInitDrw,void game_MusicInitDrw(Game *game)
+0x001BFD38,304,game/game_msc.c,,game_MusicTermDrw,void game_MusicTermDrw(Game *game)
+0x001BFE68,492,game/game_msc.c,,game_MusicDrwHitEfctTsk,void game_MusicDrwHitEfctTsk(Tsk *tsk)
+0x001C0054,136,game/game_msc.c,,game_MusicGenHitEfct,"void game_MusicGenHitEfct(Game *game, BALL *ball)"
+0x001C00DC,1044,game/game_msc.c,,game_MusicDispRankingTsk,void game_MusicDispRankingTsk(Tsk *tsk)
+0x001C04F0,228,game/game_msc.c,,game_MusicDispAllClearTsk,void game_MusicDispAllClearTsk(Tsk *tsk)
+0x001C05D4,684,game/game_msc.c,,game_MusicDispGetReadyTsk,void game_MusicDispGetReadyTsk(Tsk *tsk)
+0x001C0880,860,game/game_msc.c,,game_MusicDispStrTsk,void game_MusicDispStrTsk(Tsk *tsk)
+0x001C0BDC,1600,game/game_msc.c,,game_MusicDispBallLeftNumTsk,void game_MusicDispBallLeftNumTsk(Tsk *tsk)
+0x001C121C,268,game/game_msc.c,,game_MusicDispGameOverTsk,void game_MusicDispGameOverTsk(Tsk *tsk)
+0x001C1328,824,game/game_msc.c,,game_MusicDispMissTsk,void game_MusicDispMissTsk(Tsk *tsk)
+0x001C1660,128,game/game_msc.c,,game_IsMissDisp,BOOL game_IsMissDisp(Game *game)
+0x001C16E0,260,game/game_msc.c,,game_MusicInitLight,void game_MusicInitLight(Game *game)
+0x001C17E4,1816,game/game_msc.c,,game_MusicDrwTgt,void game_MusicDrwTgt(Game *game)
+0x001C1EFC,800,game/game_msc.c,,game_MusicDrwTgtShadow,void game_MusicDrwTgtShadow(Game *game)
+0x001C221C,360,game/game_msc.c,,game_MusicShot,void game_MusicShot(Game *game)
+0x001C2384,5900,game/game_msc.c,,game_MusicMoveTgt,void game_MusicMoveTgt(Game *game)
+0x001C3A90,1704,game/game_msc.c,,game_MusicCollision,void game_MusicCollision(Game *game)
+0x001C4138,200,game/game_msc.c,,game_MscNextStage,void game_MscNextStage(Game *game)
+0x001C4200,424,game/game_msc.c,,game_InitMusicModeWork,void game_InitMusicModeWork(Game *game)
+0x001C43A8,3692,game/game_msc.c,,game_InitMusicQuestion,void game_InitMusicQuestion(Game *game)
+0x001C5214,2696,game/game_msc.c,,game_MusicExec,void game_MusicExec(Game *game)
+0x001C5C9C,476,game/game_nrt.c,,game_NrtInit,void game_NrtInit(Game *game)
+0x001C5E78,540,game/game_nrt.c,,game_NrtPlay,"void game_NrtPlay(Game *game, int plyr_no, int index)"
+0x001C6094,384,game/game_nrt.c,,game_NrtGetVoiceSize,"int game_NrtGetVoiceSize(Game *game, int plyr_no, int index)"
+0x001C6214,548,game/game_nrt.c,,game_NrtGameStart,void game_NrtGameStart(Game *game)
+0x001C6438,800,game/game_nrt.c,,game_NrtSetInfo,"void game_NrtSetInfo(Game *game, int plyr_no)"
+0x001C6758,112,game/game_nrt.c,,game_NrtSetInfoOut,"void game_NrtSetInfoOut(Game *game, int plyr_no, int out, int net, int fault)"
+0x001C67C8,1220,game/game_nrt.c,,game_NrtGetPointPattern,"int game_NrtGetPointPattern(Game *game, int plyr_no, int point_type)"
+0x001C6C8C,912,game/game_nrt.c,,game_NrtGetPointType,"int game_NrtGetPointType(Game *game, int plyr_no)"
+0x001C701C,596,game/game_nrt.c,,game_NrtGetGameIndex,int game_NrtGetGameIndex(Game *game)
+0x001C7270,408,game/game_nrt.c,,game_NrtWin,"void game_NrtWin(Game *game, int status)"
+0x001C7408,820,game/game_nrt.c,,game_NrtPoint,"void game_NrtPoint(Game *game, int timing)"
+0x001C773C,372,game/game_nrt.c,,game_NrtEmotion,"void game_NrtEmotion(Game *game, int plyr_no)"
+0x001C78B0,1052,game/game_nrt.c,,game_NrtBeforeServe,"void game_NrtBeforeServe(Game *game, int dummy)"
+0x001C7CCC,40,game/game_nrt.c,,game_NrtEtc,"void game_NrtEtc(Game *game, int status)"
+0x001C7CF4,1356,game/game_rpl.c,,game_SetReplayCalg,void game_SetReplayCalg(Game *game)
+0x001C8240,388,game/game_rpl.c,,game_RotateRplyEventBuf,void game_RotateRplyEventBuf(Game *game)
+0x001C83C4,3376,game/game_rpl.c,,game_RecordReplayAnim,void game_RecordReplayAnim(Game *game)
+0x001C90F4,3432,game/game_rpl.c,,game_ReplayAnim,"void game_ReplayAnim(Game *game, int add_time)"
+0x001C9E5C,144,game/game_rpl.c,,game_StopReplayAnim,void game_StopReplayAnim(Game *game)
+0x001C9EEC,208,game/game_rpl.c,,game_GetAdjRplyIdx,"int game_GetAdjRplyIdx(Game *game, int idx)"
+0x001C9FBC,392,game/game_rpl.c,,game_InitRplyEvent,void game_InitRplyEvent(Game *game)
+0x001CA144,416,game/game_rpl.c,,game_RplSlctCalgA,"void game_RplSlctCalgA(Game *game, int idx, GameEvent *src_ev)"
+0x001CA2E4,432,game/game_rpl.c,,game_RplSlctCalgB,"void game_RplSlctCalgB(Game *game, int idx, GameEvent *src_ev)"
+0x001CA494,416,game/game_rpl.c,,game_RplSlctCalgC,"void game_RplSlctCalgC(Game *game, int idx, GameEvent *src_ev)"
+0x001CA634,416,game/game_rpl.c,,game_RplSlctCalgD,"void game_RplSlctCalgD(Game *game, int idx, GameEvent *src_ev)"
+0x001CA7D4,416,game/game_rpl.c,,game_RplSlctCalgE,"void game_RplSlctCalgE(Game *game, int idx, GameEvent *src_ev)"
+0x001CA974,3088,game/game_rpl.c,,game_PrepareRplyEvent,int game_PrepareRplyEvent(Game *game)
+0x001CB584,496,game/game_rpl.c,,game_ChkRplyCancelByBtn,BOOL game_ChkRplyCancelByBtn(Game *game)
+0x001CB774,888,game/game_rpl.c,,game_ReplaySaveFile,int game_ReplaySaveFile(Game *game)
+0x001CBAEC,1008,game/game_rpl.c,,game_ReplayLoadFile,"int game_ReplayLoadFile(Game *game, char *path)"
+0x001CBEDC,124,game/game_rpl.c,,game_ReplayMoveCur,"int game_ReplayMoveCur(Game *game, int add)"
+0x001CBF58,436,game/game_col.c,,game_InitColorModeWork,void game_InitColorModeWork(Game *game)
+0x001CC10C,92,game/game_col.c,,game_ReadShMrgFile,void game_ReadShMrgFile(void)
+0x001CC168,680,game/game_col.c,,game_SetShSprite,void game_SetShSprite(Game *game)
+0x001CC410,1344,game/game_col.c,,game_DispShSprite,void game_DispShSprite(Game *game)
+0x001CC950,316,game/game_col.c,,game_ColorDeleteSprite,void game_ColorDeleteSprite(Game *game)
+0x001CCA8C,3452,game/game_col.c,,game_ColorExec,void game_ColorExec(Game *game)
+0x001CD808,140,game/game_col.c,,game_ColorNextScreen,void game_ColorNextScreen(Game *game)
+0x001CD894,252,game/game_col.c,,game_ColorInitLight,void game_ColorInitLight(Game *game)
+0x001CD990,620,game/game_col.c,,game_DispScoreParts,void game_DispScoreParts(Game *game)
+0x001CDBFC,104,game/game_col.c,,game_ColorDrw,void game_ColorDrw(Game *game)
+0x001CDC64,1016,game/game_col.c,,game_ColorDispRankingTsk,void game_ColorDispRankingTsk(Tsk *tsk)
+0x001CE05C,872,game/game_col.c,,game_InitColorLevel,void game_InitColorLevel(Game *game)
+0x001CE3C4,1468,game/game_col.c,static,game_ColorCollisionTgt,void game_ColorCollisionTgt(Game *game)
+0x001CE980,360,game/game_col.c,static,game_ColorShot,void game_ColorShot(Game *game)
+0x001CEAE8,268,game/game_col.c,static,game_ColorGetDispBallNum,int game_ColorGetDispBallNum(Game *game)
+0x001CEBF4,712,game/game_col.c,static,game_ColorDrwGoal,void game_ColorDrwGoal(Game *game)
+0x001CEEBC,456,game/game_col.c,static,game_ColorDrwTgtShadow,void game_ColorDrwTgtShadow(Game *game)
+0x001CF084,228,game/game_spr.c,,game_GetWhoSprIdx,"int game_GetWhoSprIdx(Game *game, int idx)"
+0x001CF168,104,game/game_spr.c,,game_GetApos,"void game_GetApos(LayObj *parent, char *name, MagVec *p, int no)"
+0x001CF1D0,92,game/game_spr.c,,game_NormSprV,"void game_NormSprV(SprInfo *spr, MagVec *p, int alpha)"
+0x001CF22C,940,game/game_spr.c,,game_SprTskDispServiceSpeed,void game_SprTskDispServiceSpeed(Tsk *tsk)
+0x001CF5D8,376,game/game_spr.c,,game_SetDispServiceTsk,void game_SetDispServiceTsk(Game *game)
+0x001CF750,2540,game/game_spr.c,,game_SetOnGameSprPtr,void game_SetOnGameSprPtr(Game *game)
+0x001D013C,2872,game/game_spr.c,,game_DrwChargeBox,void game_DrwChargeBox(Game *game)
+0x001D0C74,136,game/game_spr.c,,game_NormSprName,"void game_NormSprName(LayObj *obj, char *name, int no, int alpha)"
+0x001D0CFC,168,game/game_spr.c,,game_NormSprNameOfst,"void game_NormSprNameOfst(LayObj *obj, char *name, int no, int alpha, float ofx, float ofy)"
+0x001D0DA4,576,game/game_spr.c,,game_DispPointOne,"void game_DispPointOne(int point, int tie_break, int waku, float x, float y, int alpha)"
+0x001D0FE4,1712,game/game_spr.c,,game_SprTskDispPoint,void game_SprTskDispPoint(Tsk *tsk)
+0x001D1694,272,game/game_spr.c,,game_SprTskDispJudge,void game_SprTskDispJudge(Tsk *tsk)
+0x001D17A4,276,game/game_spr.c,,game_SprTskDispSituation,void game_SprTskDispSituation(Tsk *tsk)
+0x001D18B8,552,game/game_spr.c,,game_SetDispSituationTsk,"void game_SetDispSituationTsk(Game *game, int type)"
+0x001D1AE0,1524,game/game_spr.c,,game_SprTskDispMark,void game_SprTskDispMark(Tsk *tsk)
+0x001D20D4,1108,game/game_spr.c,,game_SprTskDispWinLose,void game_SprTskDispWinLose(Tsk *tsk)
+0x001D2528,368,game/game_spr.c,,game_SetPointIdx,"void game_SetPointIdx(Game *game, int *pnt)"
+0x001D2698,2600,game/game_spr.c,,game_SprDispPauseMenu,void game_SprDispPauseMenu(Game *game)
+0x001D30C0,396,game/game_spr.c,,game_SprDrwCharaName,"void game_SprDrwCharaName(Game *game, float x, float y, char *name, int col, int alpha)"
+0x001D324C,4080,game/game_spr.c,,game_SprTskDispIntroVs,void game_SprTskDispIntroVs(Tsk *tsk)
+0x001D423C,624,game/game_spr.c,,game_SprDispPoint,void game_SprDispPoint(Game *game)
+0x001D44AC,376,game/game_spr.c,,game_SprCalcWhiteInColor,"void game_SprCalcWhiteInColor(RwIm2DVertex *v2d, int index, int cnt)"
+0x001D4624,396,game/game_spr.c,,game_SprWhiteIn,"void game_SprWhiteIn(Game *game, int cnt)"
+0x001D47B0,272,game/game_spr.c,,game_SetDispJudgeTsk,"void game_SetDispJudgeTsk(Game *game, int type)"
+0x001D48C0,592,game/game_spr.c,,game_SetDispPointTsk,"void game_SetDispPointTsk(Game *game, int type)"
+0x001D4B10,136,game/game_spr.c,,game_SetDispWinLoseTsk,void game_SetDispWinLoseTsk(Game *game)
+0x001D4B98,108,game/game_spr.c,,game_SetDispMarkTsk,void game_SetDispMarkTsk(Game *game)
+0x001D4C04,1164,game/game_spr.c,,game_SprTskHitEffect,void game_SprTskHitEffect(Tsk *tsk)
+0x001D5090,444,game/game_spr.c,,game_SetHitEffectTsk,"void game_SetHitEffectTsk(Game *game, int plyr_no)"
+0x001D524C,496,game/game_spr.c,,game_SprTskDispMiss,void game_SprTskDispMiss(Tsk *tsk)
+0x001D543C,556,game/game_spr.c,,game_SetDispMissTsk,"void game_SetDispMissTsk(Game *game, int plyr_no)"
+0x001D5668,136,game/game_spr.c,,game_SprImpact,"void game_SprImpact(Game *game, int plyr_no)"
+0x001D56F0,300,game/game_spr.c,,game_SetOrDeleteTitleSpr,"void game_SetOrDeleteTitleSpr(Game *game, int sw)"
+0x001D581C,300,game/game_spr.c,,game_SetOrDeleteCourtSlctSpr,"void game_SetOrDeleteCourtSlctSpr(Game *game, int sw)"
+0x001D5948,232,game/game_spr.c,,gamen_SprNowLoading,void gamen_SprNowLoading(Game *game)
+0x001D5A30,200,game/game_spr.c,,game_InitEndingSpr,void game_InitEndingSpr(Game *game)
+0x001D5AF8,184,game/game_spr.c,,game_TermEndingSpr,void game_TermEndingSpr(Game *game)
+0x001D5BB0,892,game/game_spr.c,,game_SprDispEnding,void game_SprDispEnding(Game *game)
+0x001D5F2C,416,game/game_spr.c,,game_SprAdviceTsk,void game_SprAdviceTsk(Tsk *tsk)
+0x001D60CC,512,game/game_spr.c,,game_SprSetAdviceTsk,"void game_SprSetAdviceTsk(Game *game, int no)"
+0x001D62CC,84,game/game_spr.c,,game_SprIsAdviceDisp,int game_SprIsAdviceDisp(void)
+0x001D6320,156,game/game_spr.c,,game_CalcBlink,int game_CalcBlink(Game *game)
+0x001D63BC,456,game/game_spr.c,,game_LoadGrowthBg,void game_LoadGrowthBg(Game *game)
+0x001D6584,268,game/game_spr.c,,game_DestroyGrowthBg,void game_DestroyGrowthBg(Game *game)
+0x001D6690,512,game/game_spr.c,,game_InitCommonSpr,void game_InitCommonSpr(Game *game)
+0x001D6890,216,game/game_spr.c,,game_TermCommonSpr,void game_TermCommonSpr(Game *game)
+0x001D6968,936,game/game_spr.c,,game_LoadOnGameSpr,void game_LoadOnGameSpr(Game *game)
+0x001D6D10,332,game/game_spr.c,,game_EraseOnGameSpr,void game_EraseOnGameSpr(Game *game)
+0x001D6E5C,460,game/game_spr.c,,game_LoadOnGameLayout,void game_LoadOnGameLayout(Game *game)
+0x001D7028,324,game/game_spr.c,,game_SprSlctLanguage,void game_SprSlctLanguage(Game *game)
+0x001D716C,204,game/game_snd.c,,game_SndInit,void game_SndInit(Game *game)
+0x001D7238,76,game/game_snd.c,,game_SndClear,void game_SndClear(Game *game)
+0x001D7284,92,game/game_snd.c,,game_PlaySe,void game_PlaySe(int index)
+0x001D72E0,104,game/game_snd.c,,game_PlaySeParam,"void game_PlaySeParam(int index, int vel, int key, int pan)"
+0x001D7348,56,game/game_snd.c,,game_StopSe,void game_StopSe(int index)
+0x001D7380,56,game/game_snd.c,,game_PlaySeq,void game_PlaySeq(int index)
+0x001D73B8,56,game/game_snd.c,,game_StopSeq,void game_StopSeq(int index)
+0x001D73F0,36,game/game_snd.c,,game_PlayStream,void game_PlayStream(int index)
+0x001D7414,36,game/game_snd.c,,game_StopStream,void game_StopStream(int index)
+0x001D7438,48,game/game_snd.c,,game_SndExec,void game_SndExec(void)
+0x001D7468,68,game/game_snd.c,,game_SndSetBgmVolume,void game_SndSetBgmVolume(int level)
+0x001D74AC,596,game/game_snd.c,,game_PlayBgm,"void game_PlayBgm(Game *game, int mode)"
+0x001D7700,56,game/game_snd.c,,game_StopBgm,void game_StopBgm(Game *game)
+0x001D7738,1004,game/game_snd.c,,game_SndPlayShot,void game_SndPlayShot(Game *game)
+0x001D7B24,228,game/game_snd.c,,game_SndPlayBound,"void game_SndPlayBound(Game *game, BALL *ball)"
+0x001D7C08,36,game/game_snd.c,,game_SndPlaySpike,void game_SndPlaySpike(Game *game)
+0x001D7C2C,568,game/game_snd.c,,game_SndPlayHit,void game_SndPlayHit(Game *game)
+0x001D7E64,196,game/game_snd.c,,game_SndPlaySystem,"void game_SndPlaySystem(Game *game, int system)"
+0x001D7F28,60,game/game_snd.c,,game_SndStopEnv2,"void game_SndStopEnv2(Game *game, int pattern)"
+0x001D7F64,900,game/game_snd.c,,game_SndPlayEnv2,"void game_SndPlayEnv2(Game *game, int pattern)"
+0x001D82E8,512,game/game_snd.c,,game_SndPlayEnv,"void game_SndPlayEnv(Game *game, int time)"
+0x001D84E8,384,game/game_snd.c,,game_SndPlayJudge,"void game_SndPlayJudge(Game *game, int judge_type)"
+0x001D8668,1700,game/game_snd.c,,game_SndPlayCount,void game_SndPlayCount(Game *game)
+0x001D8D0C,252,game/game_snd.c,,game_SndGrunting,"void game_SndGrunting(Game *game, PLYR *plyr, int index, int ofst)"
+0x001D8E08,128,game/game_tbl.c,,game_SetArcadeEnemy,void game_SetArcadeEnemy(Game *game)
+0x001D8E88,68,game/game_tbl.c,,game_GetWearTbl,char **game_GetWearTbl(int sex)
+0x001D8ECC,40,game/game_tbl.c,,game_GetRacketTbl,char **game_GetRacketTbl(void)
+0x001D8EF4,244,game/game_tbl.c,,game_IsWear,"BOOL game_IsWear(int face, char *name)"
+0x001D8FE8,56,game/game_tbl.c,,game_GetCharaTexTbl,char **game_GetCharaTexTbl(int chara_no)
+0x001D9020,44,game/game_tbl.c,,game_GetCourtTexTbl,GameCourtTex *game_GetCourtTexTbl(Game *game)
+0x001D904C,44,game/game_tbl.c,,game_GetCourtDffTbl,GameCourtDff *game_GetCourtDffTbl(Game *game)
+0x001D9078,456,game/game_tbl.c,,game_GetCharaLightTbl,MagVec *game_GetCharaLightTbl(Game *game)
+0x001D9240,300,game/game_trn.c,,game_TrngReflectPlyrPosition,"void game_TrngReflectPlyrPosition(Game *game, int idx)"
+0x001D936C,632,game/game_trn.c,,game_TrngSetPlyrPosition,"void game_TrngSetPlyrPosition(Game *game, int mode)"
+0x001D95E4,2028,game/game_trn.c,,game_TrngTamadashi,void game_TrngTamadashi(Game *game)
+0x001D9DD0,512,game/game_trn.c,,game_TskTrainingDispSvBox,void game_TskTrainingDispSvBox(Tsk *tsk)
+0x001D9FD0,292,game/game_trn.c,,game_TskTrainingNarration,void game_TskTrainingNarration(Tsk *tsk)
+0x001DA0F4,620,game/game_trn.c,,game_SetTrngMsg,"void game_SetTrngMsg(Game *game, int idx)"
+0x001DA360,56,game/game_trn.c,,game_ClearTrngMsg,void game_ClearTrngMsg(Game *game)
+0x001DA398,212,game/game_trn.c,,game_SetTrngAnim,"void game_SetTrngAnim(Game *game, int idx, int mode)"
+0x001DA46C,248,game/game_trn.c,,game_SetCoachCamSub,"void game_SetCoachCamSub(Game *game, int idx)"
+0x001DA564,120,game/game_trn.c,,game_SetCoachCam,"void game_SetCoachCam(Game *game, int idx)"
+0x001DA5DC,52,game/game_trn.c,,game_GetCoachCam,int game_GetCoachCam(Game *game)
+0x001DA610,84,game/game_trn.c,,game_SetCoachCam2,"void game_SetCoachCam2(Game *game, int idx)"
+0x001DA664,148,game/game_trn.c,,game_SetTrainingDefaultCam,void game_SetTrainingDefaultCam(Game *game)
+0x001DA6F8,124,game/game_trn.c,,game_TrngInitService,void game_TrngInitService(Game *game)
+0x001DA774,112,game/game_trn.c,,game_TrngInitService2,void game_TrngInitService2(Game *game)
+0x001DA7E4,208,game/game_trn.c,,game_TrngInitShot,void game_TrngInitShot(Game *game)
+0x001DA8B4,276,game/game_trn.c,,game_ChkTrngSkip,int game_ChkTrngSkip(Game *game)
+0x001DA9C8,2544,game/game_trn.c,,game_Training01,void game_Training01(Game *game)
+0x001DB3B8,6560,game/game_trn.c,static,game_Training02,void game_Training02(Game *game)
+0x001DCD58,6228,game/game_trn.c,,game_Training03,void game_Training03(Game *game)
+0x001DE5AC,3860,game/game_trn.c,,game_Training04,void game_Training04(Game *game)
+0x001DF4C0,2660,game/game_trn.c,,game_Training05,void game_Training05(Game *game)
+0x001DFF24,3056,game/game_trn.c,,game_Training06,void game_Training06(Game *game)
+0x001E0B14,2632,game/game_trn.c,,game_Training07,void game_Training07(Game *game)
+0x001E155C,2180,game/game_trn.c,,game_Training08,void game_Training08(Game *game)
+0x001E1DE0,2148,game/game_trn.c,,game_Training09,void game_Training09(Game *game)
+0x001E2644,2060,game/game_trn.c,,game_Training10,void game_Training10(Game *game)
+0x001E2E50,3980,game/game_trn.c,,game_Training11,void game_Training11(Game *game)
+0x001E3DDC,3864,game/game_trn.c,,game_Training12,void game_Training12(Game *game)
+0x001E4CF4,476,game/game_trn.c,,game_TrainingAi,"void game_TrainingAi(Game *game, int idx)"
+0x001E4ED0,488,game/game_trn.c,,game_InitTrainingModeWork,void game_InitTrainingModeWork(Game *game)
+0x001E50B8,124,game/game_trn.c,,game_InitTrainingPlyrPos,void game_InitTrainingPlyrPos(Game *game)
+0x001E5134,892,game/game_trn.c,,game_TrainingExec,void game_TrainingExec(Game *game)
+0x001E54B0,824,game/game_wt.c,,game_InitWorldTour,void game_InitWorldTour(Game *game)
+0x001E57E8,212,game/game_wt.c,,game_ContinueWorldTour,BOOL game_ContinueWorldTour(Game *game)
+0x001E58BC,824,game/game_wt.c,,game_InitTournament,void game_InitTournament(Game *game)
+0x001E5BF4,2164,game/game_wt.c,,game_MakeTournamentTable,void game_MakeTournamentTable(Game *game)
+0x001E6468,288,game/game_wt.c,,game_GetTournamentOpponent,int game_GetTournamentOpponent(Game *game)
+0x001E6588,320,game/game_wt.c,,game_SetPlyrMatchResult,"void game_SetPlyrMatchResult(Game *game, BOOL won)"
+0x001E66C8,1296,game/game_wt.c,,game_CalcOtherMatchResult,BOOL game_CalcOtherMatchResult(Game *game)
+0x001E6BD8,132,game/game_wt.c,,game_GetTourSchedule,GameTourSchedule *game_GetTourSchedule(GameTournament *trnmnt)
+0x001E6C5C,252,game/game_wt.c,,game_CalcPrizeMoney,"int game_CalcPrizeMoney(Game *game, int total_money, int total_round, int round)"
+0x001E6D58,1024,game/game_wt.c,,game_AllotPrizeMoney,void game_AllotPrizeMoney(Game *game)
+0x001E7158,752,game/game_wt.c,,game_WtNextWeek,int game_WtNextWeek(Game *game)
+0x001E7448,160,game/game_wt.c,,game_GetSmltnsHoldingNum,int game_GetSmltnsHoldingNum(Game *game)
+0x001E74E8,360,game/game_wt.c,,game_GetZakoData,"GameZako *game_GetZakoData(Game *game, int chr_no)"
+0x001E7650,192,game/game_wt.c,,game_GetCharaSurfaceBonus,"int game_GetCharaSurfaceBonus(Game *game, int chr_no, int surface)"
+0x001E7710,292,game/game_wt.c,,game_GetWTRanking,"int game_GetWTRanking(Game *game, int chr_no)"
+0x001E7834,220,game/game_wt.c,,game_GetPrizeMoney,"int game_GetPrizeMoney(Game *game, int chr_no)"
+0x001E7910,304,game/game_wt.c,,game_AddPrizeMoney,"int game_AddPrizeMoney(Game *game, int chr_no, int add_money)"
+0x001E7A40,200,game/game_wt.c,,game_GetPlyrEntryTournament,GameTournament *game_GetPlyrEntryTournament(Game *game)
+0x001E7B08,68,game/game_wt.c,,game_IsZakoChara,BOOL game_IsZakoChara(int chr_no)
+0x001E7B4C,88,game/game_wt.c,,game_GetPointToLevelAbs,int game_GetPointToLevelAbs(int level)
+0x001E7BA4,148,game/game_wt.c,,game_GetLevel,int game_GetLevel(int point)
+0x001E7C38,204,game/game_wt.c,,game_WtInitCharaParam,void game_WtInitCharaParam(Game *game)
+0x001E7D04,56,game/game_wt.c,,game_SetWtExsistingCharaParam,void game_SetWtExsistingCharaParam(Game *game)
+0x001E7D3C,260,game/game_wt.c,,game_SetNewCharaParam,void game_SetNewCharaParam(Game *game)
+0x001E7E40,224,game/game_wt.c,,game_InitPlyr0Save,void game_InitPlyr0Save(Game *game)
+0x001E7F20,9868,game/game_wt.c,,game_SetGrowthInfo,"void game_SetGrowthInfo(Game *game, int idx)"
+0x001EA5AC,2584,game/game_wt.c,,game_SkillUpSub,"float game_SkillUpSub(PLYR_SHOT_PARAM *param, PLYR_SHOT_PARAM *src_param, float pow_k, float accu_k, float accu_k2)"
+0x001EAFC4,384,game/game_wt.c,,game_FootWorkUp,"void game_FootWorkUp(float *dst, float limit, float k)"
+0x001EB144,7592,game/game_wt.c,,game_SkillUp,"void game_SkillUp(Game *game, PLYR *plyr)"
+0x001ECEEC,1284,game/game_wt.c,,game_InitSkillShotCnt,void game_InitSkillShotCnt(Game *game)
+0x001ED3F0,3980,game/game_wt.c,,game_AddSkillShotCnt,void game_AddSkillShotCnt(Game *game)
+0x001EE37C,1352,game/game_wt.c,,game_WtClearShotCnt,"void game_WtClearShotCnt(Game *game, int idx)"
+0x001EE8C4,1356,game/game_wt.c,,game_WtSetCpuLevel,void game_WtSetCpuLevel(Game *game)
+0x001EEE10,220,ipt/ipt.c,,IPT_InitMdul,void IPT_InitMdul(int vblank_call)
+0x001EEEEC,644,ipt/ipt.c,static,ipt_InitPad,void ipt_InitPad(void)
+0x001EF170,196,ipt/ipt.c,static,ipt_ClosePad,void ipt_ClosePad(void)
+0x001EF234,76,ipt/ipt.c,,IPT_InitTerm,void IPT_InitTerm(void)
+0x001EF280,252,ipt/ipt.c,,IPT_SetVibMode,int IPT_SetVibMode(int port)
+0x001EF37C,1568,ipt/ipt.c,,IPT_CheckPad,void IPT_CheckPad(int port)
+0x001EF99C,1704,ipt/ipt.c,,IPT_VBlankExec,void IPT_VBlankExec(void)
+0x001F0044,1056,ipt/ipt.c,,IPT_Exec,void IPT_Exec(void)
+0x001F0464,76,ipt/ipt.c,,IPT_IsConnect,int IPT_IsConnect(int port)
+0x001F04B0,204,ipt/ipt.c,static,ipt_WaitReady,int ipt_WaitReady(int port)
+0x001F057C,196,ipt/ipt.c,static,ipt_PadInfoMode,"int ipt_PadInfoMode(int port, int term, int offs)"
+0x001F0640,96,ipt/ipt.c,static,ipt_PadGetState,int ipt_PadGetState(int port)
+0x001F06A0,264,ipt/ipt.c,,IPT_SetAct,"int IPT_SetAct(int port, unsigned char act0, unsigned char act1)"
+0x001F07A8,60,ipt/ipt.c,,IPT_SetPadEnable,"void IPT_SetPadEnable(int port, int enable_sw)"
+0x001F07E4,264,ipt/ipt.c,,IPT_GetAllPadBtn,int IPT_GetAllPadBtn(int edge)
+0x001F08EC,308,ipt/ipt.c,,IPT_ClearPad,void IPT_ClearPad(int no)
+0x001F0A20,256,kanji/prtkanji.c,,MrpKwanInit,RwBool MrpKwanInit(RwUInt32 loadkfont)
+0x001F0B20,96,kanji/prtkanji.c,,MrpKwanTerm,void MrpKwanTerm(void)
+0x001F0B80,684,kanji/prtkanji.c,,MrpKwanWinCreate,"MrpKwanWindow *MrpKwanWinCreate(MrpKwanWindow *kwin, RwUInt32 fontsize)"
+0x001F0E2C,96,kanji/prtkanji.c,,MrpKwanWinDestroy,void MrpKwanWinDestroy(MrpKwanWindow *kwin)
+0x001F0E8C,72,kanji/prtkanji.c,,MrpKwan_SetMode,"void MrpKwan_SetMode(MrpKwanWindow *kwin, int mode)"
+0x001F0ED4,128,kanji/prtkanji.c,,MrpKwanSetZoom,"RwBool MrpKwanSetZoom(MrpKwanWindow *kwin, RwUInt8 xscale, RwUInt8 yscale)"
+0x001F0F54,244,kanji/prtkanji.c,,MrpKwanSetSize,"RwBool MrpKwanSetSize(MrpKwanWindow *kwin, RwUInt32 fontsize)"
+0x001F1048,592,kanji/prtkanji.c,,MrpKwanSetColor,"RwBool MrpKwanSetColor(MrpKwanWindow *kwin, RwRGBA *fcolor, RwRGBA *bcolor, RwRGBA *scolor)"
+0x001F1298,192,kanji/prtkanji.c,,MrpKwanSetPitch,"RwBool MrpKwanSetPitch(MrpKwanWindow *kwin, RwUInt8 xpitch, RwUInt8 ypitch)"
+0x001F1358,1652,kanji/prtkanji.c,,MrpKwanSetWindow,"RwBool MrpKwanSetWindow(MrpKwanWindow *kwin, RwUInt16 width, RwUInt16 height)"
+0x001F19CC,184,kanji/prtkanji.c,,MrpKwanPrint,"int MrpKwanPrint(MrpKwanWindow *kwin, char *fmt, ...)"
+0x001F1A84,252,kanji/prtkanji.c,,MrpKwanPrint_Raster,"int MrpKwanPrint_Raster(MrpKwanWindow *kwin, char *fmt, ...)"
+0x001F1B80,472,kanji/prtkanji.c,,MrpKwanSetString,"RwBool MrpKwanSetString(MrpKwanWindow *kwin, RwChar *string)"
+0x001F1D58,108,kanji/prtkanji.c,,MrpKwanSetCount,"RwBool MrpKwanSetCount(MrpKwanWindow *kwin, RwInt16 count)"
+0x001F1DC4,1884,kanji/prtkanji.c,static,getColorFromString,RwUInt32 getColorFromString(RwChar *strp)
+0x001F2520,404,kanji/prtkanji.c,,MrpKwanRender,RwBool MrpKwanRender(MrpKwanWindow *kwin)
+0x001F26B4,88,kanji/prtkanji.c,,MrpKwanRender_Raster,int MrpKwanRender_Raster(MrpKwanWindow *kwin)
+0x001F270C,144,kanji/prtkanji.c,,kanji_TokenLen,int kanji_TokenLen(char *strp)
+0x001F279C,3196,kanji/prtkanji.c,static,render_raster,"int render_raster(MrpKwanWindow *kwin, RwRaster *raster)"
+0x001F3418,1004,kanji/prtkanji.c,static,renderKfontV,"RwBool renderKfontV(FontRenderParam *frp, RwInt32 idx)"
+0x001F3804,1036,kanji/prtkanji.c,static,renderKfont,"RwBool renderKfont(FontRenderParam *frp, RwInt32 idx)"
+0x001F3C10,1380,kanji/prtkanji.c,static,renderKfont_index8,"RwBool renderKfont_index8(FontRenderParam *frp, RwInt32 idx)"
+0x001F4174,1916,kanji/prtkanji.c,static,renderKfont_index4,"RwBool renderKfont_index4(FontRenderParam *frp, RwInt32 idx, int len)"
+0x001F48F0,56,lang/lang.c,,LANG_Set,int LANG_Set(int no)
+0x001F4928,36,lang/lang.c,,LANG_Get,int LANG_Get(void)
+0x001F494C,84,layout/layout.c,,Layout_Init,void Layout_Init(void)
+0x001F49A0,64,layout/layout.c,,Layout_InitData,"int Layout_InitData(void *data, char *name)"
+0x001F49E0,216,layout/layout.c,,Layout_SetData,"int Layout_SetData(void *data, char *name)"
+0x001F4AB8,268,layout/layout.c,static,layout_SearchLayoutId,int layout_SearchLayoutId(char *name)
+0x001F4BC4,240,layout/layout.c,static,layout_SearchLayoutData,LayoutData *layout_SearchLayoutData(char *name)
+0x001F4CB4,244,layout/layout.c,static,layout_SearchLayObj,LayObj *layout_SearchLayObj(char *name)
+0x001F4DA8,952,layout/layout.c,,layout_SetObj,"int layout_SetObj(LayoutData *data, LayObj *parent, int id)"
+0x001F5160,492,layout/layout.c,,Layout_SetLayout,"int Layout_SetLayout(char *name, int gno)"
+0x001F534C,64,layout/layout.c,,Layout_SetDispGroup,void Layout_SetDispGroup(int gid)
+0x001F538C,64,layout/layout.c,,Layout_SetDisp,void Layout_SetDisp(int no)
+0x001F53CC,60,layout/layout.c,,Layout_SetUndispGroup,void Layout_SetUndispGroup(int gid)
+0x001F5408,60,layout/layout.c,,Layout_SetUndisp,void Layout_SetUndisp(int no)
+0x001F5444,208,layout/layout.c,,layout_LayerCmpr,"int layout_LayerCmpr(void *p1, void *p2)"
+0x001F5514,204,layout/layout.c,,layout_QsortPrio,void layout_QsortPrio(void)
+0x001F55E0,1000,layout/layout.c,,Layout_DispAll,int Layout_DispAll(void)
+0x001F59C8,1028,layout/layout.c,,Layout_DispAll2,int Layout_DispAll2(int gid)
+0x001F5DCC,88,layout/layout.c,,Layout_TermData,int Layout_TermData(void)
+0x001F5E24,324,layout/layout.c,,Layout_GetLayObj,"LayObj *Layout_GetLayObj(char *name, int no)"
+0x001F5F68,316,layout/layout.c,,Layout_GetLayObj_P,"LayObj *Layout_GetLayObj_P(LayObj *parent, int no)"
+0x001F60A4,368,layout/layout.c,,Layout_GetLayObj_NN,"LayObj *Layout_GetLayObj_NN(char *lname, char *pname, int pno)"
+0x001F6214,360,layout/layout.c,,Layout_GetLayObj_PN,"LayObj *Layout_GetLayObj_PN(LayObj *parent, char *pname, int pno)"
+0x001F637C,236,layout/layout.c,,Layout_GetLayoutData,"LayoutDataParts *Layout_GetLayoutData(char *lname, char *pname, int pno)"
+0x001F6468,248,layout/layout.c,,Layout_GetLayObj_APos,"void Layout_GetLayObj_APos(LayObj *obj, float *xx, float *yy)"
+0x001F6560,88,layout/layout.c,,Layout_ChangeParts_Col,"void Layout_ChangeParts_Col(LayObj *lay, MagCol col)"
+0x001F65B8,160,layout/layout.c,,Layout_ChangeLayout_Parts,"void Layout_ChangeLayout_Parts(LayObj *lay, char *name)"
+0x001F6658,52,layout/layout.c,,Layout_SetDisp_Parts,"void Layout_SetDisp_Parts(LayObj *lay, int disp)"
+0x001F668C,76,layout/layout.c,,Layout_ChangeLayout_Pos,"void Layout_ChangeLayout_Pos(LayObj *lay, int x, int y)"
+0x001F66D8,220,layout/layout.c,,Layout_UndispAll,int Layout_UndispAll(void)
+0x001F67B4,204,layout/layout.c,,Layout_UndispAll_Parts,int Layout_UndispAll_Parts(void)
+0x001F6880,348,layout/layout.c,,Layout_SetDispLayout,int Layout_SetDispLayout(LayObj *lay)
+0x001F69DC,344,layout/layout.c,,Layout_SetUndispLayout,int Layout_SetUndispLayout(LayObj *lay)
+0x001F6B34,376,layout/layout.c,,Layout_SetUndispLayout_Parts,int Layout_SetUndispLayout_Parts(LayObj *lay)
+0x001F6CAC,416,layout/layout.c,,Layout_SetScaleLayout_Parts,"int Layout_SetScaleLayout_Parts(LayObj *lay, float kx, float ky)"
+0x001F6E4C,120,lgt/lgt.c,,LGT_InitMdul,void LGT_InitMdul(void)
+0x001F6EC4,232,lgt/lgt.c,,LGT_CreateAmbient,Lgt *LGT_CreateAmbient(RpWorld *world)
+0x001F6FAC,412,lgt/lgt.c,,LGT_CreateDirectional,Lgt *LGT_CreateDirectional(RpWorld *world)
+0x001F7148,412,lgt/lgt.c,,LGT_CreatePoint,Lgt *LGT_CreatePoint(RpWorld *world)
+0x001F72E4,168,lgt/lgt.c,,LGT_Destroy,void LGT_Destroy(Lgt *lgt)
+0x001F738C,136,lgt/lgt.c,,LGT_DestroyAll,void LGT_DestroyAll(void)
+0x001F7414,48,lgt/lgt.c,,LGT_TermMdul,void LGT_TermMdul(void)
+0x001F7444,172,lgt/lgt.c,,LGT_GetLightBuf,Lgt *LGT_GetLightBuf(void)
+0x001F74F0,372,lgt/lgt.c,,LGT_SetDirPos,"void LGT_SetDirPos(Lgt *lgt, MagVec *dir, MagVec *pos)"
+0x001F7664,172,lgt/lgt.c,,LGT_SetDir,"void LGT_SetDir(Lgt *lgt, float x, float y, float z)"
+0x001F7710,268,lgt/lgt.c,,LGT_SetColor,"void LGT_SetColor(Lgt *lgt, float r, float g, float b)"
+0x001F781C,244,lgt/lgt.c,,LGT_ReflectColor,void LGT_ReflectColor(Lgt *lgt)
+0x001F7910,132,lgt/lgt.c,,LGT_Disable,void LGT_Disable(Lgt *lgt)
+0x001F7994,132,lgt/lgt.c,,LGT_Enable,void LGT_Enable(Lgt *lgt)
+0x001F7A18,180,lgt/lgt.c,,LGT_DisableAll,void LGT_DisableAll(void)
+0x001F7ACC,180,magmtx/magmtx.c,,Magmtx_InitMatrix,void Magmtx_InitMatrix(MagMtx *mtx)
+0x001F7B80,76,magmtx/magmtx.c,,Magmtx_RotateX,"void Magmtx_RotateX(MagMtx *matrix, float angle)"
+0x001F7BCC,76,magmtx/magmtx.c,,Magmtx_RotateY,"void Magmtx_RotateY(MagMtx *matrix, float angle)"
+0x001F7C18,76,magmtx/magmtx.c,,Magmtx_RotateZ,"void Magmtx_RotateZ(MagMtx *matrix, float angle)"
+0x001F7C64,144,magmtx/magmtx.c,,Magmtx_RotateZXY,"void Magmtx_RotateZXY(MagMtx *matrix, MagVec *r)"
+0x001F7CF4,76,magmtx/magmtx.c,,Magmtx_Rotate,"void Magmtx_Rotate(MagMtx *matrix, MagVec *axis, float angle)"
+0x001F7D40,68,magmtx/magmtx.c,,Magmtx_Translate,"void Magmtx_Translate(MagMtx *matrix, MagVec *v)"
+0x001F7D84,68,magmtx/magmtx.c,,Magmtx_ScaleV,"void Magmtx_ScaleV(MagMtx *matrix, MagVec *v)"
+0x001F7DC8,96,magmtx/magmtx.c,,Magmtx_Scale,"void Magmtx_Scale(MagMtx *matrix, float k)"
+0x001F7E28,144,magmtx/magmtx.c,,Magmtx_Multiply,"void Magmtx_Multiply(MagMtx *dst, MagMtx *src1, MagMtx *src2)"
+0x001F7EB8,76,magmtx/magmtx.c,,Magmtx_GetTranslate,"void Magmtx_GetTranslate(MagMtx *mtx, MagVec *dst)"
+0x001F7F04,132,magmtx/magmtx.c,,Magmtx_Transform,"void Magmtx_Transform(MagMtx *mtx, MagVec *dst, MagVec *src)"
+0x001F7F88,132,magmtx/magmtx.c,,Magmtx_TransformRot,"void Magmtx_TransformRot(MagMtx *mtx, MagVec *dst, MagVec *src)"
+0x001F800C,728,magmtx/magmtx.c,,Magmtx_GetMatrixAngle,"void Magmtx_GetMatrixAngle(MagMtx *mtx, MagVec *dst)"
+0x001F82E4,764,magmtx/magmtx.c,,Magmtx_GetMatrixAngleYZX,"void Magmtx_GetMatrixAngleYZX(MagMtx *mtx, MagVec *dst)"
+0x001F85E0,228,magmtx/magmtx.c,,Magmtx_TurnVMatrix,"void Magmtx_TurnVMatrix(MagMtx *mtx, MagVec *v)"
+0x001F86C4,220,magmtx/magmtx.c,,Magmtx_TurnDMatrix,"void Magmtx_TurnDMatrix(MagMtx *mtx, MagVec *v)"
+0x001F87A0,124,magvec/magvec.c,,Magvec_GetSizeVector,float Magvec_GetSizeVector(MagVec *v)
+0x001F881C,404,magvec/magvec.c,,Magvec_NormalVector,"float Magvec_NormalVector(MagVec *dst, MagVec *src)"
+0x001F89B0,492,magvec/magvec.c,,Magvec_ResizeVector,"float Magvec_ResizeVector(MagVec *dst, MagVec *src, float len)"
+0x001F8B9C,532,magvec/magvec.c,,Magvec_MoveVectorScl,"void Magvec_MoveVectorScl(MagVec *dst, MagVec *dir, MagVec *src, float len)"
+0x001F8DB0,420,magvec/magvec.c,,Magvec_MoveVectorSclXZ,"void Magvec_MoveVectorSclXZ(MagVec *dst, MagVec *dir, MagVec *src, float len)"
+0x001F8F54,136,magvec/magvec.c,,Magvec_GetDistance,"float Magvec_GetDistance(MagVec *Pos1, MagVec *Pos2)"
+0x001F8FDC,100,magvec/magvec.c,,Magvec_GetSizeVectorXZ,float Magvec_GetSizeVectorXZ(MagVec *v)
+0x001F9040,100,magvec/magvec.c,,Magvec_GetSizeVectorXY,float Magvec_GetSizeVectorXY(MagVec *v)
+0x001F90A4,136,magvec/magvec.c,,Magvec_GetDistanceXZ,"float Magvec_GetDistanceXZ(MagVec *Pos1, MagVec *Pos2)"
+0x001F912C,136,magvec/magvec.c,,Magvec_GetDistanceXY,"float Magvec_GetDistanceXY(MagVec *Pos1, MagVec *Pos2)"
+0x001F91B4,140,magvec/magvec.c,,Magvec_ScaleVectorXZ,"void Magvec_ScaleVectorXZ(MagVec *v0, MagVec *v1, float q)"
+0x001F9240,200,magvec/magvec.c,,Magvec_DivVectorXZ,"void Magvec_DivVectorXZ(MagVec *v0, MagVec *v1, float q)"
+0x001F9308,152,magvec/magvec.c,,Magvec_AddVectorXZ,"void Magvec_AddVectorXZ(MagVec *v0, MagVec *v1, MagVec *v2)"
+0x001F93A0,260,magvec/magvec.c,,Magvec_VectorRotateX,"void Magvec_VectorRotateX(MagVec *dst, MagVec *src, float theta)"
+0x001F94A4,268,magvec/magvec.c,,Magvec_RotateY,"void Magvec_RotateY(MagVec *dst, MagVec *src, float theta)"
+0x001F95B0,344,magvec/magvec.c,,Magvec_Blend,"void Magvec_Blend(MagVec *dst, MagVec *src1, MagVec *src2, float k)"
+0x001F9708,332,magvec/magvec.c,,Magvec_GetAngle,"float Magvec_GetAngle(MagVec *pa, MagVec *pb, MagVec *p0)"
+0x001F9854,176,magvec/magvec.c,,Magvec_GetAngleV,"float Magvec_GetAngleV(MagVec *v1, MagVec *v2)"
+0x001F9904,580,mem/mem.c,,Mem_Init,void Mem_Init(void)
+0x001F9B48,136,mem/mem.c,,mem_DispMemInfoInError,void mem_DispMemInfoInError(void)
+0x001F9BD0,224,mem/mem.c,,mem_SetBookmark,"void mem_SetBookmark(MemMng *p_old, MemMng *p_new)"
+0x001F9CB0,160,mem/mem.c,,mem_GetBookmark,MemMng *mem_GetBookmark(void *adr)
+0x001F9D50,252,mem/mem.c,,Mem_Alloc,void *Mem_Alloc(int size)
+0x001F9E4C,516,mem/mem.c,,Mem_ReAlloc,"void *Mem_ReAlloc(void *adr, int size)"
+0x001FA050,192,mem/mem.c,,Mem_Free,int Mem_Free(void *adr)
+0x001FA110,188,mem/mem.c,,Mem_Term,void Mem_Term(void)
+0x001FA1CC,124,mem/mem.c,,Mem_Calloc,"void *Mem_Calloc(int num, int size)"
+0x001FA248,288,mem/mem.c,static,mem_FindMemInfo,MemMng *mem_FindMemInfo(void *adr)
+0x001FA368,1280,mem/mem.c,static,mem_DynAlloc,MemMng *mem_DynAlloc(int size)
+0x001FA868,576,mem/mem.c,static,mem_DynReAlloc,"MemMng *mem_DynReAlloc(MemMng *u, int size)"
+0x001FAAA8,448,mem/mem.c,static,mem_DynSizeReduce,"MemMng *mem_DynSizeReduce(MemMng *u, int size)"
+0x001FAC68,556,mem/mem.c,static,mem_DynFree,int mem_DynFree(MemMng *u)
+0x001FAE94,244,mem/mem.c,static,mem_DynUnLink,"void mem_DynUnLink(MemMng *p, MemMng **top)"
+0x001FAF88,88,mem/mem.c,static,mem_DynLinkEmpty,void mem_DynLinkEmpty(MemMng *p)
+0x001FAFE0,416,mem/mem.c,static,mem_DynLinkResource,void mem_DynLinkResource(MemMng *p)
+0x001FB180,552,mem/mem.c,static,mem_DynLinkUse,void mem_DynLinkUse(MemMng *p)
+0x001FB3A8,108,mem/mem.c,,Mem_GetFree,int Mem_GetFree(void)
+0x001FB414,124,mem/mem.c,,Mem_GetMaxFree,int Mem_GetMaxFree(void)
+0x001FB490,56,mem/mem.c,,Mem_SetType,int Mem_SetType(int type)
+0x001FB4C8,40,mem/mem.c,,Mem_ReturnType,void Mem_ReturnType(void)
+0x001FB4F0,56,mem/mem.c,,Mem_SetType2,int Mem_SetType2(int type)
+0x001FB528,40,mem/mem.c,,Mem_ReturnType2,void Mem_ReturnType2(void)
+0x001FB550,220,mem/mem.c,,Mem_FreeAll,"int Mem_FreeAll(int type, int type2)"
+0x001FB62C,36,mem/mem.c,,Mem_CbFunc,void Mem_CbFunc(MemMng *mem_info)
+0x001FB650,44,mem/mem.c,,Mem_SetCbFunc,void Mem_SetCbFunc(MemCbFunc *func)
+0x001FB67C,44,mem/mem.c,,Mem_SetCbPtr,void Mem_SetCbPtr(void *ptr)
+0x001FB6A8,36,mem/mem.c,,Mem_BORCbFunc,void Mem_BORCbFunc(MemMng *mem_info)
+0x001FB6CC,44,mem/mem.c,,Mem_SetBORCbFunc,void Mem_SetBORCbFunc(MemCbFunc *func)
+0x001FB6F8,56,mem/mem.c,,Mem_BackwardSearchSw,int Mem_BackwardSearchSw(int sw)
+0x001FB730,88,mem/mem.c,,Mem_AllocWithType,"void *Mem_AllocWithType(int type, int size)"
+0x001FB788,232,mem/mem.c,,Mem_DispSeparateInfo,void Mem_DispSeparateInfo(int size)
+0x001FB870,88,mem/mem.c,,mem_Wait,void mem_Wait(int count)
+0x001FB8C8,556,mem/mem.c,,Mem_DispInfo,"void Mem_DispInfo(int type, int type2, int size, int detail, char **str_tbl, char **str_tbl2)"
+0x001FBAF4,204,mem/mem.c,,malloc,void *malloc(size_t __size)
+0x001FBBC0,56,mem/mem.c,,free,void free(void *__ptr)
+0x001FBBF8,144,mem/mem.c,,realloc,"void *realloc(void *__r, size_t __size)"
+0x001FBC88,112,mem/mem.c,,calloc,"void *calloc(size_t __nmemb, size_t __size)"
+0x001FBCF8,48,memcard/mcmain.c,,MemCardSetAddress,void MemCardSetAddress(void *address)
+0x001FBD28,48,memcard/mcmain.c,,MemCardSetLength,void MemCardSetLength(size_t length)
+0x001FBD58,64,memcard/mcmain.c,static,init_work,void init_work(void)
+0x001FBD98,48,memcard/mcmain.c,,MemCardSetSlot,void MemCardSetSlot(int slot)
+0x001FBDC8,40,memcard/mcmain.c,,MemCardGetType,int MemCardGetType(void)
+0x001FBDF0,40,memcard/mcmain.c,,MemCardGetFormat,int MemCardGetFormat(void)
+0x001FBE18,56,memcard/mcmain.c,,MemCardSetSelect,int MemCardSetSelect(int sel)
+0x001FBE50,120,memcard/mcmain.c,,calc_sum,"signed char calc_sum(unsigned char *p, long len)"
+0x001FBEC8,364,memcard/mcmain.c,,MemCardInitHeader,void MemCardInitHeader(sceMcIconSys *icon)
+0x001FC034,272,memcard/mcmain.c,,MemCardSystemInit,void MemCardSystemInit(void)
+0x001FC144,32,memcard/mcmain.c,,MemCardSystemEnd,void MemCardSystemEnd(void)
+0x001FC164,13612,memcard/mcmain.c,,MemCardSystemTerm,int MemCardSystemTerm(int seq)
+0x001FF690,32,memcard/mcmain.c,,MemCardLoadIopModule,void MemCardLoadIopModule(void)
+0x001FF6B0,1200,memcard/mcmain.c,,MemCardSystemLoad,"int MemCardSystemLoad(void *address, long length)"
+0x001FFB60,1616,memcard/mcmain.c,,MemCardSystemSave,"int MemCardSystemSave(void *address, long length)"
+0x002001B0,172,memcard/mcmain.c,,MemCardIsFileExist,int MemCardIsFileExist(unsigned char *name)
+0x0020025C,168,memcard/mcmain.c,,MemCardIsFileExistEntry,"int MemCardIsFileExistEntry(unsigned char *name, int n)"
+0x00200304,92,memcard/mcmain.c,,MemCardCompareFileSize,"int MemCardCompareFileSize(int n, size_t size)"
+0x00200360,32,memcard/mcmain.c,,_halt,void _halt(void)
+0x00200380,64,memcard/mcmain.c,static,_MCerror,void _MCerror(char *msg)
+0x002003C0,132,memcard/mcmain.c,static,_MCerrcheck,int _MCerrcheck(int n)
+0x00200444,124,memcard/mcmain.c,,MCprintinfo,void MCprintinfo(void)
+0x002004C0,32,memcard/mcmain.c,,MCprintinfoEx,void MCprintinfoEx(void)
+0x002004E0,32,memcard/mcmain.c,,MCprint_result,void MCprint_result(void)
+0x00200500,564,memcard/mcmain.c,,MCprint_dirinfo,void MCprint_dirinfo(void)
+0x00200734,680,memcard/mcmain.c,,MemCardPrintFileList,void MemCardPrintFileList(void)
+0x002009DC,44,memcard/mcmain.c,,Memcard_SetMode,void Memcard_SetMode(int mode)
+0x00200A08,36,memcard/mcmain.c,,Memcard_GetMode,int Memcard_GetMode(void)
+0x00200A2C,180,memcard/mcmain.c,static,memcard_LoadIconData,void memcard_LoadIconData(void)
+0x00200AE0,164,movie/audiodec.c,static,sendToIOP,"int sendToIOP(int dst, unsigned char *src, int size)"
+0x00200B84,156,movie/audiodec.c,,audioDecCreate,int audioDecCreate(AudioDec *ad)
+0x00200C20,180,movie/audiodec.c,,audioDecReset,void audioDecReset(AudioDec *ad)
+0x00200CD4,424,movie/audiodec.c,,audioDecBeginPut,"void audioDecBeginPut(AudioDec *ad, unsigned char **ptr0, int *len0, unsigned char **ptr1, int *len1)"
+0x00200E7C,492,movie/audiodec.c,,audioDecEndPut,"void audioDecEndPut(AudioDec *ad, int size)"
+0x00201068,148,movie/audiodec.c,,audioDecStart,void audioDecStart(AudioDec *ad)
+0x002010FC,744,movie/audiodec.c,,audioDecSendToIOP,void audioDecSendToIOP(AudioDec *ad)
+0x002013E4,336,movie/audiodec.c,static,iopGetArea,"void iopGetArea(int *pd0, int *d0, int *pd1, int *d1, AudioDec *ad, int pos)"
+0x00201534,568,movie/audiodec.c,static,sendToIOP2area,"int sendToIOP2area(int pd0, int d0, int pd1, int d1, unsigned char *ps0, int s0, unsigned char *ps1, int s1)"
+0x0020176C,132,movie/disp.c,,movie_Size2Exp,int movie_Size2Exp(int n)
+0x002017F0,148,movie/disp.c,,dispCreate,"void dispCreate(Display *d, RwInt32 image_w, RwInt32 image_h)"
+0x00201884,60,movie/disp.c,,dispDelete,void dispDelete(Display *d)
+0x002018C0,188,movie/disp.c,,MovieToRaster,void MovieToRaster(void)
+0x0020197C,148,movie/disp.c,static,voBufGetTag,int voBufGetTag(VoBuf *f)
+0x00201A10,400,movie/disp.c,static,loadImage,"void loadImage(Display *d, int idx)"
+0x00201BA0,48,movie/disp.c,static,voBufIsEmpty,int voBufIsEmpty(VoBuf *f)
+0x00201BD0,72,movie/disp.c,static,voBufDecCount,void voBufDecCount(VoBuf *f)
+0x00201C18,2228,movie/movmain.c,,MovieOpen,"RwBool MovieOpen(RwChar *bsfilename, RwUInt32 width, RwUInt32 height, RwUInt32 flags)"
+0x002024CC,764,movie/movmain.c,,MovieStart,void MovieStart(void)
+0x002027C8,56,movie/movmain.c,,switchThread,void switchThread(int n)
+0x00202800,424,movie/movmain.c,,MovieStop,void MovieStop(void)
+0x002029A8,404,movie/movmain.c,,MovieClose,void MovieClose(void)
+0x00202B3C,184,movie/movmain.c,,MovieUpdate,void MovieUpdate(void)
+0x00202BF4,152,movie/movmain.c,,MovieSetRenderRect,void MovieSetRenderRect(RwRect *rect)
+0x00202C8C,196,movie/movmain.c,,MovieRender,void MovieRender(void)
+0x00202D50,1148,movie/movmain.c,static,fileReadMain,void fileReadMain(void)
+0x002031CC,88,movie/movmain.c,,MovieGetMovieInfo,RwBool MovieGetMovieInfo(MovieInfo **movi)
+0x00203224,112,movie/movmain.c,,MovieIsPlaying,RwBool MovieIsPlaying(void)
+0x00203294,112,movie/movmain.c,,MovieImageReady,RwBool MovieImageReady(void)
+0x00203304,72,movie/movmain.c,,MovieGetRaster,RwRaster *MovieGetRaster(void)
+0x0020334C,56,movie/movmain.c,static,UncAddr,void *UncAddr(void *val)
+0x00203384,108,movie/movmain.c,static,readBufBeginPut,"int readBufBeginPut(ReadBuf *rb, unsigned char **ptr)"
+0x002033F0,168,movie/movmain.c,static,readBufEndPut,"int readBufEndPut(ReadBuf *rb, int size)"
+0x00203498,136,movie/movmain.c,static,readBufBeginGet,"int readBufBeginGet(ReadBuf *rb, unsigned char **ptr)"
+0x00203520,104,movie/movmain.c,static,readBufEndGet,"void readBufEndGet(ReadBuf *rb, int size)"
+0x00203588,48,movie/movmain.c,static,voBufCreate,void voBufCreate(VoBuf *f)
+0x002035B8,32,movie/movmain.c,static,voBufDelete,void voBufDelete(VoBuf *f)
+0x002035D8,48,movie/movmain.c,static,voBufIsFull,int voBufIsFull(VoBuf *f)
+0x00203608,464,movie/read.c,static,copy2area,"int copy2area(unsigned char *pd0, int d0, unsigned char *pd1, int d1, unsigned char *ps0, int s0, unsigned char *ps1, int s1)"
+0x002037D8,408,movie/read.c,,videoCallback,"int videoCallback(sceMpeg *mp, sceMpegCbDataStr *str, void *data)"
+0x00203970,396,movie/read.c,,pcmCallback,"int pcmCallback(sceMpeg *mp, sceMpegCbDataStr *str, void *data)"
+0x00203AFC,56,movie/read.c,static,UncAddr,void *UncAddr(void *val)
+0x00203B34,396,movie/strfile.c,,strFileOpen,"int strFileOpen(StrFile *file, char *filename)"
+0x00203CC0,72,movie/strfile.c,,strFileClose,int strFileClose(StrFile *file)
+0x00203D08,108,movie/strfile.c,,strFileRead,"int strFileRead(StrFile *file, void *buff, int size)"
+0x00203D74,68,movie/strfile.c,,strFileRewind,void strFileRewind(StrFile *file)
+0x00203DB8,140,movie/vibuf.c,static,getFIFOindex,int getFIFOindex(void *addr)
+0x00203E44,100,movie/vibuf.c,static,setD3_CHCR,void setD3_CHCR(unsigned int val)
+0x00203EA8,100,movie/vibuf.c,static,setD4_CHCR,void setD4_CHCR(unsigned int val)
+0x00203F0C,84,movie/vibuf.c,static,scTag2,"void scTag2(QWORD *q, void *addr, unsigned int id, unsigned int qwc)"
+0x00203F60,720,movie/vibuf.c,,viBufCreate,int viBufCreate(ViBuf *f)
+0x00204230,436,movie/vibuf.c,,viBufReset,int viBufReset(ViBuf *f)
+0x002043E4,460,movie/vibuf.c,,viBufBeginPut,"void viBufBeginPut(ViBuf *f, unsigned char **ptr0, int *len0, unsigned char **ptr1, int *len1)"
+0x002045B0,128,movie/vibuf.c,,viBufEndPut,"void viBufEndPut(ViBuf *f, int size)"
+0x00204630,1112,movie/vibuf.c,,viBufAddDMA,int viBufAddDMA(ViBuf *f)
+0x00204A88,288,movie/vibuf.c,,viBufStopDMA,int viBufStopDMA(ViBuf *f)
+0x00204BA8,1616,movie/vibuf.c,,viBufRestartDMA,int viBufRestartDMA(ViBuf *f)
+0x002051F8,100,movie/vibuf.c,,viBufDelete,int viBufDelete(ViBuf *f)
+0x0020525C,92,movie/vibuf.c,,viBufIsActive,int viBufIsActive(ViBuf *f)
+0x002052B8,108,movie/vibuf.c,,viBufCount,int viBufCount(ViBuf *f)
+0x00205324,144,movie/vibuf.c,,viBufFlush,void viBufFlush(ViBuf *f)
+0x002053B4,336,movie/vibuf.c,static,viBufCheckPts,"int viBufCheckPts(ViBuf *f, int pos)"
+0x00205504,680,movie/vibuf.c,static,viBufModifyPts,"int viBufModifyPts(ViBuf *f, TimeStamp *new_ts)"
+0x002057AC,440,movie/vibuf.c,,viBufPutTs,"int viBufPutTs(ViBuf *f, TimeStamp *ts)"
+0x00205964,952,movie/vibuf.c,,viBufGetTs,"int viBufGetTs(ViBuf *f, TimeStamp *ts)"
+0x00205D1C,48,movie/vibuf.c,static,DmaAddr,void *DmaAddr(void *val)
+0x00205D4C,84,movie/vibuf.c,static,IsPtsInRegion,"int IsPtsInRegion(int tgt, int pos, int len, int size)"
+0x00205DA0,40,movie/videodec.c,,videoDecReset,void videoDecReset(VideoDec *vd)
+0x00205DC8,276,movie/videodec.c,,videoDecCreate,"void videoDecCreate(VideoDec *vd, unsigned char *mpegWork, int mpegWorkSize)"
+0x00205EDC,152,movie/videodec.c,,videoDecPutTs,"int videoDecPutTs(long pts_val, long dts_val, unsigned char *start, int len)"
+0x00205F74,312,movie/videodec.c,,videoDecFlush,int videoDecFlush(VideoDec *vd)
+0x002060AC,236,movie/videodec.c,,videoDecMain,void videoDecMain(VideoDec *vd)
+0x00206198,624,movie/videodec.c,static,decBs0,int decBs0(VideoDec *vd)
+0x00206408,80,movie/videodec.c,static,mpegError,"int mpegError(sceMpeg *mp, sceMpegCbDataError *cberror, void *anyData)"
+0x00206458,80,movie/videodec.c,static,mpegNodata,"int mpegNodata(sceMpeg *mp, sceMpegCbData *cbdata, void *vibuf)"
+0x002064A8,68,movie/videodec.c,static,mpegStopDMA,"int mpegStopDMA(sceMpeg *mp, sceMpegCbData *cbdata, void *vibuf)"
+0x002064EC,68,movie/videodec.c,static,mpegRestartDMA,"int mpegRestartDMA(sceMpeg *mp, sceMpegCbData *cbdata, void *vibuf)"
+0x00206530,100,movie/videodec.c,static,mpegTS,"int mpegTS(sceMpeg *mp, sceMpegCbDataTimeStamp *cbts, void *vibuf)"
+0x00206594,464,movie/videodec.c,static,cpy2area,"int cpy2area(unsigned char *pd0, int d0, unsigned char *pd1, int d1, unsigned char *ps0, int s0, unsigned char *ps1, int s1)"
+0x00206764,56,movie/videodec.c,static,UncAddr,void *UncAddr(void *val)
+0x0020679C,56,movie/videodec.c,static,videoDecSetState,"unsigned int videoDecSetState(VideoDec *vd, unsigned int state)"
+0x002067D4,48,movie/videodec.c,static,voBufReset,void voBufReset(VoBuf *f)
+0x00206804,128,movie/videodec.c,static,voBufGetData,unsigned char *voBufGetData(VoBuf *f)
+0x00206884,48,movie/videodec.c,static,voBufIsFull,int voBufIsFull(VoBuf *f)
+0x002068B4,56,movie/vobuf.c,,UncAddr,void *UncAddr(void *val)
+0x002068EC,184,movie/vobuf.c,,voBufCreate,"void voBufCreate(VoBuf *f, VoData *data, VoTag *tag, int size)"
+0x002069A4,36,movie/vobuf.c,,voBufDelete,void voBufDelete(VoBuf *f)
+0x002069C8,52,movie/vobuf.c,,voBufReset,void voBufReset(VoBuf *f)
+0x002069FC,60,movie/vobuf.c,,voBufIsFull,int voBufIsFull(VoBuf *f)
+0x00206A38,164,movie/vobuf.c,,voBufIncCount,void voBufIncCount(VoBuf *f)
+0x00206ADC,116,movie/vobuf.c,,voBufGetData,VoData *voBufGetData(VoBuf *f)
+0x00206B50,52,movie/vobuf.c,,voBufIsEmpty,int voBufIsEmpty(VoBuf *f)
+0x00206B84,164,movie/vobuf.c,,voBufGetTag,VoTag *voBufGetTag(VoBuf *f)
+0x00206C28,72,movie/vobuf.c,,voBufDecCount,void voBufDecCount(VoBuf *f)
+0x00206C70,132,panm/panm.c,,PANM_SetPlayInfo,"void PANM_SetPlayInfo(PANM *panm, float start, float end, float speed, float weight, int loop, int wait)"
+0x00206CF4,132,panm/panm.c,,PANM_LoadDataStart,void PANM_LoadDataStart(void)
+0x00206D78,80,panm/panm.c,,PANM_LoadDataEnd,void PANM_LoadDataEnd(void)
+0x00206DC8,104,panm/panm.c,,PANM_Init,"void PANM_Init(PANM *panm, PLYR *plyr, BALL *ball, ScoreInfo *score)"
+0x00206E30,420,panm/panm.c,,PANM_ReInit,void PANM_ReInit(PANM *panm)
+0x00206FD4,92,panm/panm.c,,PANM_GetWaitStep,"int PANM_GetWaitStep(PANM *panm, int status)"
+0x00207030,512,panm/panm.c,,PANM_GetMoveStep,"int PANM_GetMoveStep(PANM *panm, int status)"
+0x00207230,280,panm/panm.c,,PANM_CheckDirectReverse,"int PANM_CheckDirectReverse(PANM *panm, int direct)"
+0x00207348,184,panm/panm.c,,PANM_ResetTrans,void PANM_ResetTrans(PANM *panm)
+0x00207400,544,panm/panm.c,,PANM_SetTrans,"void PANM_SetTrans(PANM *panm, MagVec trans, int frame, int ptn)"
+0x00207620,1688,panm/panm.c,,PANM_ExecTrans,"void PANM_ExecTrans(PANM *panm, MagMtx *mtx)"
+0x00207CB8,80,panm/panm.c,,PANM_ResetRotation,void PANM_ResetRotation(PANM *panm)
+0x00207D08,584,panm/panm.c,,PANM_SetRotation,"void PANM_SetRotation(PANM *panm, float rot, int frame)"
+0x00207F50,584,panm/panm.c,,PANM_ExecRotate,"void PANM_ExecRotate(PANM *panm, MagMtx *mtx)"
+0x00208198,52,panm/panm.c,,PANM_SetModelType,"void PANM_SetModelType(PANM *panm, int type)"
+0x002081CC,284,panm/panm.c,,PANM_AddTime,"void PANM_AddTime(PANM *panm, float time)"
+0x002082E8,136,panm/panm.c,,PANM_GetCurPosition,MagVec PANM_GetCurPosition(PANM *panm)
+0x00208370,120,panm/panm.c,,PANM_CheckMtxFlg,"int PANM_CheckMtxFlg(PANM *panm, int lod)"
+0x002083E8,84,panm/panm.c,,PANM_SetBlendTime,"void PANM_SetBlendTime(PANM *panm, int start, int end, int trans)"
+0x0020843C,240,panm/panm.c,,PANM_CheckBlendTime,int PANM_CheckBlendTime(PANM *panm)
+0x0020852C,48,panm/panm.c,,PANM_SetPosition,void PANM_SetPosition(PANM *panm)
+0x0020855C,308,panm/panm.c,,PANM_UpDataPosition,void PANM_UpDataPosition(PANM *panm)
+0x00208690,1500,panm/panm.c,,PANM_DispDebugInfo,"void PANM_DispDebugInfo(PANM *panm, int id)"
+0x00208C6C,768,panm/panm.c,,PANM_SetCorrectPosition,void PANM_SetCorrectPosition(PANM *panm)
+0x00208F6C,980,panm/panm.c,,PANM_CorrectPosition,void PANM_CorrectPosition(PANM *panm)
+0x00209340,260,panm/panm.c,,PANM_StopAll,void PANM_StopAll(PANM *panm)
+0x00209444,296,panm/panm.c,,PANM_Stop,"void PANM_Stop(PANM *panm, int index)"
+0x0020956C,84,panm/panm.c,,panm_CallBack,"RhSkinAnimSkin *panm_CallBack(RhSkinAnimSkin *animskin, RHSKINANIMDATA *skinanim, void *data)"
+0x002095C0,444,panm/panm.c,,PANM_Play,"void PANM_Play(PANM *panm, int index)"
+0x0020977C,564,panm/panm.c,,PANM_PlayBlend,"void PANM_PlayBlend(PANM *panm, int index)"
+0x002099B0,1300,panm/panm.c,,PANM_ExecBlend,void PANM_ExecBlend(PANM *panm)
+0x00209EC4,908,panm/panm.c,,PANM_Transform,"void PANM_Transform(PANM *panm, int index)"
+0x0020A250,400,panm/panm.c,,PANM_ReflectRotation,void PANM_ReflectRotation(PANM *panm)
+0x0020A3E0,92,panm/panm.c,,PANM_SetRotationImm,"void PANM_SetRotationImm(PANM *panm, float rot)"
+0x0020A43C,60,panm/panm_dat.c,,PANM_GetAnimName,unsigned char *PANM_GetAnimName(int index)
+0x0020A478,60,plyr/plyr.c,,PLYR_GetPlayStyle,int PLYR_GetPlayStyle(int cn)
+0x0020A4B4,60,plyr/plyr.c,,PLYR_GetName,char *PLYR_GetName(int cn)
+0x0020A4F0,56,plyr/plyr.c,,PLYR_GetInitial,char PLYR_GetInitial(int face)
+0x0020A528,100,plyr/plyr.c,,PLYR_GetNationality,int PLYR_GetNationality(int cn)
+0x0020A58C,968,plyr/plyr.c,,PLYR_Init,"void PLYR_Init(PLYR *plyr, int idx)"
+0x0020A954,860,plyr/plyr.c,,PLYR_Init2,void PLYR_Init2(PLYR *plyr)
+0x0020ACB0,72,plyr/plyr.c,,PLYR_IsOriginalChara,BOOL PLYR_IsOriginalChara(PLYR *plyr)
+0x0020ACF8,308,plyr/plyr.c,,PLYR_CheckPosition,int PLYR_CheckPosition(PLYR *plyr)
+0x0020AE2C,1516,plyr/plyr.c,,PLYR_SearchHitPos,"int PLYR_SearchHitPos(PLYR *plyr, float offset)"
+0x0020B418,2340,plyr/plyr.c,,PLYR_SetShotRecord,"void PLYR_SetShotRecord(PLYR *plyr, int shot_cnt)"
+0x0020BD3C,700,plyr/plyr.c,,PLYR_InitSkillParam,void PLYR_InitSkillParam(PLYR *plyr)
+0x0020BFF8,92,plyr/plyr.c,,PLYR_IsMaleFace,BOOL PLYR_IsMaleFace(int face)
+0x0020C054,60,plyr/plyr.c,,PLYR_IsMale,BOOL PLYR_IsMale(PLYR *plyr)
+0x0020C090,3172,plyr/plyr.c,,PLYR_AdjustConcentrationSkill,void PLYR_AdjustConcentrationSkill(PLYR *plyr)
+0x0020CCF4,172,plyr/plyr_dat.c,,PLYR_SetConcentrationSkill,void PLYR_SetConcentrationSkill(PLYR *plyr)
+0x0020CDA0,60,plyr/plyr_dat.c,,PLYR_GetSkillParamTbl,PLYR_SKILL_PARAM *PLYR_GetSkillParamTbl(int chara_no)
+0x0020CDDC,160,plyr/plyr_dat.c,,PLYR_GetSrcSkillTbl,PLYR_SKILL_PARAM *PLYR_GetSrcSkillTbl(PLYR *plyr)
+0x0020CE7C,160,rnd/rnd.c,,RND_Init,"void RND_Init(int type, unsigned long seed)"
+0x0020CF1C,256,rnd/rnd.c,,RND_Generate,int RND_Generate(int type)
+0x0020D01C,220,rnd/rnd2.c,,sgenrand,void sgenrand(unsigned long seed)
+0x0020D0F8,840,rnd/rnd2.c,,genrand,unsigned long genrand(void)
+0x0020D440,104,rwutl/rwutl.c,,Rwutl_WorldCreate,RpWorld *Rwutl_WorldCreate(float size)
+0x0020D4A8,36,rwutl/rwutl.c,,Rwutl_GetWorld,RpWorld *Rwutl_GetWorld(void)
+0x0020D4CC,76,rwutl/rwutl.c,,Rwutl_WorldTranslate,void Rwutl_WorldTranslate(RwMatrix *mtx)
+0x0020D518,168,rwutl/rwutl.c,,Rwutl_WorldTransform,"void Rwutl_WorldTransform(RwV3d *dst, RwV3d *src)"
+0x0020D5C0,168,rwutl/rwutl.c,,Rwutl_LocalTransform,"void Rwutl_LocalTransform(RwV3d *dst, RwV3d *src)"
+0x0020D668,64,rwutl/rwutl.c,,Rwutl_TexDictionaryCreate,void Rwutl_TexDictionaryCreate(void)
+0x0020D6A8,68,rwutl/rwutl.c,,Rwutl_TexDictionaryDestroy,void Rwutl_TexDictionaryDestroy(void)
+0x0020D6EC,60,rwutl/rwutl.c,,Rwutl_TexDictionaryAddTexture,void Rwutl_TexDictionaryAddTexture(RwTexture *tex)
+0x0020D728,60,rwutl/rwutl.c,,Rwutl_TexDictionaryFindNamedTexture,RwTexture *Rwutl_TexDictionaryFindNamedTexture(char *name)
+0x0020D764,56,rwutl/rwutl.c,,Rwutl_TexDictionaryRemoveTexture,void Rwutl_TexDictionaryRemoveTexture(RwTexture *tex)
+0x0020D79C,64,rwutl/rwutl.c,static,rwutl_GetFirstAtomicCallBack,"RpAtomic *rwutl_GetFirstAtomicCallBack(RpAtomic *atomic, void *data)"
+0x0020D7DC,76,rwutl/rwutl.c,,Rwutl_GetFirstAtomic,RpAtomic *Rwutl_GetFirstAtomic(RpClump *clump)
+0x0020D828,72,rwutl/rwutl.c,,Rwutl_ClumpDestroy,RpClump *Rwutl_ClumpDestroy(RpClump *clump)
+0x0020D870,180,score/score.c,,score_NextServer,void score_NextServer(ScoreInfo *score)
+0x0020D924,224,score/score.c,,Score_InitMatch,void Score_InitMatch(ScoreInfo *score)
+0x0020DA04,132,score/score.c,,Score_InitSet,void Score_InitSet(ScoreInfo *score)
+0x0020DA88,72,score/score.c,,Score_InitGame,void Score_InitGame(ScoreInfo *score)
+0x0020DAD0,112,score/score.c,,Score_InitPoint,void Score_InitPoint(ScoreInfo *score)
+0x0020DB40,580,score/score.c,,Score_GetPhase,int Score_GetPhase(ScoreInfo *score)
+0x0020DD84,1000,score/score.c,,Score_AddPoint,"int Score_AddPoint(ScoreInfo *score, int get_team)"
+0x0020E16C,208,score/score.c,,Score_WhoseGamePoint,int Score_WhoseGamePoint(ScoreInfo *score)
+0x0020E23C,376,score/score.c,,Score_WhoseSetPoint,int Score_WhoseSetPoint(ScoreInfo *score)
+0x0020E3B4,312,score/score.c,,Score_WhoseMatchPoint,int Score_WhoseMatchPoint(ScoreInfo *score)
+0x0020E4EC,408,sound/sound.c,,Sound_Init,void Sound_Init(void)
+0x0020E684,100,sound/sound.c,,Sound_ChangeMode,int Sound_ChangeMode(int mode)
+0x0020E6E8,64,sound/sound.c,,Sound_ChangeMasterVolume,"void Sound_ChangeMasterVolume(int volume_l, int volume_r)"
+0x0020E728,188,sound/sound.c,,sound_InitStream,void sound_InitStream(SoundData *sd)
+0x0020E7E4,148,sound/sound.c,,sound_InitSqs,void sound_InitSqs(SoundData *sd)
+0x0020E878,312,sound/sound.c,,sound_InitJam,void sound_InitJam(SoundData *sd)
+0x0020E9B0,452,sound/sound.c,,Sound_InitData,void Sound_InitData(SoundData *sd)
+0x0020EB74,60,sound/sound.c,,Sound_SuspedIntr,void Sound_SuspedIntr(void)
+0x0020EBB0,60,sound/sound.c,,Sound_ResumeIntr,void Sound_ResumeIntr(void)
+0x0020EBEC,84,sound/sound.c,,Sound_SetVoice,"void Sound_SetVoice(int core_0, int core_1)"
+0x0020EC40,112,sound/sound.c,,Sound_SetSynthVolume,"void Sound_SetSynthVolume(int synth, int vol)"
+0x0020ECB0,160,sound/sound.c,,Sound_ChangeValue,"void Sound_ChangeValue(int index, int port, int cur, int end, int delta, int command)"
+0x0020ED50,200,sound/sound.c,,Sound_PlaySeParam,"void Sound_PlaySeParam(int index, int vel, int key, int pan)"
+0x0020EE18,68,sound/sound.c,,Sound_PlaySe,void Sound_PlaySe(int index)
+0x0020EE5C,152,sound/sound.c,,Sound_StopSe,void Sound_StopSe(int index)
+0x0020EEF4,132,sound/sound.c,,Sound_PlaySeq,void Sound_PlaySeq(int index)
+0x0020EF78,132,sound/sound.c,,Sound_StopSeq,void Sound_StopSeq(int index)
+0x0020EFFC,244,sound/sound.c,,Sound_ReadyStream,"void Sound_ReadyStream(int index, int loop)"
+0x0020F0F0,80,sound/sound.c,,Sound_PlayStreamContinue,void Sound_PlayStreamContinue(void)
+0x0020F140,84,sound/sound.c,,Sound_PlayStream,"void Sound_PlayStream(int index, int loop)"
+0x0020F194,64,sound/sound.c,,Sound_StopStream,void Sound_StopStream(int index)
+0x0020F1D4,64,sound/sound.c,,Sound_SetStreamVolume,void Sound_SetStreamVolume(int vol)
+0x0020F214,168,sound/sound.c,,Sound_IsCdReading,int Sound_IsCdReading(void)
+0x0020F2BC,56,sound/sound.c,,Sound_Exec,void Sound_Exec(void)
+0x0020F2F4,216,sound/sound.c,,Sound_Quit,void Sound_Quit(void)
+0x0020F3CC,160,sound/delay.c,,sound_InitDelay,void sound_InitDelay(void)
+0x0020F46C,312,sound/delay.c,,Sound_RequestDelay,"void Sound_RequestDelay(void *func, int time, int index, int velo, int note, int pan)"
+0x0020F5A4,424,sound/delay.c,,sound_ExecDelay,void sound_ExecDelay(void)
+0x0020F74C,260,sound/iop.c,,sound_InitDevice,void sound_InitDevice(int device)
+0x0020F850,460,sound/iop.c,,sound_Rpc,"int sound_Rpc(int device, int command, int data)"
+0x0020FA1C,64,sound/iop.c,,sound_LockRpc,"void sound_LockRpc(int device, int status)"
+0x0020FA5C,112,sound/iop.c,,MAGSYS_LoadIrxHost,int MAGSYS_LoadIrxHost(char *fname)
+0x0020FACC,344,sound/iop.c,,Sound_LoadModule,void Sound_LoadModule(void)
+0x0020FC24,84,sound/iop.c,,sound_LoadDataToIop,"unsigned int *sound_LoadDataToIop(char *filename, int size)"
+0x0020FC78,112,sound/vag.c,,Sound_SetVagParam,"void Sound_SetVagParam(int core, int chan, int freq, int voll, int volr)"
+0x0020FCE8,48,sound/vag.c,,Sound_SetVagWaitTime,void Sound_SetVagWaitTime(int frame)
+0x0020FD18,752,sound/vag.c,,sound_InitVag,"void sound_InitVag(char *name, unsigned int *map, unsigned int *spu_addr)"
+0x00210008,248,sound/vag.c,,sound_LoadVagData,"int sound_LoadVagData(unsigned int *iop_addr, int no)"
+0x00210100,116,sound/vag.c,,sound_TransVagData,"unsigned int *sound_TransVagData(unsigned int *iop_addr, int size)"
+0x00210174,104,sound/vag.c,,Sound_RequestVagPlay,int Sound_RequestVagPlay(int no)
+0x002101DC,432,sound/vag.c,,sound_PutQueVagDrive,"int sound_PutQueVagDrive(SoundVagQue que, int command)"
+0x0021038C,368,sound/vag.c,,Sound_ClearVagRequest,void Sound_ClearVagRequest(void)
+0x002104FC,1968,sound/vag.c,,sound_DriveVagQue,int sound_DriveVagQue(int command)
+0x00210CAC,204,sound/vag.c,,sound_TriggerVagAuto,void sound_TriggerVagAuto(void)
+0x00210D78,408,sound/vag.c,,sound_ExecVag,void sound_ExecVag(void)
+0x00210F10,80,sound/vag.c,,sound_QuitVag,void sound_QuitVag(void)
+0x00210F60,168,sound/remote.c,,sound_RsdInit,void sound_RsdInit(int mode)
+0x00211008,92,sound/remote.c,,sound_RsdTransData,"void sound_RsdTransData(unsigned int *iop_addr, unsigned int *spu_addr, unsigned int size, int dma)"
+0x00211064,76,sound/remote.c,,sound_RsdCheckTrans,int sound_RsdCheckTrans(int dma)
+0x002110B0,160,sound/remote.c,,sound_RsdSetMasterVolume,"void sound_RsdSetMasterVolume(int volume_l, int volume_r)"
+0x00211150,168,sound/remote.c,,sound_SetEffectParam,"void sound_SetEffectParam(int core, int type, int depthl, int depthr, int delay, int feedback)"
+0x002111F8,116,sound/remote.c,,sound_SetEffectReturn,"void sound_SetEffectReturn(int core, int retl, int retr)"
+0x0021126C,484,sound/remote.c,,sound_SwitchEffectChannel,"void sound_SwitchEffectChannel(int core, int chan, int mode, int swtl, int swtr)"
+0x00211450,80,sound/remote.c,,sound_SwitchEffectOutput,"void sound_SwitchEffectOutput(int core, int value)"
+0x002114A0,188,sound/remote.c,,sound_RsdSetVoiceParam,"void sound_RsdSetVoiceParam(int core, int chan, int voll, int volr, int pitch)"
+0x0021155C,136,sound/remote.c,,sound_RsdTrigger,"void sound_RsdTrigger(int core, int chan, unsigned int saddr)"
+0x002115E4,68,sound/remote.c,,sound_RsdQuit,void sound_RsdQuit(void)
+0x00211628,260,spr/spr_main.c,,Spr_InitModule,"void Spr_InitModule(float cent_x, float cent_y)"
+0x0021172C,188,spr/spr_main.c,,spr_Str2Int,int spr_Str2Int(char *p)
+0x002117E8,980,spr/spr_main.c,,spr_GetMapInfo,"int spr_GetMapInfo(SprMapInfo *mi, char *map_top, char **map)"
+0x00211BBC,752,spr/spr_main.c,,Spr_SetSprite,"SprInfo *Spr_SetSprite(RwRaster *raster, char *name)"
+0x00211EAC,176,spr/spr_main.c,,Spr_GetMrgId,int Spr_GetMrgId(char *mrg_name)
+0x00211F5C,220,spr/spr_main.c,,Spr_RegisterMrgId,int Spr_RegisterMrgId(char *mrg_name)
+0x00212038,940,spr/spr_main.c,,Spr_SetMergeSprite,"int Spr_SetMergeSprite(RwRaster *raster, char *map, char *mrg_name)"
+0x002123E4,264,spr/spr_main.c,,Spr_DeleteMergeSprite,"int Spr_DeleteMergeSprite(RwRaster *raster, char *mrg_name)"
+0x002124EC,108,spr/spr_main.c,,Spr_Delete,int Spr_Delete(SprInfo *spr)
+0x00212558,160,spr/spr_main.c,,Spr_DeleteAll,void Spr_DeleteAll(void)
+0x002125F8,244,spr/spr_main.c,,Spr_GetSprInfoByName,SprInfo *Spr_GetSprInfoByName(char *name)
+0x002126EC,792,spr/spr_main.c,,Spr_NormSpr,"void Spr_NormSpr(SprInfo *spr, float x, float y, float z, int alpha)"
+0x00212A04,816,spr/spr_main.c,,Spr_NormSpr_4col,"void Spr_NormSpr_4col(SprInfo *spr, float x, float y, float z, int alpha, MagCol *col)"
+0x00212D34,1556,spr/spr_main.c,,Spr_RotScaleSpr,"void Spr_RotScaleSpr(SprInfo *spr, float x, float y, float z, float cx, float cy, float kx, float ky, float rot_cx, float rot_cy, float rot, BOOL round_off, int alpha)"
+0x00213348,144,spr/spr_main.c,,Spr_ScaleSpr,"void Spr_ScaleSpr(SprInfo *spr, float x, float y, float z, float cx, float cy, float kx, float ky, BOOL round_off, int alpha)"
+0x002133D8,172,spr/spr_main.c,,Spr_SetDefaultRenderState,void Spr_SetDefaultRenderState(void)
+0x00213484,336,spr/spr_main.c,,Spr_SetBoxVert,"void Spr_SetBoxVert(RwIm2DVertex *v, float x, float y, float z, float w, float h, int num)"
+0x002135D4,220,spr/spr_main.c,,Spr_SetBoxCol,"void Spr_SetBoxCol(RwIm2DVertex *v, int red, int green, int blue, int alpha, int num)"
+0x002136B0,460,spr/spr_main.c,,Spr_DrawBox,"void Spr_DrawBox(float x, float y, float z, float w, float h, int thin, int red, int green, int blue, int alpha)"
+0x0021387C,212,spr/spr_main.c,,Spr_DrawBoxFill,"void Spr_DrawBoxFill(float x, float y, float z, float w, float h, int red, int green, int blue, int alpha)"
+0x00213950,256,spr/spr_main.c,static,spr_CheckSpriteName,int spr_CheckSpriteName(char *name)
+0x00213A50,216,spr/spr_main.c,,Spr_DebugPrintName,void Spr_DebugPrintName(void)
+0x00213B28,104,spr/spr_main.c,,TXDTexNamePrint,RwBool TXDTexNamePrint(RwTexDictionary *txd)
+0x00213B90,92,spr/spr_main.c,,TXDTexNamePrintCB,"RwTexture *TXDTexNamePrintCB(RwTexture *texture, void *data)"
+0x00213BEC,48,tex/tex.c,,TEX_InitMdul,void TEX_InitMdul(void)
+0x00213C1C,292,tex/tex.c,,TEX_ReInit,void TEX_ReInit(void)
+0x00213D40,64,tex/tex.c,,TEX_SetPath,void TEX_SetPath(char *path)
+0x00213D80,184,tex/tex.c,,tex_SearchInfo,TexInfo *tex_SearchInfo(char *name)
+0x00213E38,616,tex/tex.c,,TEX_ReadBmp,"int TEX_ReadBmp(TexConvTbl *tbl, int filter_mode, float scale)"
+0x002140A0,504,tex/tex.c,,TEX_Read,"int TEX_Read(TexConvTbl *tbl, int filter_mode, float scale)"
+0x00214298,272,tex/tex.c,,TEX_ReleaseVirtual,void TEX_ReleaseVirtual(void)
+0x002143A8,1500,tex/tex.c,,tex_ChangeUVWorldSector,"RpWorldSector *tex_ChangeUVWorldSector(RpWorldSector *sector, void *data)"
+0x00214984,628,tex/tex.c,,tex_ChangeTexWorldSector,"RpWorldSector *tex_ChangeTexWorldSector(RpWorldSector *sector, void *data)"
+0x00214BF8,128,tex/tex.c,,TEX_ChangeBsp,"void TEX_ChangeBsp(RpWorld *bsp_world, TexConvTbl *tbl)"
+0x00214C78,1660,tex/tex.c,,TEX_ChangeUVAtomic,"RpAtomic *TEX_ChangeUVAtomic(RpAtomic *atomic, void *data)"
+0x002152F4,628,tex/tex.c,,TEX_ChangeTexAtomic,"RpAtomic *TEX_ChangeTexAtomic(RpAtomic *atomic, void *data)"
+0x00215568,124,tex/tex.c,,TEX_ChangeClump,"void TEX_ChangeClump(RpClump *clump, TexConvTbl *tbl)"
+0x002155E4,244,tex/tex.c,,TEX_Release,void TEX_Release(char *name)
+0x002156D8,360,tex/tex.c,,TEX_AddDmyFileList,"void TEX_AddDmyFileList(TexConvTbl *tbl, char *ext)"
+0x00215840,92,tex/tex.c,,TEX_GetRaster,RwRaster *TEX_GetRaster(char *name)
+0x0021589C,152,tex/tex.c,,TEX_SaveUVAtomic,"RpAtomic *TEX_SaveUVAtomic(RpAtomic *atomic, void *data)"
+0x00215934,152,tex/tex.c,,TEX_LoadUVAtomic,"RpAtomic *TEX_LoadUVAtomic(RpAtomic *atomic, void *data)"
+0x002159CC,192,tex/tex.c,,TEX_SaveTexAtomic,"RpAtomic *TEX_SaveTexAtomic(RpAtomic *atomic, void *data)"
+0x00215A8C,192,tex/tex.c,,TEX_LoadTexAtomic,"RpAtomic *TEX_LoadTexAtomic(RpAtomic *atomic, void *data)"
+0x00215B4C,256,tex/tex.c,,TEX_ChangeOneTexAtomic,"RpAtomic *TEX_ChangeOneTexAtomic(RpAtomic *atomic, void *data)"
+0x00215C4C,428,tim2/tim2.c,,Tim2CheckFileHeaer,int Tim2CheckFileHeaer(void *pTim2)
+0x00215DF8,236,tim2/tim2.c,,Tim2GetPictureHeader,"TIM2_PICTUREHEADER *Tim2GetPictureHeader(void *pTim2, int imgno)"
+0x00215EE4,68,tim2/tim2.c,,Tim2IsClut2,int Tim2IsClut2(TIM2_PICTUREHEADER *ph)
+0x00215F28,332,tim2/tim2.c,,Tim2GetMipMapPictureSize,"int Tim2GetMipMapPictureSize(TIM2_PICTUREHEADER *ph, int mipmap, int *pWidth, int *pHeight)"
+0x00216074,132,tim2/tim2.c,,Tim2GetMipMapHeader,"TIM2_MIPMAPHEADER *Tim2GetMipMapHeader(TIM2_PICTUREHEADER *ph, int *pSize)"
+0x002160F8,324,tim2/tim2.c,,Tim2GetUserSpace,"void *Tim2GetUserSpace(TIM2_PICTUREHEADER *ph, int *pSize)"
+0x0021623C,232,tim2/tim2.c,,Tim2GetUserData,"void *Tim2GetUserData(TIM2_PICTUREHEADER *ph, int *pSize)"
+0x00216324,252,tim2/tim2.c,,Tim2GetComment,char *Tim2GetComment(TIM2_PICTUREHEADER *ph)
+0x00216420,232,tim2/tim2.c,,Tim2GetImage,"void *Tim2GetImage(TIM2_PICTUREHEADER *ph, int mipmap)"
+0x00216508,100,tim2/tim2.c,,Tim2GetClut,void *Tim2GetClut(TIM2_PICTUREHEADER *ph)
+0x0021656C,1160,tim2/tim2.c,,Tim2GetClutColor,"unsigned int Tim2GetClutColor(TIM2_PICTUREHEADER *ph, int clut, int no)"
+0x002169F4,1592,tim2/tim2.c,,Tim2SetClutColor,"unsigned int Tim2SetClutColor(TIM2_PICTUREHEADER *ph, int clut, int no, unsigned int newcolor)"
+0x0021702C,732,tim2/tim2.c,,Tim2GetTexel,"unsigned int Tim2GetTexel(TIM2_PICTUREHEADER *ph, int mipmap, int x, int y)"
+0x00217308,1180,tim2/tim2.c,,Tim2SetTexel,"unsigned int Tim2SetTexel(TIM2_PICTUREHEADER *ph, int mipmap, int x, int y, unsigned int newtexel)"
+0x002177A4,396,tim2/tim2.c,,Tim2GetTextureColor,"unsigned int Tim2GetTextureColor(TIM2_PICTUREHEADER *ph, int mipmap, int clut, int x, int y)"
+0x00217930,92,tim2/tim2.c,,Tim2LoadPicture,"unsigned int Tim2LoadPicture(TIM2_PICTUREHEADER *ph, unsigned int tbp, unsigned int cbp)"
+0x0021798C,1344,tim2/tim2.c,,Tim2LoadImage,"unsigned int Tim2LoadImage(TIM2_PICTUREHEADER *ph, unsigned int tbp)"
+0x00217ECC,1348,tim2/tim2.c,,Tim2LoadClut,"unsigned int Tim2LoadClut(TIM2_PICTUREHEADER *ph, unsigned int cbp)"
+0x00218410,1584,tim2/tim2.c,,Tim2TakeSnapshot,"int Tim2TakeSnapshot(sceGsDispEnv *d0, sceGsDispEnv *d1, char *pszFname)"
+0x00218A40,472,tim2/tim2.c,static,Tim2LoadTexture,"void Tim2LoadTexture(int psm, unsigned int tbp, int tbw, int w, int h, u_long128 *pImage)"
+0x00218C18,232,tim2/tim2.c,static,Tim2CalcBufWidth,"int Tim2CalcBufWidth(int psm, int w)"
+0x00218D00,92,tim2/tim2.c,static,Tim2CalcBufSize,"int Tim2CalcBufSize(int psm, int w, int h)"
+0x00218D5C,160,tim2/tim2.c,static,Tim2GetLog2,int Tim2GetLog2(int n)
+0x00218DFC,112,timer/timer.c,,Timer_Handler,int Timer_Handler(int ca)
+0x00218E6C,120,timer/timer.c,,Timer_Init,void Timer_Init(void)
+0x00218EE4,68,timer/timer.c,,Timer_Term,void Timer_Term(void)
+0x00218F28,208,timer/timer.c,static,timer_get,unsigned int timer_get(void)
+0x00218FF8,116,timer/timer.c,,Timer_Start,void Timer_Start(int no)
+0x0021906C,252,timer/timer.c,,Timer_End,void Timer_End(int no)
+0x00219168,100,timer/timer.c,,Timer_Get,int Timer_Get(int no)
+0x002191CC,128,tsk/tsk.c,,TSK_InitMdul,void TSK_InitMdul(void)
+0x0021924C,48,tsk/tsk.c,,TSK_TermMdul,void TSK_TermMdul(void)
+0x0021927C,292,tsk/tsk.c,,TSK_Set,"Tsk *TSK_Set(int type, TskFunc *func)"
+0x002193A0,44,tsk/tsk.c,,TSK_DelSelf,void TSK_DelSelf(Tsk *tsk)
+0x002193CC,144,tsk/tsk.c,,TSK_DelAll,void TSK_DelAll(void)
+0x0021945C,132,tsk/tsk.c,,TSK_Del,void TSK_Del(Tsk *tsk)
+0x002194E0,228,tsk/tsk.c,,TSK_TypeSearch,"Tsk *TSK_TypeSearch(int type, int cnt)"
+0x002195C4,228,tsk/tsk.c,,TSK_FuncSearch,"Tsk *TSK_FuncSearch(TskFunc *func, int cnt)"
+0x002196A8,220,tsk/tsk.c,,TSK_TypeDel,int TSK_TypeDel(int type)
+0x00219784,220,tsk/tsk.c,,TSK_FuncDel,int TSK_FuncDel(TskFunc *func)
+0x00219860,208,tsk/tsk.c,,TSK_TypeExit,int TSK_TypeExit(int type)
+0x00219930,208,tsk/tsk.c,,TSK_FuncExit,int TSK_FuncExit(TskFunc *func)
+0x00219A00,160,tsk/tsk.c,,TSK_GetNumByType,int TSK_GetNumByType(int type)
+0x00219AA0,160,tsk/tsk.c,,TSK_GetNumByFunc,int TSK_GetNumByFunc(TskFunc *func)
+0x00219B40,480,tsk/tsk.c,,TSK_Exec,"int TSK_Exec(int type, int add_time_val)"
+0x00219D20,60,utl/utl.c,,utl_AtomicAlphaChangeCallBack,"RpMaterial *utl_AtomicAlphaChangeCallBack(RpMaterial *material, void *data)"
+0x00219D5C,116,utl/utl.c,,UTL_AtomicAlphaChange,"RpAtomic *UTL_AtomicAlphaChange(RpAtomic *atomic, int alpha)"
+0x00219DD0,140,utl/utl.c,,utl_AtomicColorChangeCallBack,"RpMaterial *utl_AtomicColorChangeCallBack(RpMaterial *material, void *data)"
+0x00219E5C,120,utl/utl.c,,UTL_AtomicColorChange,"RpAtomic *UTL_AtomicColorChange(RpAtomic *atomic, void *data)"
+0x00219ED4,104,utl/utl.c,,utl_RecoverAtomicColorCallBack,"RpMaterial *utl_RecoverAtomicColorCallBack(RpMaterial *material, void *data)"
+0x00219F3C,100,utl/utl.c,,UTL_RecoverAtomicColor,RpAtomic *UTL_RecoverAtomicColor(RpAtomic *atomic)
+0x00219FA0,68,utl/utl.c,,utl_AtomicSetSurfacePropertiesCallBack,"RpMaterial *utl_AtomicSetSurfacePropertiesCallBack(RpMaterial *material, void *data)"
+0x00219FE4,100,utl/utl.c,,UTL_AtomicSetSurfaceProperties,"RpAtomic *UTL_AtomicSetSurfaceProperties(RpAtomic *atomic, void *data)"
+0x0021A048,76,utl/utl.c,,UTL_ClumpSetSurfaceProperties,"RpClump *UTL_ClumpSetSurfaceProperties(RpClump *clump, void *data)"
+0x0021A094,84,utl/utl.c,,UTL_AtomicGetSurfaceProperties,RwSurfaceProperties *UTL_AtomicGetSurfaceProperties(RpAtomic *atomic)
+0x0021A0E8,72,utl/utl.c,,UTL_ChangeAlpha,"void UTL_ChangeAlpha(RpClump *clump, int alpha)"
+0x0021A130,72,utl/utl.c,,UTL_ChangeColor,"void UTL_ChangeColor(RpClump *clump, MagCol *col)"
+0x0021A178,464,utl/utl.c,,UTL_ReadClump,RpClump *UTL_ReadClump(char *fname)
+0x0021A348,84,utl/utl.c,,UTL_WorldTranslate,void UTL_WorldTranslate(MagMtx *matrix)
+0x0021A39C,108,utl/utl.c,,UTL_RwCameraFrustumTestSphere,RwFrustumTestResult UTL_RwCameraFrustumTestSphere(MagVec *p)
+0x0021A408,232,utl/utl.c,,UTL_TransRWCoord,"void UTL_TransRWCoord(MagVec *dst, MagVec *pos)"
+0x0021A4F0,304,utl/utl.c,,UTL_Trans2D,"void UTL_Trans2D(MagVec *dst, MagVec *src)"
+0x0021A620,176,utl/utl.c,,UTL_GetCamScale,float UTL_GetCamScale(float z)
+0x0021A6D0,428,utl/utl.c,,UTL_IsInScreen,"int UTL_IsInScreen(MagVec *p, float r, float near_z)"
+0x0021A87C,160,utl/utl.c,,UTL_Adj180,float UTL_Adj180(float r)
+0x0021A91C,116,utl/utl.c,,UTL_Adj180XYZ,void UTL_Adj180XYZ(MagVec *v)
+0x0021A990,80,utl/utl.c,,UTL_SwapInt,"void UTL_SwapInt(int *a, int *b)"
+0x0021A9E0,108,utl/utl.c,,UTL_GetRotY,"float UTL_GetRotY(float x, float z)"
+0x0021AA4C,68,utl/utl.c,,UTL_InitMdul,"void UTL_InitMdul(float cent_x, float cent_y)"
+0x0021AA90,96,utl/utl.c,,UTL_GetPnt2LineDistance,"float UTL_GetPnt2LineDistance(MagVec *pnt, MagVec *v0, MagVec *v1)"
+0x0021AAF0,508,utl/utl.c,,UTL_GetPnt2LineVertical,"void UTL_GetPnt2LineVertical(MagVec *dst, MagVec *pnt, MagVec *v0, MagVec *v1)"
+0x0021ACEC,588,utl/utl.c,,UTL_GetCrossPntOfLineAndCircle,"float UTL_GetCrossPntOfLineAndCircle(MagVec *c1, MagVec *c2, MagVec *p, MagVec *pp, MagVec *center, float r)"
+0x0021AF38,360,utl/utl.c,,UTL_Read16BitBmpTex,"void UTL_Read16BitBmpTex(RwRaster **raster, char *path, char *fname, char *mask_fname)"
+0x0021B0A0,236,utl/utl.c,,UTL_InitDmyFileList,int UTL_InitDmyFileList(int file_max)
+0x0021B18C,148,utl/utl.c,,UTL_TermDmyFileList,void UTL_TermDmyFileList(void)
+0x0021B220,164,utl/utl.c,,UTL_AddDmyFileList,int UTL_AddDmyFileList(char *str)
+0x0021B2C4,124,utl/utl.c,,UTL_SetDmyFileList,void UTL_SetDmyFileList(void)
+0x0021B340,84,utl/utl.c,,UTL_GetAlphaBlendStr,char *UTL_GetAlphaBlendStr(int no)
+0x0021B394,44,utl/utl.c,,UTL_InitCaptureNo,void UTL_InitCaptureNo(int no)
+0x0021B3C0,828,utl/utl.c,,UTL_Capture,void UTL_Capture(void)
+0x0021B6FC,424,utl/utl.c,,UTL_CaptureRaw,void UTL_CaptureRaw(void)
+0x0021B8A4,416,utl/utl.c,,UTL_CaptureRawMem,int UTL_CaptureRawMem(void *buf)
+0x0021BA44,104,utl/utl.c,,UTL_CaptureChk,void *UTL_CaptureChk(void)
+0x0021BAAC,168,utl/utl.c,,UTL_MemAlloc,"void *UTL_MemAlloc(int type, int type2, int size)"
+0x0021BB54,316,utl/utl.c,,UTL_DrwClumpSclV,"int UTL_DrwClumpSclV(RpClump *clump, MagVec *p, MagVec *r, MagVec *s, MagMtx *sdw_mtx)"
+0x0021BC90,268,utl/utl.c,,UTL_DrwClumpK,"int UTL_DrwClumpK(RpClump *clump, MagVec *p, MagVec *r, float k)"
+0x0021BD9C,80,utl/utl.c,,UTL_DrwClump,"int UTL_DrwClump(RpClump *clump, MagVec *p, MagVec *r)"
+0x0021BDEC,256,utl/utl.c,,UTL_DrwClumpDirectional,"int UTL_DrwClumpDirectional(RpClump *clump, MagVec *p, MagVec *dir, float scl)"
+0x0021BEEC,104,utl/utl.c,,UTL_DispErrFunc,"void UTL_DispErrFunc(char *str, void *var1, void *var2, void *var3)"
+0x0021BF54,236,utl/utl.c,,utl_ChangeBspTexFliterCB,"RpWorldSector *utl_ChangeBspTexFliterCB(RpWorldSector *sector, void *data)"
+0x0021C040,72,utl/utl.c,,UTL_ChangeBspTexFilter,"void UTL_ChangeBspTexFilter(RpWorld *bsp_world, int filter_mode)"
+0x0021C088,216,utl/utl.c,,utl_ChangeDffTexFilterCB,"RpAtomic *utl_ChangeDffTexFilterCB(RpAtomic *atomic, void *data)"
+0x0021C160,72,utl/utl.c,,UTL_ChangeDffTexFilter,"void UTL_ChangeDffTexFilter(RpClump *clump, int filter_mode)"
+0x0021C1A8,56,utl/utl.c,,utl_GetFirstAtomicCB,"RpAtomic *utl_GetFirstAtomicCB(RpAtomic *atomic, void *dst)"
+0x0021C1E0,80,utl/utl.c,,UTL_GetFirstAtomic,RpAtomic *UTL_GetFirstAtomic(RpClump *clump)
+0x0021C230,292,utl/utl.c,,UTL_ReleasePreLoadTex,int UTL_ReleasePreLoadTex(void)
+0x0021C354,452,utl/utl.c,,UTL_ReleasePreLoadTexOne,int UTL_ReleasePreLoadTexOne(char *name)
+0x0021C518,132,utl/utl.c,,utl_Size2Exp,int utl_Size2Exp(int n)
+0x0021C59C,168,utl/utl.c,,utl_GetTim2Format,int utl_GetTim2Format(int type)
+0x0021C644,168,utl/utl.c,,utl_GetTim2Bpp,int utl_GetTim2Bpp(int type)
+0x0021C6EC,108,utl/utl.c,,utl_GetPalNum,int utl_GetPalNum(int format)
+0x0021C758,188,utl/utl.c,,utl_HalfAlpha,"void utl_HalfAlpha(unsigned char *d8, int w, int h)"
+0x0021C814,176,utl/utl.c,,UTL_LoadTex,"RwTexture *UTL_LoadTex(char *path, char *name, int mipmap, float mipmap_k, int half_alpha)"
+0x0021C8C4,176,utl/utl.c,,UTL_PreLoadTex,"RwTexture *UTL_PreLoadTex(char *path, char *name, int mipmap, float mipmap_k, int half_alpha)"
+0x0021C974,188,utl/utl.c,,UTL_PreLoadTex2,"RwTexture *UTL_PreLoadTex2(char *path, char *rname, char *fname, int mipmap, float mipmap_k, int half_alpha)"
+0x0021CA30,280,utl/utl.c,,UTL_PreLoadBmpTex,"RwTexture *UTL_PreLoadBmpTex(char *path, char *name, int mipmap, float mipmap_k, int half_alpha)"
+0x0021CB48,300,utl/utl.c,,UTL_PreLoadBmpTex2,"RwTexture *UTL_PreLoadBmpTex2(char *path, char *rname, char *fname, int mipmap, float mipmap_k, int half_alpha)"
+0x0021CC74,160,utl/utl.c,,spr_GetBpp,int spr_GetBpp(int pixelformat)
+0x0021CD14,188,utl/utl.c,,spr_HalfAlpha,"void spr_HalfAlpha(unsigned char *d8, int w, int h)"
+0x0021CDD0,96,utl/utl.c,,spr_GetPalNum,int spr_GetPalNum(int pixelformat)
+0x0021CE30,176,utl/utl.c,,spr_GetRwRasterFormat,int spr_GetRwRasterFormat(int pixelformat)
+0x0021CEE0,96,utl/utl.c,,spr_Size2Exp,int spr_Size2Exp(int n)
+0x0021CF40,164,utl/utl.c,,spr_GetBmpPixelFormat,int spr_GetBmpPixelFormat(int type)
+0x0021CFE4,484,utl/utl.c,,spr_SetBmpPalette,"void spr_SetBmpPalette(MagByte *d8, MagByte *s8, int alpha, int count, MagByte *mask)"
+0x0021D1C8,504,utl/utl.c,,spr_SetBmpPalette24,"void spr_SetBmpPalette24(MagByte *d8, MagByte *s8, int alpha, int count, MagByte *mask)"
+0x0021D3C0,4592,utl/utl.c,,UTL_LoadBmpTex,"RwTexture *UTL_LoadBmpTex(char *path, char *name, int mipmap, float mipmap_k, int half_alpha)"
+0x0021E5B0,4148,utl/utl.c,,UTL_LoadTim2Tex,"RwTexture *UTL_LoadTim2Tex(char *path, char *name, int mipmap, float mipmap_k, int half_alpha)"
+0x0021F5E4,280,utl/utl.c,,UTL_PreLoadTim2Tex,"RwTexture *UTL_PreLoadTim2Tex(char *path, char *name, int mipmap, float mipmap_k, int half_alpha)"
+0x0021F6FC,300,utl/utl.c,,UTL_PreLoadTim2Tex2,"RwTexture *UTL_PreLoadTim2Tex2(char *path, char *rname, char *fname, int mipmap, float mipmap_k, int half_alpha)"
+0x0021F828,192,utl/utl.c,,UTL_RemoveDffTex,void UTL_RemoveDffTex(RpAtomic *atomic)
+0x0021F8E8,164,utl/utl.c,,UTL_RecoverDffTex,void UTL_RecoverDffTex(RpAtomic *atomic)
+0x0021F98C,348,utl/utl.c,,UTL_ChangeTexPtr,"void UTL_ChangeTexPtr(RpAtomic *atomic, RwTexture *old_tex, RwTexture *new_tex)"
+0x0021FAE8,108,utl/utl.c,,UTL_GetPtrInMrg,"void *UTL_GetPtrInMrg(void *mrg, int idx)"
+0x0021FB54,676,utl/utl.c,,UTL_SetPreLightColor,"void UTL_SetPreLightColor(RpAtomic *atomic, MagCol *col, char *texname)"
+0x0021FDF8,184,utl/utl.c,,UTL_ReleasePrelitBuf,int UTL_ReleasePrelitBuf(void)
+0x0021FEB0,80,utl/utl.c,,UTL_DisablePreLit,"RpAtomic *UTL_DisablePreLit(RpAtomic *atomic, void *data)"
+0x0021FF00,92,utl/utl.c,,UTL_GetMrgPtr,"void *UTL_GetMrgPtr(void *mrg, int idx)"
+0x0021FF5C,72,utl/utl.c,,UTL_GetMrgSize,"int UTL_GetMrgSize(void *mrg, int idx)"
+0x0021FFA4,488,utl/utl.c,,UTL_ReplaceRaster,"int UTL_ReplaceRaster(char *name, RwRaster *merge, RwRaster *parts, int x, int y, int w, int h)"
+0x0022018C,304,utl/utl.c,,UTL_ReplaceRasterTc,"int UTL_ReplaceRasterTc(TexConvTbl *tc_tbl, char *name, RwRaster *merge, RwRaster *parts)"
+0x002202BC,212,utl/utl.c,static,patch_mask,"void patch_mask(RwImage *image, int num)"
+0x00220390,796,utl/utl.c,,UTL_SpriteTexFromRaster,RwRaster *UTL_SpriteTexFromRaster(RwRaster *pras)
+0x002206AC,400,utl/utl.c,,RasterCreateFromImage,RwRaster *RasterCreateFromImage(RwImage *image)
+0x0022083C,400,utl/utl.c,,UTL_LoadPng2Tex,"RwTexture *UTL_LoadPng2Tex(char *path, char *name)"
+0x002209CC,272,utl/utl.c,,UTL_ChangeTexAtomicOne,"RpAtomic *UTL_ChangeTexAtomicOne(RpAtomic *atomic, void *data)"
+0x00220ADC,100,utl/utl.c,,UTL_ChangeTexClumpOne,"void UTL_ChangeTexClumpOne(RpClump *clump, char *old_name, char *new_name)"
+0x00220B40,496,utl/utl_si.c,,GsSetDefStoreImage,"int GsSetDefStoreImage(sceGsStoreImage *sp, short sbp, short sbw, short spsm, short x, short y, short w, short h)"
+0x00220D30,1528,utl/utl_si.c,,GsExecStoreImage,"int GsExecStoreImage(sceGsStoreImage *sp, u_long128 *dstaddr)"
+0x00221328,276,utl/utl_si.c,static,IntGsStoreImageHandler,int IntGsStoreImageHandler(void)
+0x0022143C,152,utl/utl_si.c,static,GsStoreImageError,void GsStoreImageError(int no)
+0x002214D4,952,utl/utl_si.c,,GsSyncStoreImage,int GsSyncStoreImage(int mode)
+0x0022188C,504,msg/msg.c,,Msg_GetTrngMsg,"int Msg_GetTrngMsg(MsgData *dst, int lang, int type, int idx)"
