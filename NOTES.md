@@ -1,6 +1,6 @@
 # European Tennis Pro (SLES-51813)
 
-All 1,925 functions have the original's bytes. 39 of them don't count as matched yet, because of rule R17 (see below).
+All 1,925 functions have the original's bytes. One of them, `UTL_ReleasePreLoadTex`, doesn't count as matched yet, because of rule R17 (see below).
 The source started as a copy of [Hard Hitter 2 (Europe)](https://github.com/lemiur/hard-hitter-2-europe-decomp); "HH2" below means that release.
 
 ## The game, compared with HH2
@@ -66,14 +66,14 @@ Marked with `BUG:` in the source. New in this release:
 - `game_DispBg`: green and blue are exchanged. `game_TermBg`: forgets the last picture.
 - `game_ColorDrwGoal`: every goal moves the common `goal_alpha`, so they fade the faster, the more there are.
 
-## Open: rule R17
+## Empty tests (R17)
 
-`rules` reports 57 [match] findings in 39 functions: empty tests and code that can't be reached, of which only stack, texts or nothing is left.
-`config/older-tests.csv` is empty.
+38 functions have empty tests and code that can't be reached, 56 places, of which only stack, texts or nothing is left. They are accepted, as for the American release:
+`config/older-tests.csv` lists them, and `older check` confirms each against 2001.
 
-- 38 of the functions are those that were accepted for the American release ([older-tests.csv](https://github.com/lemiur/hard-hitter-tennis-decomp/blob/main/config/older-tests.csv)), at the same places.
-- New: `UTL_ReleasePreLoadTex`, `if (utl_tex[i]->refCount >= 2)`. In HH2 the rest of a debug print stands there; here 32 bytes of
-  stack are left, at the original's lines 1043 to 1048.
+**Open: one function isn't settled.** `UTL_ReleasePreLoadTex` has `if (utl_tex[i]->refCount >= 2)` with nothing under it. Here 32 bytes of stack are left, at the original's lines 1043 to 1048. 2001 has the
+same test at the same place, on its line 1237, with the print `"tex(%s) refCount = %d\n"`; the American release still has the print's argument there. `rules` reports it, and the function doesn't count until it is
+settled.
 
 ## Other open questions
 

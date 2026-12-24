@@ -34,6 +34,7 @@ build/bin/match NAME                 what differs, by statement. FILE.c gives on
 build/bin/draft NAME                 a machine-made draft from the executable's code and debug info
 build/bin/near NAME                  similar functions
 build/bin/older NAME                 what Hard Hitter 2 (Japan) has on lines that left no code here; needs its SLPS_201.73 in orig/
+build/bin/older check                does that game have the tests that config/older-tests.csv lists?
 build/bin/rules                      check src/ against the source rules
 ```
 
@@ -63,7 +64,8 @@ The compiler is used as it is. It cuts decimal constants off instead of rounding
 
 ## Open
 
-- 39 functions have the original's bytes but contain an empty test, or code that can't be reached, that this release's own instructions don't prove. An older release shows 38 of them: see AGENTS.md, R17, and NOTES.md. `build/bin/rules` lists them, and so it ends with exit code 1.
+- 38 functions contain an empty test, or code that can't be reached, that this release's own instructions don't prove. An older release shows that they were there, and `config/older-tests.csv` lists them: see AGENTS.md, R17.
+- One more, `UTL_ReleasePreLoadTex`, has such a test that isn't settled (NOTES.md). `build/bin/rules` reports it, and so it ends with exit code 1.
 - The game was never run for this project. What the comments say about screens and rules comes from reading the code.
 - There is no link step: functions are compared one by one, and no complete executable is built.
 - RenderWare, Sony's libraries and the C library are not part of the functions counted here.
