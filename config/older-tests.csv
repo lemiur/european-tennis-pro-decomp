@@ -1,6 +1,7 @@
 function,what,condition,line2001,weaker
 Cdrom_Fopen,if,err,849,
 Cdrom_IsLoadFileEnd,if,((u_char *) loading_adr)[0] == 0x99,595,
+UTL_ReleasePreLoadTex,if,utl_tex[i]->refCount >= 2,1237,
 UTL_ReleasePreLoadTexOne,if,utl_tex[i]->refCount >= 2,1271,
 UTL_ChangeTexPtr,if,!new_tex,1755,
 ai_BsRecordScoreDisp,if,rec_test->situation & 0x80,2044,

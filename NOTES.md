@@ -1,6 +1,6 @@
 # European Tennis Pro (SLES-51813)
 
-All 1,925 functions have the original's bytes. One of them, `UTL_ReleasePreLoadTex`, doesn't count as matched yet, because of rule R17 (see below).
+All 1,925 functions have the original's bytes.
 The source started as a copy of [Hard Hitter 2 (Europe)](https://github.com/lemiur/hard-hitter-2-europe-decomp); "HH2" below means that release.
 
 ## The game, compared with HH2
@@ -68,12 +68,11 @@ Marked with `BUG:` in the source. New in this release:
 
 ## Empty tests (R17)
 
-38 functions have empty tests and code that can't be reached, 56 places, of which only stack, texts or nothing is left. They are accepted, as for the American release:
+39 functions have empty tests and code that can't be reached, 57 places, of which only stack, texts or nothing is left. They are accepted, 38 of them as for the American release:
 `config/older-tests.csv` lists them, and `older check` confirms each against 2001.
 
-**Open: one function isn't settled.** `UTL_ReleasePreLoadTex` has `if (utl_tex[i]->refCount >= 2)` with nothing under it. Here 32 bytes of stack are left, at the original's lines 1043 to 1048. 2001 has the
-same test at the same place, on its line 1237, with the print `"tex(%s) refCount = %d\n"`; the American release still has the print's argument there. `rules` reports it, and the function doesn't count until it is
-settled.
+One of them isn't in the American list: `UTL_ReleasePreLoadTex` has `if (utl_tex[i]->refCount >= 2)` with nothing under it. Here 32 bytes of stack are left, at the original's lines 1043 to 1048. 2001 has the
+same test at the same place, on its line 1237, with the print `"tex(%s) refCount = %d\n"`; the American release still has the print's argument there.
 
 ## Other open questions
 

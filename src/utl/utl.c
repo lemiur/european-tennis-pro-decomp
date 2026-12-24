@@ -1200,7 +1200,7 @@ int UTL_ReleasePreLoadTex(void)
         if (utl_tex[i]) {
             Rwutl_TexDictionaryRemoveTexture(utl_tex[i]);
             if (utl_tex[i]->refCount >= 2) {
-                // nothing under this test in the release; in Hard Hitter 2 what is left of a debug print stands here
+                // nothing under this test in the release; 2001, line 1237: "tex(%s) refCount = %d\n"
             }
 
             RwTextureDestroy(utl_tex[i]);
